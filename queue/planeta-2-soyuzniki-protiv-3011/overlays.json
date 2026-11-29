@@ -1,0 +1,127 @@
+{
+  "1": {
+    "text": {
+      "words": "ИСПЫТАНИЕ СОЮЗА",
+      "color": "yellow",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "approved": true
+    }
+  },
+  "8": {
+    "text": {
+      "words": "ПЕРВЫЙ СИГНАЛ",
+      "color": "green",
+      "pos": "ml",
+      "font": "default",
+      "sound": "zatvor",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "Германия · Балтика",
+      "approved": true
+    }
+  },
+  "15": {
+    "text": {
+      "words": "УДАР ПО ЛИВИИ",
+      "color": "white",
+      "pos": "ml",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "Италия обвиняет Киев",
+      "approved": true
+    }
+  },
+  "35": {
+    "text": {
+      "words": "ПОЧЕМУ РИМ МОЛЧИТ",
+      "color": "white",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "Ливия · бизнес · Eni",
+      "approved": true
+    }
+  },
+  "50": {
+    "text": {
+      "words": "ГОЛЛАНДСКИЙ СЛЕД",
+      "color": "white",
+      "pos": "ml",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "Destinus · Хенгело",
+      "approved": true
+    }
+  },
+  "55": {
+    "text": {
+      "words": "ВОЙНА НА ОРБИТЕ",
+      "color": "white",
+      "pos": "ml",
+      "font": "default",
+      "sound": "ding",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "спутники и терминалы",
+      "approved": true
+    }
+  },
+  "73": {
+    "text": {
+      "words": "ПРАВО НА «НЕТ»",
+      "color": "green",
+      "pos": "tl",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "чья армия защитит Европу",
+      "approved": true
+    }
+  },
+  "23": {
+    "text": {
+      "words": "КТО ЗНАЛ ЗАРАНЕЕ",
+      "color": "green",
+      "pos": "ml",
+      "font": "default",
+      "sound": "ding",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "Крозетто обзванивает союзников",
+      "approved": true
+    }
+  },
+  "46": {
+    "text": {
+      "words": "АВСТРИЯ: ШПИОНАЖ",
+      "color": "yellow",
+      "pos": "ml",
+      "font": "default",
+      "sound": "zatvor",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "повторный арест",
+      "approved": true
+    }
+  }
+}
