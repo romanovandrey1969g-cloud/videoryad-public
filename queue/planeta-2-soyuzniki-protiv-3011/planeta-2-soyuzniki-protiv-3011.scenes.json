@@ -1,0 +1,650 @@
+{
+ "channel": "ПЛАНЕТА",
+ "scenes": [
+  {
+   "id": 1,
+   "start_sec": 0.0,
+   "duration_sec": 9.96,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Антониу Кошта и Урсула фон дер Ляйен рукопожатие Брюссель"
+  },
+  {
+   "id": 2,
+   "start_sec": 9.96,
+   "duration_sec": 12.799,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "флаги европейских стран здание правительства"
+  },
+  {
+   "id": 3,
+   "start_sec": 22.76,
+   "duration_sec": 9.761,
+   "text": "",
+   "source": "local_library",
+   "source_query": "ПОЛИТИКА/ЕВРОПА",
+   "fx": "depth"
+  },
+  {
+   "id": 4,
+   "start_sec": 32.52,
+   "duration_sec": 9.36,
+   "text": "",
+   "source": "local_library",
+   "source_query": "ПОЛИТИКА/ЕС-форумы-Украина",
+   "fx": "mosaic"
+  },
+  {
+   "id": 5,
+   "start_sec": 41.88,
+   "duration_sec": 9.52,
+   "text": "",
+   "source": "local_library",
+   "source_query": "ПОЛИТИКА/ЗЕЛЕНСКИЙ",
+   "fx": "inset"
+  },
+  {
+   "id": 6,
+   "start_sec": 51.4,
+   "duration_sec": 13.236,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Зеленский встреча с украинскими военными Киев"
+  },
+  {
+   "id": 7,
+   "start_sec": 64.64,
+   "duration_sec": 9.884,
+   "text": "",
+   "source": "local_library",
+   "source_query": "ПОЛИТИКА/ГЕРМАНИЯ",
+   "fx": "wipe"
+  },
+  {
+   "id": 8,
+   "start_sec": 74.52,
+   "duration_sec": 11.549,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "корабль ВМС Германии Балтийское море"
+  },
+  {
+   "id": 9,
+   "start_sec": 86.07,
+   "duration_sec": 9.826,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЕДОМСТВА/БУНДЕСВЕР",
+   "fx": "panels"
+  },
+  {
+   "id": 10,
+   "start_sec": 95.89,
+   "duration_sec": 9.854,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/БУНДЕСТАГ-БЕРЛИНЕ-СТЕКЛЯННЫЙ",
+   "fx": "tear"
+  },
+  {
+   "id": 11,
+   "start_sec": 105.75,
+   "duration_sec": 11.348,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "порт Бенгази Ливия"
+  },
+  {
+   "id": 12,
+   "start_sec": 117.1,
+   "duration_sec": 12.892,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "трубы Северного потока на берегу Германии"
+  },
+  {
+   "id": 13,
+   "start_sec": 129.99,
+   "duration_sec": 10.0,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЕДОМСТВА/НАТО",
+   "fx": "flash"
+  },
+  {
+   "id": 14,
+   "start_sec": 139.99,
+   "duration_sec": 9.439,
+   "text": "",
+   "source": "local_library",
+   "source_query": "ПОЛИТИКА/ЗЕЛЕНСКИЙ"
+  },
+  {
+   "id": 15,
+   "start_sec": 149.43,
+   "duration_sec": 9.719,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Антонио Таяни заявление об Украине Рим 2026"
+  },
+  {
+   "id": 16,
+   "start_sec": 159.15,
+   "duration_sec": 13.84,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Таяни МИД Италии брифинг Рим"
+  },
+  {
+   "id": 17,
+   "start_sec": 172.99,
+   "duration_sec": 9.36,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Джорджа Мелони заявление о Ливии Рим 2026"
+  },
+  {
+   "id": 18,
+   "start_sec": 182.35,
+   "duration_sec": 12.72,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Мелони Зеленский телефонный разговор"
+  },
+  {
+   "id": 19,
+   "start_sec": 195.07,
+   "duration_sec": 10.8,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/SGU21V4WF30uDnxhQGf2EvAmdYBj4oIVmALU6UXSVSJ40QH-NL2Z8988SXw_3C-F6Mug1VRzSkXl_EAicQ4LzvKwIH4wtiKkHZ1-8lLar_n-lyQIgma4FcG8ZJoSKnONkZvKbAnykDt33IHANfW3maUCb_MNzHsc5X0-6E5YvlcYmTt4wi-1HOQCO1N6e1T_cbHrjsge8ODK3qAg6p3pAcLtYIqs5avCu6qiqVGz9qhdtoNnFvVEwdINIugEpWwWNpa6wQGOoXMn46lLbxMPWexsyQC-Mrc6twIGv_yMaVP9PrDMi7b3lDWlBeFD-JD3XnI2jUBSvqtsPghxyTiL-g.jpg"
+  },
+  {
+   "id": 20,
+   "start_sec": 205.87,
+   "duration_sec": 9.918,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Палата депутатов Италии зал пленарное заседание Рим"
+  },
+  {
+   "id": 21,
+   "start_sec": 215.78,
+   "duration_sec": 9.641,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ЛОГИСТИКА-ЕВРОПА/ГРУЗОВОЙ-ПОЕЗД-КОНТЕЙНЕРАМИ"
+  },
+  {
+   "id": 22,
+   "start_sec": 225.43,
+   "duration_sec": 9.6,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "здание Сената Италии Рим фасад"
+  },
+  {
+   "id": 23,
+   "start_sec": 235.03,
+   "duration_sec": 9.997,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/ЗДАНИЕ-БЕРЛАЙМОН-БРЮССЕЛЕ"
+  },
+  {
+   "id": 24,
+   "start_sec": 245.02,
+   "duration_sec": 11.763,
+   "text": "",
+   "source": "card:network",
+   "source_query": "карточка «network» — кадр рисуется в облаке, фетч не нужен",
+   "card_text": "Министр обороны Гвидо Крозетто, как сообщалось, связывался с Францией, Германией, НАТО и Евросоюзом."
+  },
+  {
+   "id": 25,
+   "start_sec": 256.79,
+   "duration_sec": 9.36,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/ШТАБ-НАТО-БРЮССЕЛЕ"
+  },
+  {
+   "id": 26,
+   "start_sec": 266.15,
+   "duration_sec": 11.04,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Евросоюз здание Брюссель"
+  },
+  {
+   "id": 27,
+   "start_sec": 277.19,
+   "duration_sec": 12.64,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "здание НАТО в Эвере Брюссель"
+  },
+  {
+   "id": 28,
+   "start_sec": 289.83,
+   "duration_sec": 11.796,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Джорджа Мелони саммит G7 2026"
+  },
+  {
+   "id": 29,
+   "start_sec": 301.62,
+   "duration_sec": 12.48,
+   "text": "",
+   "source": "web_search",
+   "source_query": "Александр Поклад СБУ Киев 2026"
+  },
+  {
+   "id": 30,
+   "start_sec": 314.1,
+   "duration_sec": 12.96,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "здание НАБУ Киев"
+  },
+  {
+   "id": 31,
+   "start_sec": 327.06,
+   "duration_sec": 11.44,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "сотрудники СБУ совещание Киев"
+  },
+  {
+   "id": 32,
+   "start_sec": 338.5,
+   "duration_sec": 12.96,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "итальянский флаг на здании в Киеве улица"
+  },
+  {
+   "id": 33,
+   "start_sec": 351.46,
+   "duration_sec": 11.84,
+   "text": "",
+   "source": "web_search",
+   "source_query": "здание AISE итальянская внешняя разведка Рим"
+  },
+  {
+   "id": 34,
+   "start_sec": 363.3,
+   "duration_sec": 12.511,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "делегации разведслужб Рима и Киева встреча"
+  },
+  {
+   "id": 35,
+   "start_sec": 375.81,
+   "duration_sec": 13.04,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "морская платформа Eni у побережья Ливии 2026"
+  },
+  {
+   "id": 36,
+   "start_sec": 388.85,
+   "duration_sec": 12.16,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "патрульный корабль Италии Средиземное море Ливия"
+  },
+  {
+   "id": 37,
+   "start_sec": 401.01,
+   "duration_sec": 10.88,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "береговая охрана Италии у побережья Ливии"
+  },
+  {
+   "id": 38,
+   "start_sec": 411.89,
+   "duration_sec": 10.8,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Мелони Зеленский переговоры Рим"
+  },
+  {
+   "id": 39,
+   "start_sec": 422.69,
+   "duration_sec": 12.16,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "военный корабль НАТО патруль Средиземное море 2026"
+  },
+  {
+   "id": 40,
+   "start_sec": 434.85,
+   "duration_sec": 12.989,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "служба безопасности Украины официальный брифинг Киев"
+  },
+  {
+   "id": 41,
+   "start_sec": 447.84,
+   "duration_sec": 12.32,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "МИД Италии здание Рим"
+  },
+  {
+   "id": 42,
+   "start_sec": 460.16,
+   "duration_sec": 11.84,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Антонио Таяни пресс-конференция МИД Италии Рим"
+  },
+  {
+   "id": 43,
+   "start_sec": 472.0,
+   "duration_sec": 12.96,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Антониу Кошта председатель Европейского совета Брюссель"
+  },
+  {
+   "id": 44,
+   "start_sec": 484.96,
+   "duration_sec": 11.68,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/FN7Bgf1_XMJyTAeziXNxQBq7Gakhkb6hLrI4dh-g2_ZSHiSk1CUbKPPAIZJWp2uji_AKLCehqpl62e8T4PwFY9qorJFi12dGnJcLYi3KZplIjT3pgjrdqxICHHJ5r8XQGQKG_3IlXDcXVh3FmXLYuhtRSsFvg1JOjUszmrHNXA27zpjDU-j5KmzycnTNSUOx0YEqnzZo2COMABXNu0A9mTihrWLVHCJvSGOy_HdsZhbuP-KNFtiOzBrlxvsE_87BbzqNSMB7jnyhXc6dwlsp74QRKqdAmlSpBhA37IK9tZuekZs9UoPX1TCnqFK8MM-MEyjyQ-upHmbcn25lgQTUZQ.jpg"
+  },
+  {
+   "id": 45,
+   "start_sec": 496.64,
+   "duration_sec": 12.0,
+   "text": "",
+   "source": "card:cheklist",
+   "source_query": "карточка «cheklist» — кадр рисуется в облаке, фетч не нужен",
+   "card_text": "Их уже задерживали, затем освободили, а приблизительно через две недели снова вернули под арест."
+  },
+  {
+   "id": 46,
+   "start_sec": 508.64,
+   "duration_sec": 11.316,
+   "text": "",
+   "source": "web_search",
+   "source_query": "полиция Австрии изъятые телефоны компьютеры Вена 2026"
+  },
+  {
+   "id": 47,
+   "start_sec": 519.96,
+   "duration_sec": 11.36,
+   "text": "",
+   "source": "web_search",
+   "source_query": "суд Вены расследование похищений Украина 2026"
+  },
+  {
+   "id": 48,
+   "start_sec": 531.32,
+   "duration_sec": 11.6,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "полиция Австрии операция Вена украинские граждане"
+  },
+  {
+   "id": 49,
+   "start_sec": 542.92,
+   "duration_sec": 12.32,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "оборонная компания Destinus штаб Хенгело"
+  },
+  {
+   "id": 50,
+   "start_sec": 555.24,
+   "duration_sec": 12.48,
+   "text": "",
+   "source": "direct_url",
+   "source_query": "https://cdn4.telesco.pe/file/nZ1G9dQi87leN8hsCbWJ5kt376ghlCmKcG881mlP5Ptjh8AUOYPSiGpACS32aUuTIrhhFkiZFMfnQEX7g79H11J7U9sJr1KbhrMsgNTIhz7f016pCTIu2o7XnyvvlZB039vzhpEgEC3Ylm7bYWvzePLrg042b4kUHUcEn8KC-Z9ijIipuBoGsuQat74RS3sGkZzwiwW-CYaNs_Sd9Uo5nol-SNV111ZT3R8DJqrv2fGVCchVGCkxMVXoeyxYft5UPcgzIyRnFwk1aBJnV2lcADbQlKZvVEI7AVStCFft3_f3h6KUN66CI7UOd3n-l4yyiB68VFcd5FTf8uy8sl1aUQ.jpg"
+  },
+  {
+   "id": 51,
+   "start_sec": 567.72,
+   "duration_sec": 10.56,
+   "text": "",
+   "source": "web_search",
+   "source_query": "мэрия Хенгело компания Destinus оценка угроз 2026"
+  },
+  {
+   "id": 52,
+   "start_sec": 578.28,
+   "duration_sec": 11.88,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "сотрудники Destinus инструктаж Украина 2026"
+  },
+  {
+   "id": 53,
+   "start_sec": 590.16,
+   "duration_sec": 12.24,
+   "text": "",
+   "source": "web_search",
+   "source_query": "жители Хенгело обращения из-за Destinus"
+  },
+  {
+   "id": 54,
+   "start_sec": 602.4,
+   "duration_sec": 13.44,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "мэрия Хенгело Нидерланды здание"
+  },
+  {
+   "id": 55,
+   "start_sec": 615.84,
+   "duration_sec": 11.36,
+   "text": "",
+   "source": "web_search",
+   "source_query": "терминал спутниковой связи HiSKY Крымский мост 2026"
+  },
+  {
+   "id": 56,
+   "start_sec": 627.2,
+   "duration_sec": 12.32,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "спутниковый терминал антенна связи"
+  },
+  {
+   "id": 57,
+   "start_sec": 639.52,
+   "duration_sec": 11.76,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "центр управления спутниковой связью Россия"
+  },
+  {
+   "id": 58,
+   "start_sec": 651.28,
+   "duration_sec": 10.64,
+   "text": "",
+   "source": "web_search",
+   "source_query": "спутники группировки Рассвет Россия запуск 2026"
+  },
+  {
+   "id": 59,
+   "start_sec": 661.92,
+   "duration_sec": 12.607,
+   "text": "",
+   "source": "card:pie",
+   "source_query": "карточка «pie» — кадр рисуется в облаке, фетч не нужен",
+   "card_text": "Сейчас, по сведениям газеты, действуют тридцать аппаратов из тридцати двух выведенных на орбиту. Над Украиной связь пока доступна приблизительно сорок минут за один сеанс."
+  },
+  {
+   "id": 60,
+   "start_sec": 674.53,
+   "duration_sec": 13.44,
+   "text": "",
+   "source": "web_search",
+   "source_query": "ракета со спутниками Рассвет стартовая площадка"
+  },
+  {
+   "id": 61,
+   "start_sec": 687.97,
+   "duration_sec": 12.88,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "морской беспилотник со спутниковой антенной"
+  },
+  {
+   "id": 62,
+   "start_sec": 700.85,
+   "duration_sec": 12.88,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "оператор беспилотника центр управления Санкт-Петербург"
+  },
+  {
+   "id": 63,
+   "start_sec": 713.73,
+   "duration_sec": 11.12,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "аэропорт Хитроу Лондон"
+  },
+  {
+   "id": 64,
+   "start_sec": 724.85,
+   "duration_sec": 12.72,
+   "text": "",
+   "source": "card:krupnoe_chislo",
+   "source_query": "карточка «krupnoe_chislo» — кадр рисуется в облаке, фетч не нужен",
+   "card_text": "К две тысячи тридцать шестому году она должна включать ещё двести сорок аппаратов."
+  },
+  {
+   "id": 65,
+   "start_sec": 737.57,
+   "duration_sec": 10.531,
+   "text": "",
+   "source": "web_search",
+   "source_query": "современный ракетный завод Россия цех 2026",
+   "card_text": "По данным The Times, украинская разведка определила сорок девять российских предприятий, связанных с обоими проектами."
+  },
+  {
+   "id": 66,
+   "start_sec": 748.1,
+   "duration_sec": 11.2,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "космодром Плесецк Россия"
+  },
+  {
+   "id": 67,
+   "start_sec": 759.3,
+   "duration_sec": 11.298,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "ракета на стартовой площадке космодром Плесецк 2026"
+  },
+  {
+   "id": 68,
+   "start_sec": 770.59,
+   "duration_sec": 11.902,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "оператор за пультом центр управления полётами Россия"
+  },
+  {
+   "id": 69,
+   "start_sec": 782.5,
+   "duration_sec": 11.726,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "современный сборочный цех спутников Россия 2026"
+  },
+  {
+   "id": 70,
+   "start_sec": 794.22,
+   "duration_sec": 13.314,
+   "text": "",
+   "source": "web_search",
+   "source_query": "спутник Obria Nano запуск SpaceX"
+  },
+  {
+   "id": 71,
+   "start_sec": 807.54,
+   "duration_sec": 12.115,
+   "text": "",
+   "source": "card:stroki_faktov",
+   "source_query": "карточка «stroki_faktov» — кадр рисуется в облаке, фетч не нужен",
+   "card_text": "Полноценное развёртывание этой сети, согласно оценкам, приведённым The Times, потребует от двух до пяти лет и нескольких сотен миллионов евро."
+  },
+  {
+   "id": 72,
+   "start_sec": 819.65,
+   "duration_sec": 12.32,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "спутниковая лаборатория Украины инженеры"
+  },
+  {
+   "id": 73,
+   "start_sec": 831.97,
+   "duration_sec": 12.08,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Зеленский выступление перед украинскими военными"
+  },
+  {
+   "id": 74,
+   "start_sec": 844.05,
+   "duration_sec": 10.08,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "главы Евросоюза и Зеленский саммит Брюссель"
+  },
+  {
+   "id": 75,
+   "start_sec": 854.13,
+   "duration_sec": 10.72,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "военный корабль Германии в Балтийском море"
+  },
+  {
+   "id": 76,
+   "start_sec": 864.85,
+   "duration_sec": 11.84,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "австрийская прокуратура здание Вена"
+  },
+  {
+   "id": 77,
+   "start_sec": 876.69,
+   "duration_sec": 12.606,
+   "text": "",
+   "source": "web_search",
+   "source_query": "спутниковая сеть дальней связи беспилотников"
+  },
+  {
+   "id": 78,
+   "start_sec": 889.3,
+   "duration_sec": 12.08,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Урсула фон дер Ляйен саммит Евросоюза здание Европа Брюссель"
+  },
+  {
+   "id": 79,
+   "start_sec": 901.38,
+   "duration_sec": 11.223,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "саммит Евросоюза и Украины Брюссель"
+  }
+ ]
+}
