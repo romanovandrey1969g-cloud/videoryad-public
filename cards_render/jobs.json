@@ -1,0 +1,72 @@
+[
+ {
+  "scene": 44,
+  "view": "charts.network",
+  "dur": 11.5,
+  "anim": 11.5,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "nodes": [
+    {
+     "id": "Главным",
+     "label": "Главным",
+     "weight": 1.0
+    },
+    {
+     "id": "Службой",
+     "label": "Службой",
+     "weight": 2.0
+    },
+    {
+     "id": "Украины",
+     "label": "Украины",
+     "weight": 1.0
+    }
+   ],
+   "links": [
+    {
+     "from": "Главным",
+     "to": "Службой",
+     "weight": 1.0
+    },
+    {
+     "from": "Службой",
+     "to": "Украины",
+     "weight": 1.0
+    }
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 48,
+  "view": "sceny.pechat",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.4,
+  "channel": "ПЛАНЕТА",
+  "watermark": "ПЛАНЕТА",
+  "cfg": {
+   "view": "pechat",
+   "seconds": 11.4,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Киев в тот же момент закрепляет законом",
+    "channel": "ПЛАНЕТА",
+    "watermark": "ПЛАНЕТА",
+    "dur": 11.4,
+    "stamp": "утверждено"
+   }
+  },
+  "kwargs": {
+   "text": "Киев в тот же момент закрепляет законом",
+   "channel": "ПЛАНЕТА",
+   "watermark": "ПЛАНЕТА",
+   "dur": 11.4,
+   "stamp": "утверждено"
+  }
+ }
+]
