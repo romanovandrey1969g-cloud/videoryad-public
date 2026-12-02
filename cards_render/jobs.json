@@ -1,0 +1,147 @@
+[
+ {
+  "scene": 12,
+  "view": "charts.pie",
+  "dur": 12.38,
+  "anim": 12.38,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "segments": [
+    {
+     "label": "Через этот мост",
+     "value": 20.0
+    },
+    {
+     "label": "Остальные маршруты",
+     "value": 80.0
+    }
+   ],
+   "unit": "%",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 26,
+  "view": "doc",
+  "dur": 11.86,
+  "anim": 3.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Без света, по данным городской администрации, оставались около шестидесяти процентов потребителей",
+   "mark": "АДМИНИСТРАЦИИ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 31,
+  "view": "krupnoe_chislo",
+  "dur": 12.86,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.86,
+   "value": "68%",
+   "accent": "украинцев",
+   "kick": "готовы терпеть войну сколько потребуется (опрос КМИС)",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 41,
+  "view": "otbivka",
+  "dur": 13.78,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.78,
+   "accent": "СТРАХОВЩИКИ",
+   "value": "2",
+   "kick": "Лондон",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 47,
+  "view": "zal_g18",
+  "dur": 12.51,
+  "anim": 12.51,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.51,
+   "sheets": [],
+   "text": "Первый уровень фонда партнёров",
+   "value": "4 млрд $",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 52,
+  "view": "charts.cartogram",
+  "dur": 12.76,
+  "anim": 12.76,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "data": [
+    "Турция",
+    "Румыния",
+    "Болгария",
+    "Грузия"
+   ],
+   "accent": [
+    "Турция"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 56,
+  "view": "zal_schetchik",
+  "dur": 10.29,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.29,
+   "sheets": [],
+   "text": "Один и тот же страховой риск",
+   "value": "10 раз",
+   "value_sub": "ДОРОЖЕ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 68,
+  "view": "pereskaz",
+  "dur": 10.64,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.64,
+   "items": [
+    "Сначала платят государства и банки развития",
+    "Когда риск станет приемлемым — возвращаются частные страховщики"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
