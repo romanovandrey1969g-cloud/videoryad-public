@@ -1,0 +1,68 @@
+[
+ {
+  "scene": 24,
+  "view": "sceny.tribuna",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 18.6,
+  "channel": "ПЛАНЕТА",
+  "watermark": "ПЛАНЕТА",
+  "cfg": {
+   "view": "tribuna",
+   "seconds": 18.6,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Советы не бесплатны",
+    "channel": "ПЛАНЕТА",
+    "watermark": "ПЛАНЕТА",
+    "dur": 18.6,
+    "role": "дипломат"
+   }
+  },
+  "kwargs": {
+   "text": "Советы не бесплатны",
+   "channel": "ПЛАНЕТА",
+   "watermark": "ПЛАНЕТА",
+   "dur": 18.6,
+   "role": "дипломат"
+  }
+ },
+ {
+  "scene": 42,
+  "view": "zal_makety",
+  "dur": 12.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 12.0,
+   "sheets": [],
+   "text": "Гавани модернизируются",
+   "makety": [
+    "корабль=ПОРТЫ",
+    "лэп=СВЕТ"
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 57,
+  "view": "zal_pol",
+  "dur": 18.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 18.0,
+   "sheets": [],
+   "text": "Партнёры листают договор",
+   "na_polu": "ИСКЛЮЧЕНИЕ",
+   "watermark": "ПЛАНЕТА"
+  }
+ }
+]
