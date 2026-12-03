@@ -1,0 +1,22 @@
+[
+ {
+  "scene": 9,
+  "view": "video_okno.video_okno",
+  "dur": 15.1,
+  "anim": 15.1,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "video": "cards/photo/card_009.mp4",
+   "rows": [
+    "Видео: заявление по ПВО"
+   ],
+   "caption": "Польша может уничтожать ракеты над Украиной",
+   "side": "left",
+   "map_span": 14.0,
+   "dur": 15.1,
+   "watermark": "ПЛАНЕТА"
+  }
+ }
+]
