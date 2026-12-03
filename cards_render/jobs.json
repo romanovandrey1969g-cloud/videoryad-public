@@ -1,0 +1,132 @@
+[
+ {
+  "scene": 22,
+  "view": "sceny.repliki",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.0,
+  "channel": "ПЛАНЕТА",
+  "watermark": "ПЛАНЕТА",
+  "cfg": {
+   "view": "repliki",
+   "seconds": 11.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Рубио не зовёт тридцать стран",
+    "channel": "ПЛАНЕТА",
+    "watermark": "ПЛАНЕТА",
+    "dur": 11.0,
+    "repliki_": [
+     "Рубио>Владислав",
+     "Если Польша хочет стрелять"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Рубио не зовёт тридцать стран",
+   "channel": "ПЛАНЕТА",
+   "watermark": "ПЛАНЕТА",
+   "dur": 11.0,
+   "repliki_": [
+    "Рубио>Владислав",
+    "Если Польша хочет стрелять"
+   ]
+  }
+ },
+ {
+  "scene": 24,
+  "view": "sceny.tribuna",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 18.6,
+  "channel": "ПЛАНЕТА",
+  "watermark": "ПЛАНЕТА",
+  "cfg": {
+   "view": "tribuna",
+   "seconds": 18.6,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Советы не бесплатны",
+    "channel": "ПЛАНЕТА",
+    "watermark": "ПЛАНЕТА",
+    "dur": 18.6,
+    "role": "представитель альянса"
+   }
+  },
+  "kwargs": {
+   "text": "Советы не бесплатны",
+   "channel": "ПЛАНЕТА",
+   "watermark": "ПЛАНЕТА",
+   "dur": 18.6,
+   "role": "представитель альянса"
+  }
+ },
+ {
+  "scene": 34,
+  "view": "bars",
+  "dur": 12.9,
+  "anim": 12.9,
+  "tail_zoom": 0.0,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {},
+  "mode": "cli",
+  "script": "build_chart_bars.py",
+  "cfg": {
+   "title": "",
+   "caption": "",
+   "seconds": 12.9,
+   "bars": [
+    {
+     "label": "РЕЗЕРВИСТЫ",
+     "value": 0.4,
+     "color": "4A90E2"
+    },
+    {
+     "label": "ВОЙСКА",
+     "value": 0.6,
+     "color": "48BB78"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 42,
+  "view": "zal_makety",
+  "dur": 12.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 12.0,
+   "sheets": [],
+   "text": "Гавани модернизируются",
+   "makety": [
+    "корабль=ФЛОТ",
+    "лэп=ЭНЕРГИЯ"
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 57,
+  "view": "zal_pol",
+  "dur": 18.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 18.0,
+   "sheets": [],
+   "text": "Листают договор, ищут абзац",
+   "na_polu": "ИСКЛЮЧЕНИЕ",
+   "watermark": "ПЛАНЕТА"
+  }
+ }
+]
