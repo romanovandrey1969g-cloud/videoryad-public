@@ -1,0 +1,37 @@
+[
+ {
+  "scene": 8,
+  "view": "sceny.lenta",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 12.8,
+  "channel": "ПЛАНЕТА",
+  "watermark": "ПЛАНЕТА",
+  "cfg": {
+   "view": "lenta",
+   "seconds": 12.8,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Державы молчат о планах Киева",
+    "channel": "ПЛАНЕТА",
+    "watermark": "ПЛАНЕТА",
+    "dur": 12.8,
+    "soobshcheniya": [
+     "Молчание держав",
+     "Риск при себе"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Державы молчат о планах Киева",
+   "channel": "ПЛАНЕТА",
+   "watermark": "ПЛАНЕТА",
+   "dur": 12.8,
+   "soobshcheniya": [
+    "Молчание держав",
+    "Риск при себе"
+   ]
+  }
+ }
+]
