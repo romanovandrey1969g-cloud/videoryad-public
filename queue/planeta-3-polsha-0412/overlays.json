@@ -1,0 +1,100 @@
+{
+  "2": {
+    "text": {
+      "words": "ПРЕДЛОЖЕНИЕ РУБИО",
+      "color": "red",
+      "pos": "ml",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "сбивать ракеты над Украиной",
+      "approved": true
+    }
+  },
+  "13": {
+    "text": {
+      "words": "ГРАНИЦА НАТО",
+      "color": "green",
+      "pos": "ml",
+      "font": "default",
+      "sound": "mashinka",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "где кончается защита альянса",
+      "approved": true
+    }
+  },
+  "19": {
+    "text": {
+      "words": "РЕАКЦИЯ МОСКВЫ",
+      "color": "orange",
+      "pos": "ml",
+      "font": "default",
+      "sound": "pshik",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "как считать польский расчёт",
+      "approved": true
+    }
+  },
+  "38": {
+    "text": {
+      "words": "АРМИЯ ПОЛЬШИ",
+      "color": "green",
+      "pos": "ml",
+      "font": "default",
+      "sound": "zatvor",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "триста тысяч плюс резерв",
+      "approved": true
+    }
+  },
+  "43": {
+    "text": {
+      "words": "ПОЛЬСКАЯ БАЛТИКА",
+      "color": "green",
+      "pos": "ml",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "морская программа Туска",
+      "approved": true
+    }
+  },
+  "49": {
+    "text": {
+      "words": "ОТВЕТ МОСКВЫ",
+      "color": "orange",
+      "pos": "ml",
+      "font": "default",
+      "sound": "pop",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "захарова о заявлении туска",
+      "approved": true
+    }
+  },
+  "51": {
+    "text": {
+      "words": "ЧЬЁ ЭТО МОРЕ",
+      "color": "yellow",
+      "pos": "ml",
+      "font": "default",
+      "sound": "mashinka",
+      "at": 0.5,
+      "scale": 1.0,
+      "style": "mask_plate",
+      "sub": "шутка про причалы",
+      "approved": true
+    }
+  }
+}
