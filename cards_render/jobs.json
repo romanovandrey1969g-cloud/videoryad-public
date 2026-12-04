@@ -1,0 +1,39 @@
+[
+ {
+  "scene": 30,
+  "view": "pereskaz",
+  "dur": 10.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.2,
+   "items": [
+    "Тратит на войну Россия",
+    "Растут налоги",
+    "Дорожает жизнь",
+    "Хуже настроение"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "zal_pol",
+  "dur": 3.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 3.5,
+   "sheets": [],
+   "text": "Не только танкер",
+   "na_polu": "СИСТЕМА",
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
