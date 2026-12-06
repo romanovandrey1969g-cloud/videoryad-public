@@ -1,0 +1,111 @@
+{
+  "anchor": "top",
+  "1": {
+    "text": {
+      "words": "СПИСОК ВАЖНЫХ",
+      "color": "yellow",
+      "pos": "tc",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 2.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "9": {
+    "text": {
+      "words": "ПОИСК ДЕНЕГ",
+      "color": "orange",
+      "pos": "tl",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 2.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "17": {
+    "text": {
+      "words": "ЦЕНЫ РАСТУТ",
+      "color": "red",
+      "pos": "tr",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 2.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "28": {
+    "text": {
+      "words": "НЕТ РАБОТЫ",
+      "color": "green",
+      "pos": "tc",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 2.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "36": {
+    "text": {
+      "words": "ПЯТЬ ПРОТИВ",
+      "color": "yellow",
+      "pos": "tl",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 2.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "49": {
+    "text": {
+      "words": "ОРУЖИЕ В КОСМОСЕ",
+      "color": "orange",
+      "pos": "tr",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 2.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "60": {
+    "text": {
+      "words": "ШТАТ РАССВЕТА",
+      "color": "white",
+      "pos": "tc",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 2.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "71": {
+    "text": {
+      "words": "В КИЕВЕ ПАНИКА",
+      "color": "yellow",
+      "pos": "tl",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 2.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  },
+  "75": {
+    "text": {
+      "words": "ВОЙНА ВЕЗДЕ",
+      "color": "white",
+      "pos": "tr",
+      "font": "default",
+      "sound": "whoosh",
+      "at": 2.0,
+      "scale": 1.0,
+      "approved": true
+    }
+  }
+}
