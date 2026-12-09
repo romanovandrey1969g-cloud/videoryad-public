@@ -1,0 +1,827 @@
+[
+ {
+  "scene": 4,
+  "view": "strike",
+  "dur": 11.7,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Европа ни при чём, Европа просто помогает и защищает демократию",
+   "struck": "ни при чём",
+   "fix": "воюет через посредника",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 5,
+  "view": "vyrezka.figura",
+  "dur": 10.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "cards/photo/card_005.jpg",
+   "author": "Антониу Коста",
+   "kick": "саммит ЕС . 17-18 декабря",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 10,
+  "view": "quote",
+  "dur": 13.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Посредник? Или всё-таки участник?",
+   "kick": "вопрос дня",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 11,
+  "view": "cinematic.dossier",
+  "dur": 9.9,
+  "anim": 9.9,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "case": "ДЖОН РЭТКЛИФФ",
+   "rows": [
+    "Джон Рэтклифф — директор ЦРУ",
+    "летом разведка США фиксировала стратегический тупик на Украине",
+    "Путин получал более оптимистичные доклады",
+    "Кремль: Рэтклифф не владеет полной картиной"
+   ],
+   "title": "ДОСЬЕ",
+   "photo": "cards/photo/card_011.jpg",
+   "stamp": "ПЕРВОИСТОЧНИК",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 18,
+  "view": "sceny.repliki",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.9,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "repliki",
+   "seconds": 11.9,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Две версии одной войны",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 11.9,
+    "repliki_": [
+     "Москва=постепенное продвижение",
+     "Киев=сдерживание наступления",
+     "Трамп=должен решать, кому верить"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Две версии одной войны",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 11.9,
+   "repliki_": [
+    "Москва=постепенное продвижение",
+    "Киев=сдерживание наступления",
+    "Трамп=должен решать, кому верить"
+   ]
+  }
+ },
+ {
+  "scene": 25,
+  "view": "krupnoe_chislo",
+  "dur": 11.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.9,
+   "value": "8000",
+   "accent": "военнослужащих",
+   "kick": "НАТО Steadfast Duel",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 26,
+  "view": "karta_koltso",
+  "dur": 11.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.8,
+   "lon_c": 25.75,
+   "lat_c": 61.92,
+   "span": 50.0,
+   "country": "Финляндия",
+   "accent": "Финляндия",
+   "kick": "Заполярье . 100 км от границы РФ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 27,
+  "view": "charts.cartogram",
+  "dur": 13.1,
+  "anim": 13.1,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "data": [
+    "Финляндия",
+    "Швеция",
+    "Великобритания",
+    "Франция"
+   ],
+   "accent": [
+    "Финляндия"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 28,
+  "view": "stroki_faktov",
+  "dur": 13.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.4,
+   "items": [
+    "Штаб=постоянно в Финляндии",
+    "Подразделения=в Швеции",
+    "Сейчас=около 350 человек",
+    "При необходимости=до 5000"
+   ],
+   "kick": "группировка Lapland Steel",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "bars",
+  "dur": 10.9,
+  "anim": 10.9,
+  "tail_zoom": 0.0,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {},
+  "mode": "cli",
+  "script": "build_chart_bars.py",
+  "cfg": {
+   "title": "",
+   "caption": "",
+   "seconds": 10.9,
+   "bars": [
+    {
+     "label": "СЕЙЧАС НА МЕСТЕ",
+     "value": 0.07,
+     "color": "EABD23"
+    },
+    {
+     "label": "ПРИ РАЗВЁРТЫВАНИИ",
+     "value": 1.0,
+     "color": "B92526"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 32,
+  "view": "cheklist",
+  "dur": 13.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.1,
+   "items": [
+    "+Самолёты рассредоточены по 10 аэродромам",
+    "+Автотрассы отработаны как запасные ВПП",
+    "?Обычный плановый парад"
+   ],
+   "kick": "если бы так готовилась Россия",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "bullets",
+  "dur": 13.2,
+  "anim": 13.2,
+  "tail_zoom": 0.06,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "kick": "если бы так готовилась Россия",
+   "watermark": "5 МИНУТ",
+   "items": [
+    "Те же тысячи военных",
+    "Те же аэродромы",
+    "Те же постоянные штабы",
+    "Те же танковые бригады",
+    "Те же тренировки по развёртыванию"
+   ]
+  }
+ },
+ {
+  "scene": 34,
+  "view": "tape",
+  "dur": 12.2,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Исключительно оборонительный альянс",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 36,
+  "view": "liniya_do_daty",
+  "dur": 12.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.3,
+   "value": "2027",
+   "accent": "полная боеготовность бригады",
+   "kick": "45-я танковая, Литва",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 37,
+  "view": "duel",
+  "dur": 13.3,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "top": {
+    "who": "Дипломаты",
+    "text": "условия окончания войны не согласованы",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "Армии",
+    "text": "контингент для Украины уже тренируют",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 39,
+  "view": "otschet_dney",
+  "dur": 12.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.3,
+   "accent": "КОМПАНИЙ",
+   "value": "100",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 40,
+  "view": "sceny.relsy",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.1,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "relsy",
+   "seconds": 11.1,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "НАТО наращивает темп",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 11.1,
+    "sobytiya": [
+     "Resolute Reforger — быстрое развёртывание",
+     "январь 2027 — новая партия Storm Shadow"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "НАТО наращивает темп",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 11.1,
+   "sobytiya": [
+    "Resolute Reforger — быстрое развёртывание",
+    "январь 2027 — новая партия Storm Shadow"
+   ]
+  }
+ },
+ {
+  "scene": 42,
+  "view": "paper_hand",
+  "dur": 13.5,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Мартин Херем: война с Россией может начаться уже в 2028 году",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 46,
+  "view": "devices.device_scene",
+  "dur": 12.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "content_path": "cards/photo/card_046.jpg",
+   "items": [
+    "ракета ПВО — 300-500 тыс. евро",
+    "целей за неделю — 1500",
+    "итог — 450-750 млн евро"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 48,
+  "view": "charts.slope",
+  "dur": 11.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "items": [
+    {
+     "label": "ракета ПВО",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "беспилотник"
+    },
+    {
+     "label": "дорого и медленно",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "дёшево и быстро"
+    }
+   ],
+   "left_label": "Было",
+   "right_label": "Стало",
+   "source": "Мартин Херем",
+   "sobytiya": true,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 49,
+  "view": "paper_typed",
+  "dur": 12.0,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Дольше недели такую войну мы не выдержим. И поэтому готовимся именно к ней",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 50,
+  "view": "zal_pol",
+  "dur": 12.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.9,
+   "sheets": [],
+   "text": "Там осталось только две кнопки",
+   "na_polu": "ЕЩЁ БОЛЬШЕ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 54,
+  "view": "charts.network",
+  "dur": 11.2,
+  "anim": 11.2,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "nodes": [
+    {
+     "id": "Россия",
+     "label": "Россия",
+     "weight": 2.0
+    },
+    {
+     "id": "Беспилотники",
+     "label": "Беспилотники",
+     "weight": 2.0
+    },
+    {
+     "id": "НАТО",
+     "label": "НАТО",
+     "weight": 2.0
+    },
+    {
+     "id": "Ракеты",
+     "label": "Ракеты",
+     "weight": 2.0
+    }
+   ],
+   "links": [
+    {
+     "from": "Россия",
+     "to": "Беспилотники",
+     "weight": 1.0
+    },
+    {
+     "from": "НАТО",
+     "to": "Беспилотники",
+     "weight": 1.0
+    },
+    {
+     "from": "Россия",
+     "to": "Ракеты",
+     "weight": 1.0
+    },
+    {
+     "from": "НАТО",
+     "to": "Ракеты",
+     "weight": 1.0
+    }
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 55,
+  "view": "pustaya_shkala",
+  "dur": 10.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.7,
+   "items": [
+    "ПВО=СРОК:",
+    "Бюджет=СРОК:",
+    "Мир=СРОК:"
+   ],
+   "itog": "сроков нет",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 56,
+  "view": "zal_schetchik",
+  "dur": 11.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.2,
+   "sheets": [],
+   "text": "РЕЗЕРВНЫЙ ФОНД ЕС",
+   "value": "395",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 57,
+  "view": "charts.waterfall",
+  "dur": 11.2,
+  "anim": 11.2,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "start": {
+    "label": "Резерв ЕС",
+    "value": 395.0
+   },
+   "steps": [
+    {
+     "label": "Было Украине 7 лет",
+     "value": 100.0
+    },
+    {
+     "label": "Теперь Украине 2028-2034",
+     "value": 395.0
+    }
+   ],
+   "end": {
+    "label": "ИТОГ"
+   },
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 58,
+  "view": "doc",
+  "dur": 10.8,
+  "anim": 3.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Резерв создан для помощи странам ЕС во время кризисов. Теперь его хотят направить на Украину в 2028-2034 годах",
+   "mark": "2028-2034",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 59,
+  "view": "zal_shkala",
+  "dur": 12.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.5,
+   "sheets": [],
+   "text": "БЫЛО 100 МЛРД НА 7 ЛЕТ",
+   "value": "100",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 60,
+  "view": "sortirovka",
+  "dur": 11.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.4,
+   "left": "Берлин спешит",
+   "right": "Выборы могут всё изменить",
+   "items": [
+    "закрепить помощь Украине до апреля 2027",
+    "возможная победа Марин Ле Пен"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 61,
+  "view": "hronologiya",
+  "dur": 11.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.7,
+   "items": [
+    "11 декабря=проект бюджета",
+    "17-18 декабря=саммит лидеров ЕС",
+    "апрель 2027=выборы во Франции"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 62,
+  "view": "sceny.mehanizm",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 13.4,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "mehanizm",
+   "seconds": 13.4,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Никто один не остановит кредиты",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 13.4,
+    "pary": [
+     "Венгрия и Словакия=против",
+     "Большинство=давит"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Никто один не остановит кредиты",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 13.4,
+   "pary": [
+    "Венгрия и Словакия=против",
+    "Большинство=давит"
+   ]
+  }
+ },
+ {
+  "scene": 63,
+  "view": "marker_serif",
+  "dur": 12.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Деньги общие. Риски общие",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 65,
+  "view": "pull",
+  "dur": 10.8,
+  "anim": 2.6,
+  "tail_zoom": 0.05,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Правильно ли пускать кризисный резерв ЕС на финансирование Украины?",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 66,
+  "view": "timeline",
+  "dur": 12.4,
+  "anim": 12.4,
+  "tail_zoom": 0.06,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "watermark": "5 МИНУТ",
+   "title": "После саммита",
+   "events": [
+    {
+     "date": "сейчас",
+     "text": "проект бюджета готов"
+    },
+    {
+     "date": "после саммита",
+     "text": "предложение перемирия Москве"
+    },
+    {
+     "date": "дальше",
+     "text": "военные расходы растут"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 67,
+  "view": "polosy",
+  "dur": 12.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.2,
+   "items": [
+    "За одним столом=Перемирие",
+    "За другим=Военные приготовления на годы вперёд"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 68,
+  "view": "forces",
+  "dur": 11.7,
+  "anim": 11.7,
+  "tail_zoom": 0.06,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "watermark": "5 МИНУТ",
+   "title": "Одновременно",
+   "rows": [
+    {
+     "who": "Армии",
+     "want": "тренируются к 2027-2028"
+    },
+    {
+     "who": "Политики",
+     "want": "обсуждают ПВО"
+    },
+    {
+     "who": "Бюджетники",
+     "want": "ищут сотни миллиардов"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 69,
+  "view": "zona_svechenie",
+  "dur": 12.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "accent": "Литва",
+   "lon_c": 23.88,
+   "lat_c": 55.17,
+   "country": "Литва",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 70,
+  "view": "zal_makety",
+  "dur": 11.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.3,
+   "sheets": [],
+   "text": "Всё уже посчитано",
+   "makety": [
+    "самолёт=СРОКИ ЕСТЬ",
+    "ракета=ЦЕНА ИЗВЕСТНА"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 71,
+  "view": "zal_slova",
+  "dur": 12.73,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.73,
+   "sheets": [],
+   "text": "ОСТАЛОСЬ САМОЕ СЛОЖНОЕ",
+   "na_polu": "НЕ ВОЕВАТЬ",
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
