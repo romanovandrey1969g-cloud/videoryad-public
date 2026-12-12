@@ -1,0 +1,817 @@
+[
+ {
+  "scene": 2,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 7.3,
+  "anim": 7.3,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "video": "cards/photo/card_002.mp4",
+   "rows": [
+    "взрыв автомобиля",
+    "четверо погибших"
+   ],
+   "kick": "11 декабря",
+   "title": "ЦЕНТР КИЕВА",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 7.3,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 4,
+  "view": "strike",
+  "card_view": "strike",
+  "dur": 6.0,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Сначала писали, что среди погибших — Виталий Демедюк. Версия рассыпалась",
+   "struck": "Виталий Демедюк",
+   "fix": "ошибка",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 15,
+  "view": "bullets",
+  "dur": 15.6,
+  "anim": 15.6,
+  "tail_zoom": 0.06,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "kick": "Погибли вместе с Сирченко",
+   "watermark": "5 МИНУТ",
+   "items": [
+    "Богдан Калинюк — подполковник",
+    "Виктор Романюк — майор, галерист-доброволец"
+   ]
+  }
+ },
+ {
+  "scene": 17,
+  "view": "sceny.lenta",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 12.0,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "lenta",
+   "seconds": 12.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Машина принадлежала Копейкину",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 12.0,
+    "soobshcheniya": [
+     "Hyundai Santa Fe",
+     "владелец — Виктор Копейкин, 66 лет"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Машина принадлежала Копейкину",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 12.0,
+   "soobshcheniya": [
+    "Hyundai Santa Fe",
+    "владелец — Виктор Копейкин, 66 лет"
+   ]
+  }
+ },
+ {
+  "scene": 18,
+  "view": "shkala_vremeni",
+  "card_view": "shkala_vremeni",
+  "dur": 5.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "marks": [
+    "2018=паспорт РФ получен в Крыму",
+    "2025=паспорт обновлён"
+   ],
+   "spans": [],
+   "thumbs": [],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 22,
+  "view": "tape",
+  "card_view": "tape",
+  "dur": 8.0,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Военный пенсионер, имеющий многочисленные связи с Россией",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 23,
+  "view": "zal_efir",
+  "card_view": "zal_efir",
+  "dur": 16.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 16.4,
+   "sheets": [],
+   "text": "Зеленский задал рамку подозрения",
+   "say": "Военный пенсионер со связями с Россией",
+   "author": "Владимир Зеленский",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 24,
+  "view": "duel",
+  "card_view": "duel",
+  "dur": 12.3,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "top": {
+    "who": "",
+    "text": "а когда разговор заходит о верхушке украинской армии",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "",
+    "text": "И тут даже не надо ничего выдумывать",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 25,
+  "view": "pull",
+  "card_view": "pull",
+  "dur": 12.6,
+  "anim": 2.6,
+  "tail_zoom": 0.05,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Зеленский сам вынес российские связи на первый план — значит, правило теперь общее для всех",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 26,
+  "view": "quote",
+  "card_view": "quote",
+  "dur": 8.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "У другого связи с Россией просто биография, которую лучше лишний раз не обсуждать",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 27,
+  "view": "forces",
+  "dur": 13.1,
+  "anim": 13.1,
+  "tail_zoom": 0.06,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "kick": "Другая версия",
+   "watermark": "5 МИНУТ",
+   "title": "Что говорит Безуглая",
+   "rows": [
+    {
+     "who": "БЕЗУГЛАЯ",
+     "want": "вопросы к Сирченко"
+    },
+    {
+     "who": "ВЕРСИЯ",
+     "want": "не только российский след"
+    },
+    {
+     "who": "ЛИНИЯ",
+     "want": "внутренняя разборка"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 28,
+  "view": "sceny.prolog",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 9.7,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "prolog",
+   "seconds": 9.7,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Он слишком много знал?",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 9.7
+   }
+  },
+  "kwargs": {
+   "text": "Он слишком много знал?",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 9.7
+  }
+ },
+ {
+  "scene": 31,
+  "view": "torn_split.torn_split",
+  "card_view": "torn",
+  "dur": 16.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "a_path": "cards/photo/card_031.jpg",
+   "b_path": "cards/photo/card_031_2.jpg",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 32,
+  "view": "stena_ulik",
+  "card_view": "stena_ulik",
+  "dur": 10.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.2,
+   "items": [
+    "cards/photo/card_032.jpg",
+    "cards/photo/card_032_2.jpg",
+    "cards/photo/card_032_3.jpg"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "kartoteka",
+  "card_view": "kartoteka",
+  "dur": 11.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.2,
+   "accent": "Марьяна Безуглая",
+   "kick": "вопрос в публичное поле",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 34,
+  "view": "zal_slova",
+  "card_view": "zal_slova",
+  "dur": 15.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 15.4,
+   "sheets": [],
+   "text": "ЕСЛИ ДОБРАЛИСЬ ДО ГЕНЕРАЛА",
+   "na_polu": "ЗАВТРА — ЛЮБОЙ ДРУГОЙ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 35,
+  "view": "pereskaz",
+  "card_view": "pereskaz",
+  "dur": 9.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 9.6,
+   "items": [
+    "Меньше верят в свою безопасность",
+    "Осторожнее выполняют спорные приказы",
+    "Появляется саботаж"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 36,
+  "view": "zal_g48",
+  "card_view": "zal_g48",
+  "dur": 12.0,
+  "anim": 12.0,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.0,
+   "sheets": [],
+   "text": "Это шире одной машины",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 37,
+  "view": "karta_brifing",
+  "card_view": "karta_brifing",
+  "dur": 15.9,
+  "anim": 15.9,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Когда генерал погибает в центре столицы, кабинет внезапно становится гораздо ближе к войне",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 38,
+  "view": "otbivka",
+  "card_view": "otbivka",
+  "dur": 9.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 9.3,
+   "accent": "Удобная версия",
+   "kick": "СБУ отчитывается об успехах",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 39,
+  "view": "shtamp_lestnica",
+  "card_view": "shtamp_lestnica",
+  "dur": 11.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.3,
+   "kick": "СБУ отчитывается",
+   "accent": "НЕСОВПАДЕНИЕ",
+   "items": [
+    "Спасают — по отчётам",
+    "Операции — раскрывают",
+    "Генерала — не уберегли"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 40,
+  "view": "dok_word",
+  "card_view": "dok_word",
+  "dur": 10.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Всё заканчивается совсем иначе",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 41,
+  "view": "krupnoe_chislo",
+  "card_view": "krupnoe_chislo",
+  "dur": 14.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 14.3,
+   "value": "51",
+   "accent": "ЛЕТ",
+   "kick": "Сергею Сирченко было",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 42,
+  "view": "tezisy_nomer",
+  "card_view": "tezisy_nomer",
+  "dur": 10.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.3,
+   "items": [
+    "Если не защищён командующий корпусом",
+    "То в чём смысл погон?"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 43,
+  "view": "sceny.prohod",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 10.8,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "prohod",
+   "seconds": 10.8,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Причём Сирченко оказался не один",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 10.8,
+    "tezisy": [
+     "взрывчатка оказалась внутри машины",
+     "погибли ещё трое военных"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Причём Сирченко оказался не один",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 10.8,
+   "tezisy": [
+    "взрывчатка оказалась внутри машины",
+    "погибли ещё трое военных"
+   ]
+  }
+ },
+ {
+  "scene": 44,
+  "view": "sceny.tribuna",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 13.1,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "tribuna",
+   "seconds": 13.1,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Кто знал состав группы?",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 13.1,
+    "role": "анонимный источник"
+   }
+  },
+  "kwargs": {
+   "text": "Кто знал состав группы?",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 13.1,
+   "role": "анонимный источник"
+  }
+ },
+ {
+  "scene": 45,
+  "view": "photo",
+  "dur": 12.0,
+  "anim": 12.0,
+  "tail_zoom": 0.0,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "kick": "Сергей Сирченко",
+   "watermark": "5 МИНУТ",
+   "photo": "cards/photo/card_045.jpg",
+   "lines": [
+    "бригадный генерал"
+   ]
+  }
+ },
+ {
+  "scene": 46,
+  "view": "charts.slope",
+  "card_view": "slope",
+  "dur": 8.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "items": [
+    {
+     "label": "военный пенсионер",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "гражданство РФ"
+    },
+    {
+     "label": "обычная биография",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "поездки в Крым"
+    }
+   ],
+   "source": "расследование СІ",
+   "sobytiya": true,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 48,
+  "view": "sceny.relsy",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 12.7,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "relsy",
+   "seconds": 12.7,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Две линии тянут в разные стороны",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 12.7,
+    "sobytiya": [
+     "наружу",
+     "внутрь"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Две линии тянут в разные стороны",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 12.7,
+   "sobytiya": [
+    "наружу",
+    "внутрь"
+   ]
+  }
+ },
+ {
+  "scene": 50,
+  "view": "zal_g01",
+  "card_view": "zal_g01",
+  "dur": 14.5,
+  "anim": 14.5,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 14.5,
+   "sheets": [],
+   "text": "ПОЛИТИЧЕСКИЙ ФАКТОР",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 51,
+  "view": "marker_serif",
+  "card_view": "marker_serif",
+  "dur": 10.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Потому что именно здесь формулировка Зеленского начинает жить своей отдельной жизнью",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 52,
+  "view": "zal_makety",
+  "card_view": "zal_makety",
+  "dur": 10.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.7,
+   "sheets": [],
+   "text": "Критерий должен быть общим",
+   "makety": [
+    "больница=нет исключений"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 53,
+  "view": "shtamp_kaskad",
+  "card_view": "shtamp_kaskad",
+  "dur": 13.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.8,
+   "text": "ОДНОМУ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 55,
+  "view": "kalendar",
+  "card_view": "kalendar",
+  "dur": 11.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.2,
+   "accent": "14 ДЕКАБРЯ",
+   "kick": "Посольство США возобновит приём",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 56,
+  "view": "tezisy_kartinka",
+  "card_view": "tezisy_kartinka",
+  "dur": 10.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "items": [
+    {
+     "text": "Не игнорировать воздушные тревоги",
+     "photo": ""
+    },
+    {
+     "text": "Знать ближайшие укрытия",
+     "photo": ""
+    },
+    {
+     "text": "Держать связь заряженной",
+     "photo": ""
+    },
+    {
+     "text": "Следить за сообщениями властей",
+     "photo": ""
+    }
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 59,
+  "view": "sceny.globus_map",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 14.4,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "globus",
+   "seconds": 14.4,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Посольство переходит на удалёнку",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 14.4,
+    "region": "США"
+   }
+  },
+  "kwargs": {
+   "text": "Посольство переходит на удалёнку",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 14.4,
+   "region": "США"
+  }
+ },
+ {
+  "scene": 60,
+  "view": "kartochka_naklon",
+  "card_view": "kartochka_naklon",
+  "dur": 13.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.2,
+   "text": "Политики начинают задавать вопросы о внутренних конфликтах",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 62,
+  "view": "zal_pol",
+  "card_view": "zal_pol",
+  "dur": 7.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 7.8,
+   "sheets": [],
+   "text": "А вы сами подходите?",
+   "na_polu": "РАВНО",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 63,
+  "view": "zal",
+  "card_view": "zal",
+  "dur": 13.77,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Нужна одинаковая линейка для всех, а не только для чужих",
+   "words": [
+    "ПРАВДА",
+    "РАВНО",
+    "НОРМА",
+    "ОТВЕТ"
+   ],
+   "sheets": [
+    "Связи с Россией",
+    "Военный пенсионер",
+    "Генерал Сирченко",
+    "Сырский",
+    "Безуглая",
+    "Один критерий для всех"
+   ],
+   "channel": "5 МИНУТ",
+   "dur": 13.77,
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
