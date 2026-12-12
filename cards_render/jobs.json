@@ -1,0 +1,16 @@
+[
+ {
+  "scene": 40,
+  "view": "dok_word",
+  "card_view": "dok_word",
+  "dur": 10.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Иначе",
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
