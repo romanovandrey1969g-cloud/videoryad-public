@@ -1,0 +1,44 @@
+[
+ {
+  "scene": 4,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 9.52,
+  "anim": 9.52,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "photo": "cards/photo/card_004.jpg",
+   "rows": [
+    "Трамп: простой маршрут для Зеленского"
+   ],
+   "caption": "Поезжай в Москву и разговаривай непосредственно с Путиным",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 9.518,
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 9,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 9.36,
+  "anim": 9.36,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "photo": "cards/photo/card_009.jpg",
+   "rows": [
+    "Зеленский: спор об условиях мира"
+   ],
+   "caption": "Трамп не верит в желание Киева закончить конфликт",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 9.36,
+   "watermark": "ПЛАНЕТА"
+  }
+ }
+]
