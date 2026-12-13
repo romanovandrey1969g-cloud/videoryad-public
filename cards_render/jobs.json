@@ -1,0 +1,87 @@
+[
+ {
+  "scene": 4,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 9.52,
+  "anim": 9.52,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "photo": "images/scene_004.jpg",
+   "rows": [
+    "Трамп: простой маршрут для Зеленского"
+   ],
+   "caption": "Поезжай в Москву и разговаривай непосредственно с Путиным",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 9.518,
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 66,
+  "view": "karta_region_krupno",
+  "card_view": "karta_region_krupno",
+  "dur": 12.85,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "accent": "Беларусь",
+   "kick": "Украина → Беларусь → Балтика",
+   "title": "МАРШРУТ ЗЕРНА В ОБХОД",
+   "lon_c": 27.95,
+   "lat_c": 53.71,
+   "country": "Беларусь",
+   "path_lon": [
+    31.17,
+    27.57,
+    23.88
+   ],
+   "path_lat": [
+    48.38,
+    53.9,
+    55.17
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 67,
+  "view": "chain_cards",
+  "card_view": "chain_cards",
+  "dur": 11.73,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 11.73,
+   "kadry": [
+    "cards/photo/card_067_1.jpg=Транзит зерна через Беларусь",
+    "cards/photo/card_067_2.jpg=СПГ-завод на Аляске"
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 68,
+  "view": "glitch",
+  "card_view": "glitch",
+  "dur": 12.51,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 12.51,
+   "photo": "cards/photo/card_068.jpg",
+   "watermark": "ПЛАНЕТА"
+  }
+ }
+]
