@@ -1,0 +1,129 @@
+[
+ {
+  "scene": 3,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 10.4,
+  "anim": 10.4,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "photo": "cards/photo/card_003.jpg",
+   "rows": [
+    "FT: 50-минутный телефонный разговор"
+   ],
+   "caption": "Дональд Трамп обвинил Зеленского в том, что тот препятствует мирным усилиям",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 10.4,
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 18,
+  "view": "video_okno.video_okno_dannye",
+  "card_view": "video_okno_dannye",
+  "dur": 13.12,
+  "anim": 13.12,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "video": "cards/photo/card_018.mp4",
+   "rows": [
+    "2026|Призыв увеличить помощь"
+   ],
+   "kick": "Требование к Европе",
+   "caption": "Зеленский требует от Европы увеличить помощь",
+   "side": "right",
+   "dur": 13.12,
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 36,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 10.64,
+  "anim": 10.64,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "video": "cards/photo/card_036.mp4",
+   "rows": [
+    "Coca-Cola сохраняет активы в России"
+   ],
+   "caption": "Трамп попросил не передавать российские активы Coca-Cola под внешнее управление",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 10.64,
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 66,
+  "view": "karta_region_krupno",
+  "card_view": "karta_region_krupno",
+  "dur": 12.85,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "accent": "Беларусь",
+   "kick": "Украина → Беларусь → Балтика",
+   "title": "МАРШРУТ ЗЕРНА В ОБХОД",
+   "lon_c": 27.95,
+   "lat_c": 53.71,
+   "country": "Беларусь",
+   "path_lon": [
+    31.17,
+    27.57,
+    23.88
+   ],
+   "path_lat": [
+    48.38,
+    53.9,
+    55.17
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 67,
+  "view": "chain_cards",
+  "card_view": "chain_cards",
+  "dur": 11.73,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 11.73,
+   "kadry": [
+    "cards/photo/card_067.jpg=Транзит зерна через Беларусь",
+    "cards/photo/card_067_2.jpg=СПГ-завод на Аляске"
+   ],
+   "watermark": "ПЛАНЕТА"
+  }
+ },
+ {
+  "scene": 68,
+  "view": "glitch",
+  "card_view": "glitch",
+  "dur": 12.51,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ПЛАНЕТА",
+  "channel": "ПЛАНЕТА",
+  "kwargs": {
+   "channel": "ПЛАНЕТА",
+   "dur": 12.51,
+   "photo": "cards/photo/card_068.jpg",
+   "watermark": "ПЛАНЕТА"
+  }
+ }
+]
