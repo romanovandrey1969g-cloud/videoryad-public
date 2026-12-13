@@ -1,0 +1,62 @@
+{
+ "2": {
+  "text": {
+   "words": "ИНТЕРЕСЫ ЗАПАДА",
+   "sub": "Вашингтон меняет формулировки",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.5,
+   "sound": "whoosh"
+  }
+ },
+ "8": {
+  "text": {
+   "words": "СРОК ДО ЯНВАРЯ",
+   "sub": "Белый дом торопит Киев",
+   "style": "mask_plate",
+   "pos": "mr",
+   "at": 0.5,
+   "sound": "whoosh"
+  }
+ },
+ "21": {
+  "text": {
+   "words": "ТОН МЕНЯЕТСЯ",
+   "sub": "Киев спорит с Вашингтоном",
+   "style": "mask_plate",
+   "pos": "mr",
+   "at": 0.5,
+   "sound": "whoosh"
+  }
+ },
+ "26": {
+  "text": {
+   "words": "СПОР О КИЕВЕ",
+   "sub": "Зеленский объясняет мотивы Москвы",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.5,
+   "sound": "whoosh"
+  }
+ },
+ "52": {
+  "text": {
+   "words": "НОВАЯ МОДЕЛЬ",
+   "sub": "Экономический патриотизм США",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.5,
+   "sound": "whoosh"
+  }
+ },
+ "61": {
+  "text": {
+   "words": "ЗЕРНОВОЙ МАРШРУТ",
+   "sub": "Украина — Беларусь — Балтика",
+   "style": "mask_plate",
+   "pos": "mr",
+   "at": 0.5,
+   "sound": "whoosh"
+  }
+ }
+}
