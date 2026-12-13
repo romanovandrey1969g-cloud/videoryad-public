@@ -1,0 +1,1128 @@
+[
+ {
+  "scene": 3,
+  "view": "tv_v_komnate",
+  "card_view": "tv_v_komnate",
+  "dur": 11.8,
+  "anim": 11.8,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "title": "Калининград",
+   "photo": "cards/photo/card_003.jpg",
+   "video": "",
+   "caption": "Тактическое ядерное оружие и средства доставки",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 4,
+  "view": "quote",
+  "card_view": "quote",
+  "dur": 16.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Сдрейфили, что ли? Зачем вам вся страна, если нужны только ресурсы в её недрах?",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 6,
+  "view": "karta_koltso",
+  "card_view": "karta_koltso",
+  "dur": 15.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 15.3,
+   "lon_c": 20.51,
+   "lat_c": 54.71,
+   "span": 14.0,
+   "accent": "Калининград",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 7,
+  "view": "otbivka",
+  "card_view": "otbivka",
+  "dur": 11.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.5,
+   "accent": "Бельгия",
+   "kick": "деньги России",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 8,
+  "view": "liniya_do_daty",
+  "card_view": "liniya_do_daty",
+  "dur": 12.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.9,
+   "value": "10 миллиардов евро",
+   "accent": "дефицит бюджета Бельгии",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 9,
+  "view": "bars",
+  "dur": 10.5,
+  "anim": 10.5,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {},
+  "mode": "cli",
+  "script": "build_chart_bars.py",
+  "cfg": {
+   "title": "Заблокированные российские активы",
+   "caption": "185 из 210 миллиардов евро",
+   "seconds": 10.5,
+   "bars": [
+    {
+     "label": "В ЕВРОКЛИРЕ",
+     "value": 0.88,
+     "color": "48BB78"
+    },
+    {
+     "label": "ВСЕГО ПО ЕС",
+     "value": 1.0,
+     "color": "EABD23"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 10,
+  "view": "vyrezka.gazeta",
+  "card_view": "vyrezka",
+  "dur": 10.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "cards/photo/card_010.jpg",
+   "author": "Барт де Вевер",
+   "kick": "предупреждал об ответе Москвы",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 11,
+  "view": "sceny.kreslo",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 5.9,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "kreslo",
+   "seconds": 5.9,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Премьер-министр Бельгии",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 5.9,
+    "role": "ушёл в отставку"
+   }
+  },
+  "kwargs": {
+   "text": "Премьер-министр Бельгии",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 5.9,
+   "role": "ушёл в отставку"
+  }
+ },
+ {
+  "scene": 12,
+  "view": "sceny.prolog",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 16.8,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "prolog",
+   "seconds": 16.8,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Все смелые, пока деньги за стеклом",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 16.8
+   }
+  },
+  "kwargs": {
+   "text": "Все смелые, пока деньги за стеклом",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 16.8
+  }
+ },
+ {
+  "scene": 16,
+  "view": "tape",
+  "card_view": "tape",
+  "dur": 14.3,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Кто подпишет распоряжение на сотни миллиардов евро?",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 17,
+  "view": "card_in",
+  "card_view": "card_in",
+  "dur": 8.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 8.3,
+   "title": "Ursula Von der Leyen 'stalling talks to seize Russian assets'",
+   "author": "The Sunday Times",
+   "photo": "cards/photo/card_017.jpg",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 18,
+  "view": "duel",
+  "card_view": "duel",
+  "dur": 14.8,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "top": {
+    "who": "",
+    "text": "Идея красивая, пока это только идея",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "",
+    "text": "Кто ответит, если суд признает схему незаконной?",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 19,
+  "view": "pull",
+  "card_view": "pull",
+  "dur": 6.5,
+  "anim": 2.6,
+  "tail_zoom": 0.05,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Судя по паузе, добровольцев среди стран ЕС пока не обнаружено",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 20,
+  "view": "paper_hand",
+  "card_view": "paper_hand",
+  "dur": 16.3,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Запрет турвиз — и Путин передумает?",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 21,
+  "view": "paper_typed",
+  "card_view": "paper_typed",
+  "dur": 10.9,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Спецпосланник Евросоюза по санкциям Ларс Даниэльссон признаёт, что ограничения без разбора задевают обычных россиян",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 22,
+  "view": "silhouette",
+  "card_view": "silhouette",
+  "dur": 12.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.3,
+   "accent": "КТО ОТВЕТИТ?",
+   "title": "Санкции против России",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 23,
+  "view": "qa_scene",
+  "card_view": "qa_scene",
+  "dur": 14.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 14.2,
+   "text": "А были у кого-то надежды на это?",
+   "sobytiya": [
+    "унитазы"
+   ],
+   "rows": [
+    "Надеялись?=Да, судя по всему"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 25,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 10.5,
+  "anim": 10.5,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "cards/photo/card_025.jpg",
+   "rows": [
+    "Бегонье Гомес грозит 13 лет заключения"
+   ],
+   "kick": "скандал Санчеса",
+   "title": "Испания",
+   "caption": "После поражения на выборах",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 10.5,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 27,
+  "view": "shtamp_lestnica",
+  "card_view": "shtamp_lestnica",
+  "dur": 12.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.8,
+   "accent": "ОБВИНЕНИЕ",
+   "items": [
+    "13 лет заключения",
+    "Изъятие паспорта"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 28,
+  "view": "cinematic.dossier",
+  "card_view": "dossier",
+  "dur": 13.2,
+  "anim": 13.2,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "case": "Альянс фон дер Ляйен",
+   "rows": [
+    "Фон дер Ляйен — председатель Еврокомиссии",
+    "Мерц — канцлер Германии",
+    "Туск — премьер Польши",
+    "Макрон — президент Франции",
+    "Санчес — экс-премьер Испании"
+   ],
+   "title": "ДОСЬЕ",
+   "photo": "cards/photo/card_028.jpg",
+   "stamp": "ПЕРВОИСТОЧНИК",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "pustaya_shkala",
+  "card_view": "pustaya_shkala",
+  "dur": 16.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 16.4,
+   "items": [
+    "Фон дер Ляйен остаётся на новый срок",
+    "Решение на уровне руководства ЕС"
+   ],
+   "itog": "неизвестно",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 30,
+  "view": "cracks_layer",
+  "card_view": "cracks_layer",
+  "dur": 9.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.2,
+   "text": "Альянс даёт трещину",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 32,
+  "view": "kartochka_naklon",
+  "card_view": "kartochka_naklon",
+  "dur": 10.85,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.85,
+   "text": "Burnham: I'm stockpiling dog food and water",
+   "photo": "cards/photo/card_032.jpg",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "stol_predmeta",
+  "card_view": "stol_predmeta",
+  "dur": 10.85,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.85,
+   "sobytiya": [
+    "бутилированная вода",
+    "корм для животных"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 34,
+  "view": "term_bar",
+  "card_view": "term_bar",
+  "dur": 14.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 14.1,
+   "title": "Подготовка к угрозам",
+   "kadry": [
+    "2026=начало",
+    "2036=десятилетие"
+   ],
+   "value": "0.1",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 35,
+  "view": "coin_layer",
+  "card_view": "coin_layer",
+  "dur": 8.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 8.7,
+   "accent": "ДЕСЯТИЛЕТИЕ",
+   "title": "Запас воды становится частью государственной стратегии",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 36,
+  "view": "sceny.relsy",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 14.1,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "relsy",
+   "seconds": 14.1,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Тысячу дней НАТО готовится к конфликту",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 14.1,
+    "sobytiya": [
+     "Расходы без победы"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Тысячу дней НАТО готовится к конфликту",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 14.1,
+   "sobytiya": [
+    "Расходы без победы"
+   ]
+  }
+ },
+ {
+  "scene": 37,
+  "view": "slider",
+  "dur": 10.9,
+  "anim": 10.9,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {},
+  "mode": "cli",
+  "script": "build_chart_slider.py",
+  "cfg": {
+   "title": "Срок подготовки НАТО",
+   "min": 0.0,
+   "max": 36.0,
+   "low": 24.0,
+   "high": 33.0,
+   "marker_value": 33.0,
+   "marker_display": "33",
+   "seconds": 10.9,
+   "range_label": "месяцев",
+   "caption": "около тысячи дней",
+   "source": ""
+  }
+ },
+ {
+  "scene": 38,
+  "view": "charts.cartogram",
+  "card_view": "map",
+  "dur": 15.1,
+  "anim": 15.1,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "data": [
+    "Британия",
+    "Франция",
+    "Германия"
+   ],
+   "accent": [
+    "Британия"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 39,
+  "view": "piramida",
+  "card_view": "piramida",
+  "dur": 9.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.5,
+   "sobytiya": [
+    "ЕВРОПЕЙСКАЯ ИМПЕРИЯ",
+    "АРМИИ И ДЕНЬГИ",
+    "ПРОМЫШЛЕННОСТЬ"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 41,
+  "view": "polosy",
+  "card_view": "polosy",
+  "dur": 10.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.8,
+   "items": [
+    "Боевой опыт=есть у немногих",
+    "Европейские армии=не хватает"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 43,
+  "view": "krupnoe_chislo",
+  "card_view": "krupnoe_chislo",
+  "dur": 12.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.0,
+   "value": "50 000",
+   "accent": "бойцов корпуса",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "chertezh",
+  "card_view": "chertezh",
+  "dur": 8.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 8.4,
+   "accent": "НАТО",
+   "items": [
+    "решение заблокировано"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 45,
+  "view": "badge",
+  "card_view": "badge",
+  "dur": 12.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.8,
+   "accent": "100 000",
+   "kick": "военных спрятано",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 46,
+  "view": "stroki_faktov",
+  "card_view": "stroki_faktov",
+  "dur": 9.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.2,
+   "items": [
+    "Анкет=558 500",
+    "Обязательно для=мужчин 18 лет"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 47,
+  "view": "reshetka_schetchik",
+  "card_view": "reshetka_schetchik",
+  "dur": 8.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 8.6,
+   "value": "254 200",
+   "accent": "ОТВЕТИЛИ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 48,
+  "view": "film.film_single",
+  "card_view": "film_frame",
+  "dur": 16.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "cards/photo/card_048.jpg",
+   "title": "Fast 80 Prozent haben null Bock auf die Bundeswehr",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 49,
+  "view": "strike",
+  "card_view": "strike",
+  "dur": 8.5,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Писториус утверждает: набор соответствует плану. Почти 80 процентов призывников не хотят служить",
+   "struck": "80 процентов призывников не хотят служить",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 50,
+  "view": "charts.waterfall",
+  "card_view": "waterfall",
+  "dur": 11.2,
+  "anim": 11.2,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "start": {
+    "label": "Прежний уровень",
+    "value": 1.0
+   },
+   "steps": [
+    {
+     "label": "Отказы по убеждениям",
+     "value": 18000.0
+    },
+    {
+     "label": "Рост",
+     "value": 5.0
+    }
+   ],
+   "end": {
+    "label": "ИТОГ"
+   },
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 51,
+  "view": "shtamp_kaskad",
+  "card_view": "shtamp_kaskad",
+  "dur": 11.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.7,
+   "text": "ПО ПЛАНУ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 53,
+  "view": "note_typed",
+  "card_view": "note_typed",
+  "dur": 14.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 14.2,
+   "text": "2028 год|больше личного состава",
+   "author": "Бундесвер",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 54,
+  "view": "tezisy_nomer",
+  "card_view": "tezisy_nomer",
+  "dur": 15.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 15.1,
+   "items": [
+    "Меньше зависимости от США",
+    "Свои силы реагирования",
+    "Больше бюджетов"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 55,
+  "view": "cheklist",
+  "card_view": "cheklist",
+  "dur": 9.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.4,
+   "items": [
+    "-военная служба неинтересна молодёжи",
+    "-желающих защищать Европу мало"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 56,
+  "view": "dossier_empty",
+  "card_view": "dossier_empty",
+  "dur": 11.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.6,
+   "title": "Европейский корпус",
+   "rows": [
+    "Украинцы — 50 000"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 57,
+  "view": "sceny.prohod",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 13.5,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "prohod",
+   "seconds": 13.5,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Нужны обученные люди",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 13.5,
+    "tezisy": [
+     "десятки тысяч",
+     "несколько месяцев",
+     "трудно уговорить"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Нужны обученные люди",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.5,
+   "tezisy": [
+    "десятки тысяч",
+    "несколько месяцев",
+    "трудно уговорить"
+   ]
+  }
+ },
+ {
+  "scene": 58,
+  "view": "portret_quote",
+  "card_view": "portret_quote",
+  "dur": 10.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.9,
+   "photo": "cards/photo/card_058.jpg",
+   "text": "Сперва прекращение огня, остальное потом",
+   "author": "Кая Каллас",
+   "role": "глава дипломатии ЕС",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 59,
+  "view": "sceny.tribuna",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 10.9,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "tribuna",
+   "seconds": 10.9,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Перемирие — не то же самое, что мир",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 10.9,
+    "role": "официальное заявление"
+   }
+  },
+  "kwargs": {
+   "text": "Перемирие — не то же самое, что мир",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.9,
+   "role": "официальное заявление"
+  }
+ },
+ {
+  "scene": 60,
+  "view": "otschet_dney",
+  "card_view": "otschet_dney",
+  "dur": 13.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.3,
+   "value": "1000",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 61,
+  "view": "dok_word",
+  "card_view": "dok_word",
+  "dur": 9.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Почему именно сейчас?",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 62,
+  "view": "sceny.mehanizm",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 9.9,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "mehanizm",
+   "seconds": 9.9,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Строят заводы, меняют полномочия",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 9.9,
+    "pary": [
+     "Европа>военная перестройка"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Строят заводы, меняют полномочия",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.9,
+   "pary": [
+    "Европа>военная перестройка"
+   ]
+  }
+ },
+ {
+  "scene": 66,
+  "view": "marker_serif",
+  "card_view": "marker_serif",
+  "dur": 18.5,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Весы честные? Рука сама тянется пересчитать сдачу",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 67,
+  "view": "hronologiya",
+  "card_view": "hronologiya",
+  "dur": 10.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.8,
+   "items": [
+    "Сейчас=Европа просит мира",
+    "Одновременно=готовит армии"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 68,
+  "view": "sceny.globus_map",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 8.6,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "globus",
+   "seconds": 8.6,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Европа проверяет самостоятельность",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 8.6,
+    "region": "Европа"
+   }
+  },
+  "kwargs": {
+   "text": "Европа проверяет самостоятельность",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 8.6,
+   "region": "Европа"
+  }
+ },
+ {
+  "scene": 69,
+  "view": "search_ruler",
+  "card_view": "search_ruler",
+  "dur": 9.3,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.3,
+   "sobytiya": [
+    "мир=0.4",
+    "армия=0.6"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 70,
+  "view": "tezisy_kartinka",
+  "card_view": "tezisy_kartinka",
+  "dur": 11.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "items": [
+    {
+     "text": "Сикорский объяснил",
+     "photo": "британия запасла воду"
+    },
+    {
+     "text": "Германия разослала анкеты",
+     "photo": "Брюссель присмотрел военных"
+    }
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 71,
+  "view": "glitch",
+  "card_view": "glitch",
+  "dur": 11.48,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.48,
+   "text": "Корм для животных ещё пригодится",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
