@@ -1,0 +1,547 @@
+{
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "scenes": [
+  {
+   "id": 1,
+   "start_sec": 0.0,
+   "duration_sec": 8.77,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-УКРАИНА/ОФИС-ПРЕЗИДЕНТА-УКРАИНЫ"
+  },
+  {
+   "id": 2,
+   "start_sec": 8.77,
+   "duration_sec": 14.59,
+   "text": "",
+   "source": "card:tape",
+   "source_query": "карточка «tape» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 3,
+   "start_sec": 23.36,
+   "duration_sec": 12.72,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Герт Ян Копман Еврокомиссия Брюссель 2026"
+  },
+  {
+   "id": 4,
+   "start_sec": 36.08,
+   "duration_sec": 8.87,
+   "text": "",
+   "source": "card:cracks_layer",
+   "source_query": "карточка «cracks_layer» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 5,
+   "start_sec": 44.95,
+   "duration_sec": 3.45,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ЛОГИСТИКА-ЕВРОПА/ФЕРМЕР-ПОЛЕ-ПОЛЬШИ"
+  },
+  {
+   "id": 6,
+   "start_sec": 48.4,
+   "duration_sec": 18.73,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Польша переговоры Евросоюз сельское хозяйство блокировка декабрь 2026"
+  },
+  {
+   "id": 7,
+   "start_sec": 67.13,
+   "duration_sec": 8.97,
+   "text": "",
+   "source": "card:liniya_do_daty",
+   "source_query": "карточка «liniya_do_daty» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 8,
+   "start_sec": 76.1,
+   "duration_sec": 3.65,
+   "text": "",
+   "source": "card:card_in",
+   "source_query": "карточка «card_in» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 9,
+   "start_sec": 79.75,
+   "duration_sec": 14.79,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/ЗАЛ-ЕВРОПАРЛАМЕНТА-СТРАСБУРГЕ"
+  },
+  {
+   "id": 10,
+   "start_sec": 94.54,
+   "duration_sec": 10.25,
+   "text": "",
+   "source": "card:pustaya_shkala",
+   "source_query": "карточка «pustaya_shkala» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 11,
+   "start_sec": 104.79,
+   "duration_sec": 11.04,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/УНИВЕРСАЛЬНОЕ/ОЧЕРЕДЬ-ЛЮДЕЙ-ВХОДА"
+  },
+  {
+   "id": 12,
+   "start_sec": 115.83,
+   "duration_sec": 12.13,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/ЗДАНИЕ-БЕРЛАЙМОН-БРЮССЕЛЕ"
+  },
+  {
+   "id": 13,
+   "start_sec": 127.96,
+   "duration_sec": 13.11,
+   "text": "",
+   "source": "web_search",
+   "source_query": "штаб-квартира МВФ Вашингтон 2026 Украина"
+  },
+  {
+   "id": 14,
+   "start_sec": 141.07,
+   "duration_sec": 7.49,
+   "text": "",
+   "source": "card:tv_v_komnate",
+   "source_query": "карточка «tv_v_komnate» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 15,
+   "start_sec": 148.56,
+   "duration_sec": 15.77,
+   "text": "",
+   "source": "card:krupnoe_chislo",
+   "source_query": "карточка «krupnoe_chislo» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 16,
+   "start_sec": 164.33,
+   "duration_sec": 9.17,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-УКРАИНА/МИНИСТЕРСТВО-ФИНАНСОВ-УКРАИНЫ"
+  },
+  {
+   "id": 17,
+   "start_sec": 173.5,
+   "duration_sec": 9.56,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/БЫТ-УКРАИНА/РЫНОК-КИЕВЕ-ПРИЛАВОК"
+  },
+  {
+   "id": 18,
+   "start_sec": 183.06,
+   "duration_sec": 6.9,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-УКРАИНА/КАБИНЕТ-МИНИСТРОВ-УКРАИНЫ"
+  },
+  {
+   "id": 19,
+   "start_sec": 189.96,
+   "duration_sec": 11.44,
+   "text": "",
+   "source": "card:sortirovka",
+   "source_query": "карточка «sortirovka» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 20,
+   "start_sec": 201.4,
+   "duration_sec": 11.93,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/УНИВЕРСАЛЬНОЕ/ЛЮДИ-ОФИСЕ-МОНИТОРАМИ"
+  },
+  {
+   "id": 21,
+   "start_sec": 213.33,
+   "duration_sec": 5.03,
+   "text": "",
+   "source": "card:marker_serif",
+   "source_query": "карточка «marker_serif» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 22,
+   "start_sec": 218.36,
+   "duration_sec": 7.79,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Владимир Зеленский выступление замороженные российские активы Великобритания Лондон 2026"
+  },
+  {
+   "id": 23,
+   "start_sec": 226.15,
+   "duration_sec": 16.96,
+   "text": "",
+   "source": "card:kartoteka",
+   "source_query": "карточка «kartoteka» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 24,
+   "start_sec": 243.11,
+   "duration_sec": 9.76,
+   "text": "",
+   "source": "card:kreslo",
+   "source_query": "карточка «kreslo» — кадр рисуется в облаке, фетч не нужен",
+   "card": {
+    "kind": "bars",
+    "код": "A4",
+    "kick": "дыра даже после пакета",
+    "title": "Бюджет Украины-2027",
+    "watermark": "5 МИНУТ",
+    "anim": 9.9
+   }
+  },
+  {
+   "id": 25,
+   "start_sec": 252.87,
+   "duration_sec": 14.79,
+   "text": "",
+   "source": "card:cheklist",
+   "source_query": "карточка «cheklist» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 26,
+   "start_sec": 267.66,
+   "duration_sec": 10.35,
+   "text": "",
+   "source": "card:piramida",
+   "source_query": "карточка «piramida» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 27,
+   "start_sec": 278.01,
+   "duration_sec": 18.83,
+   "text": "",
+   "source": "card:pull",
+   "source_query": "карточка «pull» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 28,
+   "start_sec": 296.84,
+   "duration_sec": 5.62,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-УКРАИНА/НАЦИОНАЛЬНЫЙ-БАНК-УКРАИНЫ"
+  },
+  {
+   "id": 29,
+   "start_sec": 302.46,
+   "duration_sec": 9.17,
+   "text": "",
+   "source": "card:polosy",
+   "source_query": "карточка «polosy» — кадр рисуется в облаке, фетч не нужен",
+   "card": {
+    "kind": "slider",
+    "код": "A5",
+    "watermark": "5 МИНУТ",
+    "anim": 9.3
+   }
+  },
+  {
+   "id": 30,
+   "start_sec": 311.63,
+   "duration_sec": 10.75,
+   "text": "",
+   "source": "card:shtamp_kaskad",
+   "source_query": "карточка «shtamp_kaskad» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 31,
+   "start_sec": 322.38,
+   "duration_sec": 8.87,
+   "text": "",
+   "source": "card:duel",
+   "source_query": "карточка «duel» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 32,
+   "start_sec": 331.25,
+   "duration_sec": 15.87,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Украина Евросоюз церемония Брюссель 2026"
+  },
+  {
+   "id": 33,
+   "start_sec": 347.12,
+   "duration_sec": 9.96,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "представители Польши при Евросоюзе Брюссель 2026"
+  },
+  {
+   "id": 34,
+   "start_sec": 357.08,
+   "duration_sec": 12.22,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Виктор Орбан Европейский совет Брюссель 2026"
+  },
+  {
+   "id": 35,
+   "start_sec": 369.3,
+   "duration_sec": 12.72,
+   "text": "",
+   "source": "card:kalendar",
+   "source_query": "карточка «kalendar» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 36,
+   "start_sec": 382.02,
+   "duration_sec": 12.52,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-УКРАИНА/ЗАЛ-ЗАСЕДАНИЙ-ВЕРХОВНОЙ"
+  },
+  {
+   "id": 37,
+   "start_sec": 394.54,
+   "duration_sec": 11.24,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Европейский совет Украина Брюссель 2026 участники"
+  },
+  {
+   "id": 38,
+   "start_sec": 405.78,
+   "duration_sec": 9.37,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "парламент Эстонии Таллин 2026 фасад"
+  },
+  {
+   "id": 39,
+   "start_sec": 415.15,
+   "duration_sec": 14.2,
+   "text": "",
+   "source": "card:hronologiya",
+   "source_query": "карточка «hronologiya» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 40,
+   "start_sec": 429.35,
+   "duration_sec": 12.52,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/БУНДЕСТАГ-БЕРЛИНЕ-СТЕКЛЯННЫЙ"
+  },
+  {
+   "id": 41,
+   "start_sec": 441.87,
+   "duration_sec": 9.07,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ЛОГИСТИКА-ЕВРОПА/ЦЕХ-НЕМЕЦКОГО-ЗАВОДА"
+  },
+  {
+   "id": 42,
+   "start_sec": 450.94,
+   "duration_sec": 16.66,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "Президентские выборы Франция 2027 риск поддержки Украины"
+  },
+  {
+   "id": 43,
+   "start_sec": 467.6,
+   "duration_sec": 8.68,
+   "text": "",
+   "source": "card:vyrezka_kontur",
+   "source_query": "карточка «vyrezka_kontur» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 44,
+   "start_sec": 476.28,
+   "duration_sec": 9.96,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/БЫТ-УКРАИНА/ТРАНСФОРМАТОРНАЯ-ПОДСТАНЦИЯ-СЕТКОЙ"
+  },
+  {
+   "id": 45,
+   "start_sec": 486.24,
+   "duration_sec": 14.29,
+   "text": "",
+   "source": "card:quote",
+   "source_query": "карточка «quote» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 46,
+   "start_sec": 500.53,
+   "duration_sec": 15.38,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-ЕВРОПА-НАТО/ЕЛИСЕЙСКИЙ-ДВОРЕЦ-ПАРИЖЕ"
+  },
+  {
+   "id": 47,
+   "start_sec": 515.91,
+   "duration_sec": 7.89,
+   "text": "",
+   "source": "card:zal_slova",
+   "source_query": "карточка «zal_slova» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 48,
+   "start_sec": 523.8,
+   "duration_sec": 16.27,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ЛОГИСТИКА-ЕВРОПА/ПРИЛАВОК-НЕМЕЦКОГО-СУПЕРМАРКЕТА"
+  },
+  {
+   "id": 49,
+   "start_sec": 540.07,
+   "duration_sec": 12.52,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ТЕМЫ/КИЕВ-БЕЗ-СВЕТА-3110_РЕМОНТНАЯ-БРИГАДА-ВОССТАНАВЛИВАЕТ"
+  },
+  {
+   "id": 50,
+   "start_sec": 552.59,
+   "duration_sec": 11.53,
+   "text": "",
+   "source": "card:zal_shkala",
+   "source_query": "карточка «zal_shkala» — кадр рисуется в облаке, фетч не нужен",
+   "card_args": {
+    "text": "Дефицит внешнего финансирования",
+    "value": "51 млрд",
+    "value_sub": "нехватка внешних средств"
+   }
+  },
+  {
+   "id": 51,
+   "start_sec": 564.12,
+   "duration_sec": 10.84,
+   "text": "",
+   "source": "card:prohod",
+   "source_query": "карточка «prohod» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 52,
+   "start_sec": 574.96,
+   "duration_sec": 12.52,
+   "text": "",
+   "source": "card:relsy",
+   "source_query": "карточка «relsy» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 53,
+   "start_sec": 587.48,
+   "duration_sec": 6.51,
+   "text": "",
+   "source": "web_search",
+   "source_query": "реальное фото Sky News интервью Владимир Зеленский"
+  },
+  {
+   "id": 54,
+   "start_sec": 593.99,
+   "duration_sec": 11.63,
+   "text": "",
+   "source": "press_photo",
+   "source_query": "украинские военнослужащие квадрокоптер на бруствере зима 2026"
+  },
+  {
+   "id": 55,
+   "start_sec": 605.62,
+   "duration_sec": 12.82,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-УКРАИНА/ОФИС-ПРЕЗИДЕНТА-УКРАИНЫ"
+  },
+  {
+   "id": 56,
+   "start_sec": 618.44,
+   "duration_sec": 12.62,
+   "text": "",
+   "source": "card:stroki_faktov",
+   "source_query": "карточка «stroki_faktov» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 57,
+   "start_sec": 631.06,
+   "duration_sec": 16.07,
+   "text": "",
+   "source": "card:tezisy_nomer",
+   "source_query": "карточка «tezisy_nomer» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 58,
+   "start_sec": 647.13,
+   "duration_sec": 8.77,
+   "text": "",
+   "source": "local_library",
+   "source_query": "БАЗА/ВЛАСТЬ-УКРАИНА/ФАСАД-ЗДАНИЯ-ВЕРХОВНОЙ"
+  },
+  {
+   "id": 59,
+   "start_sec": 655.9,
+   "duration_sec": 12.32,
+   "text": "",
+   "source": "card:chertezh",
+   "source_query": "карточка «chertezh» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 60,
+   "start_sec": 668.22,
+   "duration_sec": 10.75,
+   "text": "",
+   "source": "card:zal_pol",
+   "source_query": "карточка «zal_pol» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 61,
+   "start_sec": 678.97,
+   "duration_sec": 11.44,
+   "text": "",
+   "source": "card:forces",
+   "source_query": "карточка «forces» — кадр рисуется в облаке, фетч за сценой не идёт",
+   "card": {
+    "kind": "forces",
+    "kick": "Свой интерес у каждого",
+    "lines": [
+     "защитить своих фермеров",
+     "решать после своих выборов",
+     "занята внутренней борьбой"
+    ],
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "anim": 11.44
+   }
+  },
+  {
+   "id": 62,
+   "start_sec": 690.41,
+   "duration_sec": 11.83,
+   "text": "",
+   "source": "card:nine_cells",
+   "source_query": "карточка «nine_cells» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 63,
+   "start_sec": 702.24,
+   "duration_sec": 8.87,
+   "text": "",
+   "source": "card:dossier_empty",
+   "source_query": "карточка «dossier_empty» — кадр рисуется в облаке, фетч не нужен"
+  },
+  {
+   "id": 64,
+   "start_sec": 711.11,
+   "duration_sec": 15.39,
+   "text": "",
+   "source": "card:qa_scene",
+   "source_query": "карточка «qa_scene» — кадр рисуется в облаке, фетч не нужен"
+  }
+ ]
+}
