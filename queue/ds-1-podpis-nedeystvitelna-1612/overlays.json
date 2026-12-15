@@ -1,0 +1,84 @@
+{
+ "anchor": "top",
+ "1": {
+  "text": {
+   "words": "ПОД ВОПРОСОМ",
+   "style": "mask_plate",
+   "pos": "tc",
+   "at": 0.3,
+   "sound": "ding"
+  }
+ },
+ "7": {
+  "text": {
+   "words": "ПОЗИЦИЯ МОСКВЫ",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.3,
+   "sound": "ding"
+  }
+ },
+ "18": {
+  "text": {
+   "words": "ВЫБОР ЗЕЛЕНСКОГО",
+   "style": "mask_plate",
+   "pos": "mr",
+   "at": 0.3,
+   "sound": "ding"
+  }
+ },
+ "24": {
+  "text": {
+   "words": "ТРАМП О ЗЕЛЕНСКОМ",
+   "style": "mask_plate",
+   "pos": "tl",
+   "at": 0.3,
+   "sound": "ding"
+  }
+ },
+ "32": {
+  "text": {
+   "words": "ПУТИН НА САММИТЕ",
+   "style": "mask_plate",
+   "pos": "tc",
+   "at": 0.3,
+   "sound": "ding"
+  }
+ },
+ "43": {
+  "text": {
+   "words": "ЦЕНА ГАРАНТИЙ",
+   "style": "mask_plate",
+   "pos": "mr",
+   "at": 0.3,
+   "sound": "ding"
+  }
+ },
+ "51": {
+  "text": {
+   "words": "БЕЗ КРУЖЕВ",
+   "style": "mask_plate",
+   "pos": "ml",
+   "at": 0.3,
+   "sound": "ding"
+  }
+ },
+ "58": {
+  "text": {
+   "words": "ПОВОРОТ К КИТАЮ",
+   "style": "mask_plate",
+   "pos": "tc",
+   "at": 0.3,
+   "sound": "ding"
+  }
+ },
+ "72": {
+  "text": {
+   "words": "КТО ЗАПЛАТИТ",
+   "style": "mask_plate",
+   "pos": "tr",
+   "at": 0.3,
+   "sound": "ding"
+  }
+ }
+}
