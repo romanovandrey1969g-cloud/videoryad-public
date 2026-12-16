@@ -1,0 +1,83 @@
+{
+ "anchor": "top",
+ "3": {
+  "text": {
+   "words": "повод",
+   "sub": "отказ от переизбрания",
+   "pos": "tc",
+   "at": 0.5,
+   "sound": "pop",
+   "color": "white"
+  }
+ },
+ "10": {
+  "text": {
+   "words": "условие",
+   "sub": "выключатель у Кремля",
+   "pos": "tl",
+   "at": 0.5,
+   "sound": "mashinka",
+   "color": "yellow"
+  }
+ },
+ "18": {
+  "text": {
+   "words": "срок истёк",
+   "sub": "выборов нет с 2024",
+   "pos": "mc",
+   "at": 0.5,
+   "sound": "pshik",
+   "color": "red"
+  }
+ },
+ "22": {
+  "text": {
+   "words": "вердикт",
+   "sub": "плохой президент",
+   "pos": "tr",
+   "at": 0.5,
+   "sound": "zatvor",
+   "color": "green"
+  }
+ },
+ "25": {
+  "text": {
+   "words": "крым и нато",
+   "sub": "позиция трампа",
+   "pos": "ml",
+   "at": 0.5,
+   "sound": "whoosh",
+   "color": "orange"
+  }
+ },
+ "39": {
+  "text": {
+   "words": "июнь 2027",
+   "sub": "срок по донбассу",
+   "pos": "mr",
+   "at": 0.5,
+   "sound": "pop",
+   "color": "white"
+  }
+ },
+ "45": {
+  "text": {
+   "words": "механизм",
+   "sub": "кто и как гарантирует",
+   "pos": "tc",
+   "at": 0.5,
+   "sound": "mashinka",
+   "color": "yellow"
+  }
+ },
+ "55": {
+  "text": {
+   "words": "обещание",
+   "sub": "уйти после выборов",
+   "pos": "tl",
+   "at": 0.5,
+   "sound": "pshik",
+   "color": "red"
+  }
+ }
+}
