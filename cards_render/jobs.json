@@ -1,0 +1,163 @@
+[
+ {
+  "scene": 23,
+  "view": "card_in",
+  "card_view": "card_in",
+  "dur": 14.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 14.1,
+   "text": "Предупреждали Украину заранее",
+   "title": "ЛЕГОЛЕНД",
+   "author": "Де Фолькскрант",
+   "photo": "images/scene_023.jpg",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 24,
+  "view": "charts.waterfall",
+  "card_view": "waterfall",
+  "dur": 11.8,
+  "anim": 11.8,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "start": {
+    "label": "Обмен данными",
+    "value": 1.0
+   },
+   "steps": [
+    {
+     "label": "Полноценная кооперация",
+     "value": 1.0
+    }
+   ],
+   "end": {
+    "label": "ИТОГ"
+   },
+   "kick": "ПЕРЕХОД К КООПЕРАЦИИ",
+   "sobytiya": true,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 39,
+  "view": "charts.network",
+  "card_view": "network",
+  "dur": 14.0,
+  "anim": 14.0,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "nodes": [
+    {
+     "id": "Великобритания",
+     "label": "Великобритания",
+     "weight": 3.0
+    },
+    {
+     "id": "Нидерланды",
+     "label": "Нидерланды",
+     "weight": 2.0
+    },
+    {
+     "id": "Дания",
+     "label": "Дания",
+     "weight": 1.0
+    },
+    {
+     "id": "Норвегия",
+     "label": "Норвегия",
+     "weight": 1.0
+    },
+    {
+     "id": "Германия",
+     "label": "Германия",
+     "weight": 1.0
+    }
+   ],
+   "links": [
+    {
+     "from": "Великобритания",
+     "to": "Нидерланды",
+     "weight": 1.0
+    },
+    {
+     "from": "Нидерланды",
+     "to": "Дания",
+     "weight": 1.0
+    },
+    {
+     "from": "Великобритания",
+     "to": "Норвегия",
+     "weight": 1.0
+    },
+    {
+     "from": "Великобритания",
+     "to": "Германия",
+     "weight": 1.0
+    }
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 42,
+  "view": "note_typed",
+  "card_view": "note_typed",
+  "dur": 13.9,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.9,
+   "text": "Россия учтёт действия Нидерландов",
+   "author": "Посольство России",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 52,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 12.2,
+  "anim": 12.2,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "video": "cards/photo/card_052.mp4",
+   "rows": [
+    "После Леголенда — слова звучат не в пустоте"
+   ],
+   "caption": "Путин и Зеленский, BFMTV",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 12.2,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 55,
+  "view": "dok_word",
+  "card_view": "dok_word",
+  "dur": 12.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "ГРАНИЦА РАЗМЫТА",
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
