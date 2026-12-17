@@ -6,11 +6,11 @@
    "para": 0,
    "insert": 0.0,
    "voice_start": 0.0,
-   "voice_end": 9.629,
+   "voice_end": 8.7,
    "film_start": 0.0,
-   "film_end": 9.629,
-   "dur": 9.629,
-   "first": "Киев ещё недавно заказывал поб",
+   "film_end": 8.7,
+   "dur": 8.7,
+   "first": "А ведь похоже, что старые мето",
    "repliki": [
     1
    ]
@@ -20,12 +20,12 @@
    "part": "01",
    "para": 1,
    "insert": 0.0,
-   "voice_start": 9.629,
-   "voice_end": 21.805,
-   "film_start": 9.629,
-   "film_end": 21.805,
-   "dur": 12.176,
-   "first": "Теперь меню стало заметно скро",
+   "voice_start": 8.7,
+   "voice_end": 17.4,
+   "film_start": 8.7,
+   "film_end": 17.4,
+   "dur": 8.7,
+   "first": "европейские коллеги тоже без д",
    "repliki": [
     2
    ]
@@ -35,12 +35,12 @@
    "part": "01",
    "para": 2,
    "insert": 0.0,
-   "voice_start": 21.805,
-   "voice_end": 31.005,
-   "film_start": 21.805,
-   "film_end": 31.005,
-   "dur": 9.2,
-   "first": "Как у классика, день простоять",
+   "voice_start": 17.4,
+   "voice_end": 27.7,
+   "film_start": 17.4,
+   "film_end": 27.7,
+   "dur": 10.3,
+   "first": "вообще челюсть отвисает. Подпи",
    "repliki": [
     3
    ]
@@ -50,12 +50,12 @@
    "part": "01",
    "para": 3,
    "insert": 0.0,
-   "voice_start": 31.005,
-   "voice_end": 40.205,
-   "film_start": 31.005,
-   "film_end": 40.205,
-   "dur": 9.2,
-   "first": "а разбор полётов, после которо",
+   "voice_start": 27.7,
+   "voice_end": 38.3,
+   "film_start": 27.7,
+   "film_end": 38.3,
+   "dur": 10.6,
+   "first": "что возвращаются старые, давно",
    "repliki": [
     4
    ]
@@ -65,14 +65,16 @@
    "part": "01",
    "para": 4,
    "insert": 0.0,
-   "voice_start": 40.205,
-   "voice_end": 49.822,
-   "film_start": 40.205,
-   "film_end": 49.822,
-   "dur": 9.617,
-   "first": "что готов отказаться от участи",
+   "voice_start": 38.3,
+   "voice_end": 59.9,
+   "film_start": 38.3,
+   "film_end": 59.9,
+   "dur": 21.6,
+   "first": "что российские спецслужбы акти",
    "repliki": [
-    5
+    5,
+    6,
+    7
    ]
   },
   {
@@ -80,42 +82,12 @@
    "part": "01",
    "para": 5,
    "insert": 0.0,
-   "voice_start": 49.822,
-   "voice_end": 59.022,
-   "film_start": 49.822,
-   "film_end": 59.022,
-   "dur": 9.2,
-   "first": "Возможна нейтральная площадка ",
-   "repliki": [
-    6
-   ]
-  },
-  {
-   "id": "07",
-   "part": "01",
-   "para": 6,
-   "insert": 0.0,
-   "voice_start": 59.022,
-   "voice_end": 69.022,
-   "film_start": 59.022,
-   "film_end": 69.022,
-   "dur": 10.0,
-   "first": "на стол переговоров и говорит:",
-   "repliki": [
-    7
-   ]
-  },
-  {
-   "id": "08",
-   "part": "01",
-   "para": 7,
-   "insert": 0.0,
-   "voice_start": 69.022,
-   "voice_end": 100.0,
-   "film_start": 69.022,
-   "film_end": 100.0,
-   "dur": 30.978,
-   "first": "Зеленский обещает уйти не посл",
+   "voice_start": 59.9,
+   "voice_end": 93.5,
+   "film_start": 59.9,
+   "film_end": 93.5,
+   "dur": 33.6,
+   "first": "И всё это заявление появилось ",
    "repliki": [
     8,
     9,
@@ -123,16 +95,16 @@
    ]
   },
   {
-   "id": "09",
+   "id": "07",
    "part": "01",
-   "para": 8,
+   "para": 6,
    "insert": 0.0,
-   "voice_start": 100.0,
-   "voice_end": 130.09,
-   "film_start": 100.0,
-   "film_end": 130.09,
-   "dur": 30.09,
-   "first": "сроки и содержание которого он",
+   "voice_start": 93.5,
+   "voice_end": 122.8,
+   "film_start": 93.5,
+   "film_end": 122.8,
+   "dur": 29.3,
+   "first": "пару ящиков и не грузовик. Реч",
    "repliki": [
     11,
     12,
@@ -140,16 +112,16 @@
    ]
   },
   {
-   "id": "10",
+   "id": "08",
    "part": "01",
-   "para": 9,
+   "para": 7,
    "insert": 0.0,
-   "voice_start": 130.09,
-   "voice_end": 158.724,
-   "film_start": 130.09,
-   "film_end": 158.724,
-   "dur": 28.634,
-   "first": "а назначает голосование и даёт",
+   "voice_start": 122.8,
+   "voice_end": 155.7,
+   "film_start": 122.8,
+   "film_end": 155.7,
+   "dur": 32.9,
+   "first": "совпадение получается. Завод, ",
    "repliki": [
     14,
     15,
@@ -157,20 +129,53 @@
    ]
   },
   {
+   "id": "09",
+   "part": "01",
+   "para": 8,
+   "insert": 0.0,
+   "voice_start": 155.7,
+   "voice_end": 187.8,
+   "film_start": 155.7,
+   "film_end": 187.8,
+   "dur": 32.1,
+   "first": "Выросла эта сеть из военного п",
+   "repliki": [
+    17,
+    18
+   ]
+  },
+  {
+   "id": "10",
+   "part": "01",
+   "para": 9,
+   "insert": 0.0,
+   "voice_start": 187.8,
+   "voice_end": 222.7,
+   "film_start": 187.8,
+   "film_end": 222.7,
+   "dur": 34.9,
+   "first": "Само название Леголенд, как ут",
+   "repliki": [
+    19,
+    20,
+    21
+   ]
+  },
+  {
    "id": "11",
    "part": "01",
    "para": 10,
    "insert": 0.0,
-   "voice_start": 158.724,
-   "voice_end": 189.5,
-   "film_start": 158.724,
-   "film_end": 189.5,
-   "dur": 30.776,
-   "first": "Для голосования, говорил он Re",
+   "voice_start": 222.7,
+   "voice_end": 257.8,
+   "film_start": 222.7,
+   "film_end": 257.8,
+   "dur": 35.1,
+   "first": "а совместную тайную деятельнос",
    "repliki": [
-    17,
-    18,
-    19
+    22,
+    23,
+    24
    ]
   },
   {
@@ -178,15 +183,15 @@
    "part": "01",
    "para": 11,
    "insert": 0.0,
-   "voice_start": 189.5,
-   "voice_end": 213.9,
-   "film_start": 189.5,
-   "film_end": 213.9,
-   "dur": 24.4,
-   "first": "и провести кампанию без привыч",
+   "voice_start": 257.8,
+   "voice_end": 281.7,
+   "film_start": 257.8,
+   "film_end": 281.7,
+   "dur": 23.9,
+   "first": "более активным действиям желан",
    "repliki": [
-    20,
-    21
+    25,
+    26
    ]
   },
   {
@@ -194,15 +199,15 @@
    "part": "01",
    "para": 12,
    "insert": 0.0,
-   "voice_start": 213.9,
-   "voice_end": 238.3,
-   "film_start": 213.9,
-   "film_end": 238.3,
-   "dur": 24.4,
-   "first": "Украина потеряла от четверти д",
+   "voice_start": 281.7,
+   "voice_end": 305.0,
+   "film_start": 281.7,
+   "film_end": 305.0,
+   "dur": 23.3,
+   "first": "инфраструктуры. Есть ещё одна ",
    "repliki": [
-    22,
-    23
+    27,
+    28
    ]
   },
   {
@@ -210,15 +215,15 @@
    "part": "01",
    "para": 13,
    "insert": 0.0,
-   "voice_start": 238.3,
-   "voice_end": 262.9,
-   "film_start": 238.3,
-   "film_end": 262.9,
-   "dur": 24.6,
-   "first": "где стены трещат, крыши нет, а",
+   "voice_start": 305.0,
+   "voice_end": 328.0,
+   "film_start": 305.0,
+   "film_end": 328.0,
+   "dur": 23.0,
+   "first": "подразделения спецназа стран у",
    "repliki": [
-    24,
-    25
+    29,
+    30
    ]
   },
   {
@@ -226,15 +231,15 @@
    "part": "01",
    "para": 14,
    "insert": 0.0,
-   "voice_start": 262.9,
-   "voice_end": 287.1,
-   "film_start": 262.9,
-   "film_end": 287.1,
-   "dur": 24.2,
-   "first": "спешить с окончанием войны. Во",
+   "voice_start": 328.0,
+   "voice_end": 356.5,
+   "film_start": 328.0,
+   "film_end": 356.5,
+   "dur": 28.5,
+   "first": "Вот такая прозрачность европей",
    "repliki": [
-    26,
-    27
+    31,
+    32
    ]
   },
   {
@@ -242,15 +247,16 @@
    "part": "01",
    "para": 15,
    "insert": 0.0,
-   "voice_start": 287.1,
-   "voice_end": 311.8,
-   "film_start": 287.1,
-   "film_end": 311.8,
-   "dur": 24.7,
-   "first": "Кто теряет власть, кто лишаетс",
+   "voice_start": 356.5,
+   "voice_end": 388.1,
+   "film_start": 356.5,
+   "film_end": 388.1,
+   "dur": 31.6,
+   "first": "Ещё в сентябре две тысячи двад",
    "repliki": [
-    28,
-    29
+    33,
+    34,
+    35
    ]
   },
   {
@@ -258,15 +264,16 @@
    "part": "01",
    "para": 16,
    "insert": 0.0,
-   "voice_start": 311.8,
-   "voice_end": 336.2,
-   "film_start": 311.8,
-   "film_end": 336.2,
-   "dur": 24.4,
-   "first": "Европейцы хотят такого окончан",
+   "voice_start": 388.1,
+   "voice_end": 423.3,
+   "film_start": 388.1,
+   "film_end": 423.3,
+   "dur": 35.2,
+   "first": "дестабилизации внутренней обст",
    "repliki": [
-    30,
-    31
+    36,
+    37,
+    38
    ]
   },
   {
@@ -274,15 +281,15 @@
    "part": "01",
    "para": 17,
    "insert": 0.0,
-   "voice_start": 336.2,
-   "voice_end": 360.6,
-   "film_start": 336.2,
-   "film_end": 360.6,
-   "dur": 24.4,
-   "first": "Перспективу возвращения Крыма ",
+   "voice_start": 423.3,
+   "voice_end": 448.4,
+   "film_start": 423.3,
+   "film_end": 448.4,
+   "dur": 25.1,
+   "first": "Газета пишет ещё и о секретном",
    "repliki": [
-    32,
-    33
+    39,
+    40
    ]
   },
   {
@@ -290,15 +297,15 @@
    "part": "01",
    "para": 18,
    "insert": 0.0,
-   "voice_start": 360.6,
-   "voice_end": 385.2,
-   "film_start": 360.6,
-   "film_end": 385.2,
-   "dur": 24.6,
-   "first": "Отсюда следует его представлен",
+   "voice_start": 448.4,
+   "voice_end": 474.5,
+   "film_start": 448.4,
+   "film_end": 474.5,
+   "dur": 26.1,
+   "first": "судя по реакции российского по",
    "repliki": [
-    34,
-    35
+    41,
+    42
    ]
   },
   {
@@ -306,15 +313,16 @@
    "part": "01",
    "para": 19,
    "insert": 0.0,
-   "voice_start": 385.2,
-   "voice_end": 409.4,
-   "film_start": 385.2,
-   "film_end": 409.4,
-   "dur": 24.2,
-   "first": "Посредник, который заранее выб",
+   "voice_start": 474.5,
+   "voice_end": 508.9,
+   "film_start": 474.5,
+   "film_end": 508.9,
+   "dur": 34.4,
+   "first": "а теперь, по оценке российских",
    "repliki": [
-    36,
-    37
+    43,
+    44,
+    45
    ]
   },
   {
@@ -322,15 +330,16 @@
    "part": "01",
    "para": 20,
    "insert": 0.0,
-   "voice_start": 409.4,
-   "voice_end": 434.1,
-   "film_start": 409.4,
-   "film_end": 434.1,
-   "dur": 24.7,
-   "first": "к июню две тысячи двадцать сед",
+   "voice_start": 508.9,
+   "voice_end": 544.7,
+   "film_start": 508.9,
+   "film_end": 544.7,
+   "dur": 35.8,
+   "first": "российской военной машины. Для",
    "repliki": [
-    38,
-    39
+    46,
+    47,
+    48
    ]
   },
   {
@@ -338,15 +347,16 @@
    "part": "01",
    "para": 21,
    "insert": 0.0,
-   "voice_start": 434.1,
-   "voice_end": 458.5,
-   "film_start": 434.1,
-   "film_end": 458.5,
-   "dur": 24.4,
-   "first": "и утверждает, что успешных нас",
+   "voice_start": 544.7,
+   "voice_end": 580.6,
+   "film_start": 544.7,
+   "film_end": 580.6,
+   "dur": 35.9,
+   "first": "что страх потерять власть сниж",
    "repliki": [
-    40,
-    41
+    49,
+    50,
+    51
    ]
   },
   {
@@ -354,15 +364,16 @@
    "part": "01",
    "para": 22,
    "insert": 0.0,
-   "voice_start": 458.5,
-   "voice_end": 482.9,
-   "film_start": 458.5,
-   "film_end": 482.9,
-   "dur": 24.4,
-   "first": "не провела за год ни одной уда",
+   "voice_start": 580.6,
+   "voice_end": 615.8,
+   "film_start": 580.6,
+   "film_end": 615.8,
+   "dur": 35.2,
+   "first": "Иностранные спецслужбы внутри ",
    "repliki": [
-    42,
-    43
+    52,
+    53,
+    54
    ]
   },
   {
@@ -370,109 +381,14 @@
    "part": "01",
    "para": 23,
    "insert": 0.0,
-   "voice_start": 482.9,
-   "voice_end": 507.5,
-   "film_start": 482.9,
-   "film_end": 507.5,
-   "dur": 24.6,
-   "first": "Теперь амбиции поместились в о",
+   "voice_start": 615.8,
+   "voice_end": 638.32,
+   "film_start": 615.8,
+   "film_end": 638.32,
+   "dur": 22.52,
+   "first": "армий хотя бы есть форма, флаг",
    "repliki": [
-    44,
-    45
-   ]
-  },
-  {
-   "id": "25",
-   "part": "01",
-   "para": 24,
-   "insert": 0.0,
-   "voice_start": 507.5,
-   "voice_end": 531.7,
-   "film_start": 507.5,
-   "film_end": 531.7,
-   "dur": 24.2,
-   "first": "что у неё нет ясной точки заве",
-   "repliki": [
-    46,
-    47
-   ]
-  },
-  {
-   "id": "26",
-   "part": "01",
-   "para": 25,
-   "insert": 0.0,
-   "voice_start": 531.7,
-   "voice_end": 556.4,
-   "film_start": 531.7,
-   "film_end": 556.4,
-   "dur": 24.7,
-   "first": "сделка будет строиться не вокр",
-   "repliki": [
-    48,
-    49
-   ]
-  },
-  {
-   "id": "27",
-   "part": "01",
-   "para": 26,
-   "insert": 0.0,
-   "voice_start": 556.4,
-   "voice_end": 580.6,
-   "film_start": 556.4,
-   "film_end": 580.6,
-   "dur": 24.2,
-   "first": "по данным агентства, Путин рас",
-   "repliki": [
-    50,
-    51
-   ]
-  },
-  {
-   "id": "28",
-   "part": "01",
-   "para": 27,
-   "insert": 0.0,
-   "voice_start": 580.6,
-   "voice_end": 605.0,
-   "film_start": 580.6,
-   "film_end": 605.0,
-   "dur": 24.4,
-   "first": "становится частью того же торг",
-   "repliki": [
-    52,
-    53
-   ]
-  },
-  {
-   "id": "29",
-   "part": "01",
-   "para": 28,
-   "insert": 0.0,
-   "voice_start": 605.0,
-   "voice_end": 629.2,
-   "film_start": 605.0,
-   "film_end": 629.2,
-   "dur": 24.2,
-   "first": "Напишите в комментариях, счита",
-   "repliki": [
-    54,
-    55
-   ]
-  },
-  {
-   "id": "30",
-   "part": "01",
-   "para": 29,
-   "insert": 0.0,
-   "voice_start": 629.2,
-   "voice_end": 641.51,
-   "film_start": 629.2,
-   "film_end": 641.51,
-   "dur": 12.31,
-   "first": "куда человек пойдёт, когда две",
-   "repliki": [
+    55,
     56
    ]
   }
