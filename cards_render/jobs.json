@@ -1,0 +1,829 @@
+[
+ {
+  "scene": 7,
+  "view": "split",
+  "card_view": "split",
+  "dur": 9.61,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "1:1 на фронте. 1:10 — более реалистичная оценка",
+   "photo": "card_007.jpg",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 8,
+  "view": "charts.radar",
+  "card_view": "radar",
+  "dur": 9.82,
+  "anim": 9.82,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "axes": [
+    "Макрон 1:6-7",
+    "Бутусов, фронт 1:1",
+    "Бутусов, оценка 1:10"
+   ],
+   "series": [
+    {
+     "label": "Заявленное соотношение потерь",
+     "values": [
+      0.9,
+      0.15,
+      0.3
+     ]
+    }
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 9,
+  "view": "bars",
+  "dur": 9.84,
+  "anim": 9.84,
+  "tail_zoom": 0.0,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {},
+  "mode": "cli",
+  "script": "build_chart_bars.py",
+  "cfg": {
+   "title": "ПОЛИТИЧЕСКАЯ АРИФМЕТИКА",
+   "caption": "заявленное соотношение потерь, нарастанием",
+   "seconds": 9.84,
+   "bars": [
+    {
+     "label": "1:6",
+     "value": 0.4,
+     "color": "EABD23"
+    },
+    {
+     "label": "1:7",
+     "value": 0.45,
+     "color": "B92526"
+    },
+    {
+     "label": "1:10",
+     "value": 0.6,
+     "color": "84848A"
+    },
+    {
+     "label": "1:15",
+     "value": 0.75,
+     "color": "E8E8E8"
+    }
+   ]
+  }
+ },
+ {
+  "scene": 10,
+  "view": "schetchik_let",
+  "card_view": "schetchik_let",
+  "dur": 9.83,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 9.83,
+   "value": "5",
+   "accent": "ЛЕТ",
+   "kick": "Россия должна была закончиться",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 11,
+  "view": "tape",
+  "card_view": "tape",
+  "dur": 9.58,
+  "anim": 2.4,
+  "tail_zoom": 0.04,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "АРМИЯ ПРОДОЛЖАЕТ НАСТУПАТЬ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 12,
+  "view": "vyrezka.gazeta",
+  "card_view": "vyrezka",
+  "dur": 9.55,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "card_012.jpg",
+   "author": "Зеленский",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 13,
+  "view": "quote",
+  "card_view": "quote",
+  "dur": 10.48,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Мельчают цели украинского руководства. Раньше — границы 1991, Крым, репарации. Теперь — удержание Донбасса",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 14,
+  "view": "charts.cartogram",
+  "card_view": "map_regions",
+  "dur": 11.28,
+  "anim": 11.28,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "data": [
+    "Донецкая область"
+   ],
+   "kick": "удержание оставшейся части",
+   "level": "region",
+   "admin": "Украина",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 15,
+  "view": "portret_quote",
+  "card_view": "portret_quote",
+  "dur": 9.65,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 9.65,
+   "photo": "card_015.jpg",
+   "text": "Почему пораженческая риторика, если Россия проигрывает?",
+   "author": "вопрос",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 17,
+  "view": "cheklist",
+  "card_view": "cheklist",
+  "dur": 12.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.6,
+   "items": [
+    "+Беленькое",
+    "+Беленькое Первое",
+    "+Лисогорка",
+    "+Червоноднепровка",
+    "+Камышеваха"
+   ],
+   "kick": "обязательная эвакуация",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 18,
+  "view": "sceny.prohod",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 12.96,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "prohod",
+   "seconds": 12.96,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "ПРАВОБЕРЕЖЬЕ ДНЕПРА",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 12.96,
+    "tezisy": [
+     "Не разговоры экспертов",
+     "Конкретная мера властей"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "ПРАВОБЕРЕЖЬЕ ДНЕПРА",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 12.96,
+   "tezisy": [
+    "Не разговоры экспертов",
+    "Конкретная мера властей"
+   ]
+  }
+ },
+ {
+  "scene": 21,
+  "view": "duel",
+  "card_view": "duel",
+  "dur": 10.57,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "top": {
+    "who": "",
+    "text": "РОССИЯ ЕЖЕДНЕВНО ОТСТУПАЕТ",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "",
+    "text": "ЭВАКУАЦИЯ ПРАВОБЕРЕЖЬЯ ИДЁТ",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 24,
+  "view": "strike",
+  "card_view": "strike",
+  "dur": 13.17,
+  "anim": 3.0,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "Спорить можно с прогнозом, но обязательная эвакуация уже идёт",
+   "struck": "Спорить можно с прогнозом",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 25,
+  "view": "krupnoe_chislo",
+  "card_view": "krupnoe_chislo",
+  "dur": 11.58,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.58,
+   "value": "8,1",
+   "accent": "МЛН МУЖЧИН",
+   "kick": "заняты в экономике — 1 кв. 2021",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 26,
+  "view": "slider",
+  "dur": 11.42,
+  "anim": 11.42,
+  "tail_zoom": 0.0,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {},
+  "mode": "cli",
+  "script": "build_chart_slider.py",
+  "cfg": {
+   "title": "СКОЛЬКО РАБОТАЕТ",
+   "min": 5.4,
+   "max": 5.7,
+   "low": 5.49,
+   "high": 5.58,
+   "marker_value": 5.54,
+   "marker_display": "5.5 млн",
+   "seconds": 11.42,
+   "range_label": "2 кв. 2026: две оценки",
+   "caption": "расхождение 90 тысяч",
+   "source": ""
+  }
+ },
+ {
+  "scene": 27,
+  "view": "polosy",
+  "card_view": "polosy",
+  "dur": 12.55,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.55,
+   "items": [
+    "Мужчины=-33",
+    "Женщины=-18"
+   ],
+   "kick": "падение занятости, в процентах",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 28,
+  "view": "charts.slope",
+  "card_view": "slope",
+  "dur": 12.59,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "items": [
+    {
+     "label": "Разница муж-жен, тыс",
+     "from": 717.0,
+     "to": -451.0
+    },
+    {
+     "label": "Всего занято, млн",
+     "from": 15.49,
+     "to": 11.61
+    }
+   ],
+   "source": "Госстат Украины, 2021 к 2026",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 12.45,
+  "anim": 12.45,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "card_029.jpg",
+   "rows": [
+    "Занято 15+ лет=15,49 млн (2021)",
+    "Занято 15+ лет=11,61 млн (2026)"
+   ],
+   "kick": "официальная статистика Украины",
+   "title": "ЗАНЯТОСТЬ",
+   "caption": "таблица занятости",
+   "channel": "5 МИНУТ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 12.453,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 30,
+  "view": "charts.pie",
+  "card_view": "pie",
+  "dur": 12.56,
+  "anim": 12.56,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "segments": [
+    {
+     "label": "Служат в ВСУ",
+     "value": 31.0
+    },
+    {
+     "label": "Выехали из страны",
+     "value": 20.0
+    },
+    {
+     "label": "Остаток не объяснён",
+     "value": 49.0
+    }
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 31,
+  "view": "zal_shkala",
+  "card_view": "zal_shkala",
+  "dur": 11.36,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.36,
+   "sheets": [],
+   "text": "ОСТАЁТСЯ БЕЗ ОБЪЯСНЕНИЯ",
+   "value": "1,27 МЛН",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 32,
+  "view": "tezisy_nomer",
+  "card_view": "tezisy_nomer",
+  "dur": 12.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.0,
+   "items": [
+    "Неработающие",
+    "Дезертиры",
+    "Погибшие",
+    "Миграция",
+    "Статистический учёт"
+   ],
+   "kick": "из чего состоит провал",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "cinematic.dossier",
+  "card_view": "dossier",
+  "dur": 12.12,
+  "anim": 12.12,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "rows": [
+    "Заявлено — 1:15",
+    "Источник — Драпатый",
+    "Статус — не подтверждено",
+    "Требуется — объяснение"
+   ],
+   "kick": "СООТНОШЕНИЕ ПОТЕРЬ",
+   "title": "СООТНОШЕНИЕ ПОТЕРЬ",
+   "photo": "card_033.jpg",
+   "stamp": "ПЕРВОИСТОЧНИК",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 34,
+  "view": "zal_schetchik",
+  "card_view": "zal_schetchik",
+  "dur": 10.77,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 10.77,
+   "sheets": [],
+   "text": "НОВОЕ БРОНИРОВАНИЕ",
+   "value": "70 000",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 35,
+  "view": "poster.poster",
+  "dur": 12.11,
+  "anim": 12.11,
+  "tail_zoom": 0.0,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "title": "КОГО ЕЩЁ ПРИЗОВУТ",
+   "hero_photo": "card_035.jpg",
+   "bottom": "разница более чем в два раза",
+   "facts": [
+    {
+     "label": "Оценка властей",
+     "value": "120 000"
+    },
+    {
+     "label": "Планы чиновников",
+     "value": "300 000"
+    }
+   ],
+   "watermark": "5 МИНУТ"
+  },
+  "mode": "frame"
+ },
+ {
+  "scene": 36,
+  "view": "term_bar",
+  "card_view": "term_bar",
+  "dur": 11.44,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.44,
+   "title": "ГОРИЗОНТ МОБИЛИЗАЦИИ",
+   "kadry": [
+    "2026=сейчас",
+    "2030=готовность ЕС к войне"
+   ],
+   "value": "0.2",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 37,
+  "view": "shkala_vremeni",
+  "card_view": "shkala_vremeni",
+  "dur": 12.56,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "marks": [
+    "2027=планы мобилизации",
+    "2028=планы мобилизации",
+    "2029=планы мобилизации",
+    "2030=готовность ЕС к войне"
+   ],
+   "spans": [],
+   "thumbs": [],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 38,
+  "view": "charts.network",
+  "card_view": "network",
+  "dur": 12.4,
+  "anim": 12.4,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "nodes": [
+    {
+     "id": "Киев",
+     "label": "Киев",
+     "weight": 1.0
+    },
+    {
+     "id": "Запад",
+     "label": "Запад",
+     "weight": 2.0
+    },
+    {
+     "id": "Армия Украины",
+     "label": "Армия Украины",
+     "weight": 1.0
+    },
+    {
+     "id": "Евросоюз",
+     "label": "Евросоюз",
+     "weight": 1.0
+    },
+    {
+     "id": "Россия",
+     "label": "Россия",
+     "weight": 1.0
+    }
+   ],
+   "links": [
+    {
+     "from": "Киев",
+     "to": "Запад",
+     "weight": 1.0
+    },
+    {
+     "from": "Запад",
+     "to": "Армия Украины",
+     "weight": 1.0
+    },
+    {
+     "from": "Евросоюз",
+     "to": "Россия",
+     "weight": 1.0
+    }
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 40,
+  "view": "piramida",
+  "card_view": "piramida",
+  "dur": 12.96,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.96,
+   "sobytiya": [
+    "БРОНЬ ПОД УГРОЗОЙ",
+    "РЕЖЕ ВЫХОДИТЬ ИЗ ДОМА",
+    "СТАТИСТИКА ХУЖЕ"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 41,
+  "view": "zal_slova",
+  "card_view": "zal_slova",
+  "dur": 12.61,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.61,
+   "sheets": [],
+   "text": "ПОБЕДНАЯ АРИФМЕТИКА",
+   "na_polu": "МОБИЛИЗАЦИОННЫЙ РЕЗЕРВ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 46,
+  "view": "qa_scene",
+  "card_view": "qa_scene",
+  "dur": 12.67,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.67,
+   "text": "Если Россия проигрывает — зачем мобилизация на годы вперёд?",
+   "sobytiya": [
+    "проигрывает"
+   ],
+   "rows": [
+    "Россия проигрывает?=Готовят правобережье к боям",
+    "Бронь ужесточают=Планы мобилизации растут"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 48,
+  "view": "glitch",
+  "card_view": "glitch",
+  "dur": 13.04,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.04,
+   "video": "card_048.mp4",
+   "text": "СБОЙ",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 49,
+  "view": "liniya_do_daty",
+  "card_view": "liniya_do_daty",
+  "dur": 12.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.8,
+   "value": "ИЮНЬ 2027",
+   "accent": "КОНТРОЛЬ НАД ДОНБАССОМ",
+   "kick": "прогноз Путина, по данным Bloomberg",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 51,
+  "view": "sortirovka",
+  "card_view": "sortirovka",
+  "dur": 11.26,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 11.26,
+   "left": "ПРИЕМЛЕМО ДЛЯ МОСКВЫ",
+   "right": "НЕПРИЕМЛЕМО ДЛЯ МОСКВЫ",
+   "items": [
+    "Снятие ограничений армии=left",
+    "Контингенты не из НАТО=left",
+    "Членство Украины в НАТО=right",
+    "Полный контроль Донбасса=right"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 52,
+  "view": "pereskaz",
+  "card_view": "pereskaz",
+  "dur": 12.15,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.15,
+   "items": [
+    "Чиновники скептичны",
+    "Окно после весны",
+    "Торг по линии фронта"
+   ],
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 53,
+  "view": "torn_split.torn_split",
+  "card_view": "torn",
+  "dur": 12.85,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "a_path": "card_053.jpg",
+   "b_path": "card_053_2.jpg",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 54,
+  "view": "cinematic.evidence_wall",
+  "dur": 12.59,
+  "anim": 12.59,
+  "tail_zoom": 0.0,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "shots": [
+    [
+     "card_054.jpg",
+     240,
+     380,
+     -4,
+     "удар по Антоновскому мосту"
+    ],
+    [
+     "card_054_2.jpg",
+     800,
+     380,
+     3,
+     "удар по эстакаде ДнепроГЭС"
+    ]
+   ],
+   "title": "ВОЙНА НА ИСТОЩЕНИЕ",
+   "watermark": "5 МИНУТ"
+  },
+  "mode": "frame"
+ },
+ {
+  "scene": 57,
+  "view": "zal_g48",
+  "card_view": "zal_g48",
+  "dur": 12.16,
+  "anim": 12.16,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 12.16,
+   "sheets": [],
+   "text": "РЕШЕНИЯ РИСУЮТ КАРТИНУ",
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
