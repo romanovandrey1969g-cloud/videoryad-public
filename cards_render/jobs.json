@@ -1,0 +1,39 @@
+[
+ {
+  "scene": 56,
+  "view": "cinematic.evidence_wall",
+  "dur": 10.42,
+  "anim": 10.42,
+  "tail_zoom": 0.0,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "shots": [
+    [
+     "card_056.jpg",
+     240,
+     380,
+     -4,
+     "Зеленский"
+    ],
+    [
+     "card_056_2.jpg",
+     800,
+     380,
+     3,
+     "Путин"
+    ],
+    [
+     "card_056_3.jpg",
+     1360,
+     380,
+     -2,
+     "Поноша"
+    ]
+   ],
+   "title": "ТАЙНЫЕ ОПЕРАЦИИ",
+   "watermark": "5 МИНУТ"
+  },
+  "mode": "frame"
+ }
+]
