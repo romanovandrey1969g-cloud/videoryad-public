@@ -1,0 +1,39 @@
+[
+ {
+  "scene": 21,
+  "view": "sceny.mehanizm",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 13.0,
+  "channel": "5 МИНУТ",
+  "watermark": "5 МИНУТ",
+  "cfg": {
+   "view": "mehanizm",
+   "seconds": 13.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "НЕ НАСЕЛЕНИЕ, А ИНФРАСТРУКТУРА",
+    "channel": "5 МИНУТ",
+    "watermark": "5 МИНУТ",
+    "dur": 13.0,
+    "pary": [
+     "Спецслужбы Британии>Инфраструктура России",
+     "СБУ>Население не трогают"
+    ],
+    "photo": "cards/photo/card_021.jpg"
+   }
+  },
+  "kwargs": {
+   "text": "НЕ НАСЕЛЕНИЕ, А ИНФРАСТРУКТУРА",
+   "channel": "5 МИНУТ",
+   "watermark": "5 МИНУТ",
+   "dur": 13.0,
+   "pary": [
+    "Спецслужбы Британии>Инфраструктура России",
+    "СБУ>Население не трогают"
+   ],
+   "photo": "images/scene_021.jpg"
+  }
+ }
+]
