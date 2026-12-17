@@ -16,15 +16,15 @@
     },
     {
      "slovo": "события",
-     "tip": "verdict",
-     "tekst": "ПОСЛЕДНИЕ СОБЫТИЯ",
-     "pod": "заставляют задуматься"
+     "tip": "object",
+     "chto": "последние события",
+     "file": "kartochki/scene_901.mp4"
     },
     {
      "slovo": "задуматься",
-     "tip": "verdict",
-     "tekst": "ЗАДУМАТЬСЯ ЕСТЬ О ЧЁМ",
-     "pod": "старые методы"
+     "tip": "object",
+     "chto": "есть о чём задуматься",
+     "file": "kartochki/scene_902.mp4"
     }
    ],
    "udar": {
@@ -42,27 +42,21 @@
    "sushchestvitelnye": [
     {
      "slovo": "коллеги",
-     "tip": "place",
-     "strany": [
-      "Нидерланды",
-      "Великобритания",
-      "Германия"
-     ],
-     "yarlyk": "Европейские спецслужбы"
+     "tip": "object",
+     "chto": "европейские коллеги",
+     "file": "kartochki/scene_903.mp4"
     },
     {
      "slovo": "журналисты",
-     "tip": "verdict",
-     "tekst": "ЕВРОПЕЙСКИЕ ЖУРНАЛИСТЫ",
-     "pod": "рассказали немало интересного"
+     "tip": "object",
+     "chto": "журналисты",
+     "file": "kartochki/scene_904.mp4"
     },
     {
      "slovo": "британцев",
-     "tip": "place",
-     "strany": [
-      "Великобритания"
-     ],
-     "yarlyk": "Британцы тоже не отстают"
+     "tip": "object",
+     "chto": "британцев нашли",
+     "file": "kartochki/scene_905.mp4"
     }
    ],
    "udar": {
@@ -80,21 +74,21 @@
    "sushchestvitelnye": [
     {
      "slovo": "отвисает",
-     "tip": "verdict",
-     "tekst": "ЧЕЛЮСТЬ ОТВИСАЕТ",
-     "pod": "от объяснений британцев"
+     "tip": "object",
+     "chto": "челюсть отвисает",
+     "file": "kartochki/scene_906.mp4"
     },
     {
      "slovo": "СМЕРШ",
-     "tip": "verdict",
-     "tekst": "СМЕРШ В ДЕЙСТВИИ",
-     "pod": "знакомый почерк"
+     "tip": "object",
+     "chto": "СМЕРШ",
+     "file": "kartochki/scene_907.mp4"
     },
     {
      "slovo": "почерк",
-     "tip": "verdict",
-     "tekst": "ЗНАКОМЫЙ ПОЧЕРК",
-     "pod": "не находите?"
+     "tip": "object",
+     "chto": "знакомый почерк",
+     "file": "kartochki/scene_908.mp4"
     }
    ],
    "udar": {
@@ -112,20 +106,15 @@
    "sushchestvitelnye": [
     {
      "slovo": "спецслужб",
-     "tip": "verdict",
-     "tekst": "МЕТОДЫ СПЕЦСЛУЖБ",
-     "pod": "возвращаются старые"
+     "tip": "object",
+     "chto": "методы спецслужб",
+     "file": "kartochki/scene_909.mp4"
     },
     {
      "slovo": "заявление",
-     "tip": "doc",
-     "nazvanie": "ЗАЯВЛЕНИЕ СБУ",
-     "pod": "методы работы спецслужб",
-     "stroki": [
-      "Методы спецслужб",
-      "СБУ",
-      "Показательно"
-     ]
+     "tip": "object",
+     "chto": "заявление",
+     "file": "kartochki/scene_911.mp4"
     },
     {
      "slovo": "Дяктеренко",
