@@ -54,3 +54,4 @@ id_rsa*
 *.bak
 *.bak-*
 __pycache__/
+dvizhok/_stale_backup/
