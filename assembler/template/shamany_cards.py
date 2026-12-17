@@ -555,14 +555,19 @@ def video_card(out=None, t=None, photo="", video="", text="", author="",
 
 # ───────────────────── P44 — пирамида власти ─────────────────────────────
 def piramida(out=None, t=None, sobytiya=None, kick="", channel="", watermark="",
-             dur=3.0, **_):
+             photo="", video="", dur=3.0, **_):
     """D16-Ш13. Три яруса-прямоугольника. --sobytiya «текст» ровно 3 раза
-    (верх/середина/низ), по умолчанию ВЕРХИ/РУКОВОДИТЕЛИ/МИНИСТРЫ."""
+    (верх/середина/низ), по умолчанию ВЕРХИ/РУКОВОДИТЕЛИ/МИНИСТРЫ. --photo/
+    --video (необязательно) — фото-отпечаток слева, тот же приём, что в
+    video_card (P43)."""
     labels = list(sobytiya or [])[:3] or ["ВЕРХИ", "РУКОВОДИТЕЛИ", "МИНИСТРЫ"]
     labels = (labels + ["", "", ""])[:3]
     acc = _accent(channel)
     img = _bg(51)
-    cx, cy = W * 0.5, H * 0.5
+    insert = _foto_otpechatok(photo, video)
+    if insert is not None:
+        img = Image.alpha_composite(img, V.card_layer(insert, W * 0.22, H * 0.52, scale=0.56, tilt=-2.0, rot=2.0))
+    cx, cy = (W * 0.62 if insert is not None else W * 0.5), H * 0.5
     rows = [(labels[0], 420, -170), (labels[1], 620, -10), (labels[2], 820, 150)]
     lay = C.layer()
     d = ImageDraw.Draw(lay)
@@ -663,12 +668,17 @@ def _sentence_sheet(text, hl_words, acc, cx=None, cy=None, w=1600, h=240):
 
 # ───────────────────── P47 — линейка-поиск ───────────────────────────────
 def search_ruler(out=None, t=None, value=0.5, sobytiya=None, kick="", channel="",
-                  watermark="", total=47, dur=3.0, **_):
+                  watermark="", total=47, photo="", video="", dur=3.0, **_):
     """D16-Ш16. Линейка с делениями и курсор-поиском. --value 0..1 — где
     остановился курсор; --sobytiya «слово=число» (1-3 раза) — найденные
-    совпадения рядом."""
+    совпадения рядом. --photo/--video (необязательно) — фото-отпечаток в
+    верхнем левом углу, тот же приём, что в video_card (P43); поставлен
+    отдельно от линейки и слов-совпадений, чтобы не перекрывать их."""
     acc = _accent(channel)
     img = _bg(61)
+    insert = _foto_otpechatok(photo, video)
+    if insert is not None:
+        img = Image.alpha_composite(img, V.card_layer(insert, W * 0.18, H * 0.26, scale=0.42, tilt=-2.0, rot=2.0))
     y, x0, x1 = H * 0.80, SAFE_X, W - SAFE_X
     kk = max(0.0, min(1.0, float(value)))
     lay = C.layer()
