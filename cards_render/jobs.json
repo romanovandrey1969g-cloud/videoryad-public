@@ -1,0 +1,50 @@
+[
+ {
+  "scene": 6,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 9.9,
+  "anim": 9.9,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "scene_006.jpg",
+   "rows": [
+    "Риски публичных мероприятий",
+    "Риски гуманитарной помощи"
+   ],
+   "title": "ПРЕДУПРЕЖДЕНИЕ СБУ",
+   "caption": "Артём Дехтяренко, СБУ",
+   "channel": "5 МИНУТ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 9.9,
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 49,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 13.0,
+  "anim": 13.0,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "card_049.jpg",
+   "rows": [
+    "Риск применения оружия",
+    "Понимание: потеряет всё"
+   ],
+   "title": "СТРАХ ПОТЕРЯТЬ ВЛАСТЬ",
+   "caption": "Зеленский об опасениях Путина",
+   "channel": "5 МИНУТ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 13.0,
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
