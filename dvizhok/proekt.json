@@ -130,9 +130,9 @@
    "start_sec": 102.5,
    "duration_sec": 10.6,
    "text": "для Украины. В транспортных документах конечный получатель не был указан. Но бывший начальник Генштаба Сербии Здравко Понош предположил, что груз предназначался для производства",
-   "source": "card:vyrezka_kontur",
-   "source_query": "карточка",
-   "file": null,
+   "source": "press_photo",
+   "source_query": "Zdravko Ponos Serbian general portrait",
+   "file": "kadry/r_012.jpg",
    "podpis": null,
    "sid": "07"
   },
