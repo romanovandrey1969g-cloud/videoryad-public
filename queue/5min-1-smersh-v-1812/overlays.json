@@ -1,0 +1,71 @@
+{
+ "anchor": "top",
+ "1": {
+  "text": {
+   "words": "СМЕРШа",
+   "color": "yellow",
+   "pos": "tc",
+   "at": 2.0,
+   "scale": 1.0,
+   "sound": "pop"
+  }
+ },
+ "4": {
+  "text": {
+   "words": "спецслужб",
+   "color": "white",
+   "pos": "tl",
+   "at": 1.5,
+   "scale": 1.0,
+   "sound": "pop"
+  }
+ },
+ "7": {
+  "text": {
+   "words": "безопасностью",
+   "color": "orange",
+   "pos": "tr",
+   "font": "default",
+   "sound": "pop",
+   "at": 1.0,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "9": {
+  "text": {
+   "words": "перевербованного",
+   "color": "green",
+   "pos": "ml",
+   "font": "default",
+   "sound": "pop",
+   "at": 1.5,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "10": {
+  "text": {
+   "words": "Таймс",
+   "color": "yellow",
+   "pos": "mr",
+   "font": "default",
+   "sound": "pop",
+   "at": 1.0,
+   "scale": 1.0,
+   "approved": true
+  }
+ },
+ "14": {
+  "text": {
+   "words": "взрывчатка",
+   "color": "orange",
+   "pos": "mc",
+   "font": "default",
+   "sound": "pop",
+   "at": 1.0,
+   "scale": 1.0,
+   "approved": true
+  }
+ }
+}
