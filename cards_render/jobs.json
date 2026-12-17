@@ -1,0 +1,35 @@
+[
+ {
+  "scene": 50,
+  "view": "split",
+  "card_view": "split",
+  "dur": 10.4,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "text": "НЕ ЗНАЕТ, ОТКУДА ПРИДЁТ ВОЗМЕЗДИЕ",
+   "photo": "cards/photo/card_050.jpg",
+   "watermark": "5 МИНУТ"
+  }
+ },
+ {
+  "scene": 54,
+  "view": "portret_quote",
+  "card_view": "portret_quote",
+  "dur": 13.7,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "channel": "5 МИНУТ",
+   "dur": 13.7,
+   "photo": "cards/photo/card_054.jpg",
+   "text": "Применение ядерного оружия не останется безнаказанным",
+   "author": "Владимир Зеленский",
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
