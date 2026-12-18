@@ -1,0 +1,25 @@
+[
+ {
+  "scene": 22,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 11.6,
+  "anim": 11.6,
+  "tail_zoom": 0.045,
+  "watermark": "5 МИНУТ",
+  "channel": "5 МИНУТ",
+  "kwargs": {
+   "photo": "card_022.jpg",
+   "caption": "Орехов фактически потерян, началась обязательная эвакуация с Камышевахи",
+   "channel": "5 МИНУТ",
+   "side": "right",
+   "map_lon": 35.78,
+   "map_lat": 47.57,
+   "map_span": 14.0,
+   "map_country": "Украина",
+   "map_kick": "Орехов / Камышеваха",
+   "dur": 11.6,
+   "watermark": "5 МИНУТ"
+  }
+ }
+]
