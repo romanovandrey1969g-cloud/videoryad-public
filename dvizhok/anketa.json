@@ -97,6 +97,24 @@
      "izdanie": "пресс-конференция · декабрь 2026"
     },
     {
+     "slovo": "украинского",
+     "tip": "place",
+     "strany": [
+      "Украина"
+     ],
+     "liniya": false,
+     "yarlyk": "ПОТЕРИ УКРАИНЫ"
+    },
+    {
+     "slovo": "российских",
+     "tip": "place",
+     "strany": [
+      "Россия"
+     ],
+     "liniya": false,
+     "yarlyk": "ПОТЕРИ РОССИИ"
+    },
+    {
      "slovo": "фронта",
      "tip": "place",
      "strany": [
