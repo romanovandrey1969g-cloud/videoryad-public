@@ -26,6 +26,17 @@
      "pustaya": null
     },
     {
+     "slovo": "эпические",
+     "tip": "time",
+     "vid": "shkala",
+     "marks": [
+      "ОБЫЧНО",
+      "ЭПИЧЕСКИ"
+     ],
+     "plate": "ЭПИЧЕСКИЕ ЦИФРЫ",
+     "pod": "оценка Макрона"
+    },
+    {
      "slovo": "России",
      "tip": "place",
      "strany": [
