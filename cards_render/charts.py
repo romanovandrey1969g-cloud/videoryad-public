@@ -453,6 +453,12 @@ def line(out=None, kick="", title="", x_labels=(), series=(), marks=(),
     im = sc.canvas()
     im = _head(im, kick, title, t, sfx)
     series = [s for s in series if s.get("values")]
+    if len(series) > 4:
+        # Контракт в докстринге («1-4 ряда») кодом не держался — легенда и
+        # цвет-роли рассчитаны на четыре, пятый и дальше просто наезжали.
+        print("  line: рядов было %d, оставлены первые 4" % len(series),
+              file=sys.stderr)
+        series = series[:4]
     n = max((len(s["values"]) for s in series), default=0)
     if not series or n < 2:
         return _foot(im, source, watermark, note, t, 1.2)
@@ -742,8 +748,13 @@ def pie(out=None, kick="", title="", segments=(), donut=True, total=None,
     if sort:
         segs = sorted(segs, key=lambda s: -float(s["value"]))
     if len(segs) > MAX_PARTS:
-        print(f"круговая: {len(segs)} долей — это перечень, а не диаграмма; "
-              f"сверни мелкие в «прочее» или возьми bullets", file=sys.stderr)
+        # БЫЛО: только предупреждение в stderr, доли всё равно лезли на
+        # холст все — то же мелкобуквенное нечитаемо, что и у `waterfall`
+        # (18.12.2026, отзыв YouTube Studio). Теперь реально сворачиваем
+        # мелкие доли в «ПРОЧЕЕ», сумма/итог не теряется.
+        print(f"круговая: {len(segs)} долей — крупные {MAX_PARTS - 1} "
+              f"оставлены, остальные свёрнуты в «ПРОЧЕЕ»", file=sys.stderr)
+        segs = _ne_bolshe_stolbtsov(segs, MAX_PARTS, "ПРОЧЕЕ", порядок_исходный=False)
     tot = float(total) if total else sum(float(s["value"]) for s in segs)
 
     # Круг стоит по центру кадра, а подписи расходятся на обе стороны:
@@ -891,6 +902,35 @@ def pie(out=None, kick="", title="", segments=(), donut=True, total=None,
 
 # ─────────────────────────── 3. НАКОПИТЕЛЬНАЯ ───────────────────────────────
 
+def _ne_bolshe_kategoriy(cats, rows, maks=MAX_PARTS):
+    """Не больше `maks` категорий в накопительной — лишние сворачиваем в
+    «ПРОЧЕЕ» СРАЗУ ВО ВСЕХ строках (категория — это столбец, не строка, см.
+    `_ne_bolshe_stolbtsov` рядом для простого плоского списка). То же лечение,
+    что у `waterfall`/`pie` (18.12.2026, отзыв YouTube Studio): раньше только
+    предупреждали в лог, а все категории всё равно лезли на холст.
+    """
+    if len(cats) <= maks:
+        return list(cats), [dict(r) for r in rows]
+    итоги = [sum(float((r.get("parts") or [])[i] or 0)
+                 for r in rows if i < len(r.get("parts") or []))
+             for i in range(len(cats))]
+    порядок = sorted(range(len(cats)), key=lambda i: итоги[i], reverse=True)
+    главные_idx, мелкие_idx = порядок[:maks - 1], порядок[maks - 1:]
+    новые_cats = [cats[i] for i in главные_idx] + [{"name": "ПРОЧЕЕ"}]
+    новые_rows = []
+    for r in rows:
+        parts = r.get("parts") or []
+
+        def знач(i, parts=parts):
+            return float(parts[i]) if i < len(parts) and parts[i] is not None else 0.0
+
+        nr = dict(r)
+        nr["parts"] = ([знач(i) for i in главные_idx] +
+                        [sum(знач(i) for i in мелкие_idx)])
+        новые_rows.append(nr)
+    return новые_cats, новые_rows
+
+
 def stack(out=None, kick="", title="", cats=(), rows=(), mode="bars",
           unit="", totals=True, note=None, source="",
           watermark="ДО ПРИГОВОРА", t=None, sfx=None):
@@ -916,8 +956,10 @@ def stack(out=None, kick="", title="", cats=(), rows=(), mode="bars",
         return _foot(im, source, watermark, note, t, 1.2)
     nc = len(cats)
     if nc > MAX_PARTS:
-        print(f"накопительная: {nc} категорий — соседние ступени шкалы "
-              f"уже не различаются, сверни мелкие в «прочее»", file=sys.stderr)
+        print(f"накопительная: {nc} категорий — крупные {MAX_PARTS - 1} "
+              f"оставлены, остальные свёрнуты в «ПРОЧЕЕ»", file=sys.stderr)
+        cats, rows = _ne_bolshe_kategoriy(cats, rows, MAX_PARTS)
+        nc = len(cats)
     sums = [sum(float(v or 0) for v in r["parts"][:nc]) for r in rows]
     ticks, lo, hi = _ticks(0, max(sums))
     # в режиме площади подписи категорий стоят справа от своих полос,
@@ -2672,6 +2714,15 @@ def slope(out=None, kick="", title="", items=(), left_label="", right_label="",
     items = [i for i in items if i.get("from") is not None and i.get("to") is not None]
     if not items:
         return _foot(im, source, watermark, note, t, 1.2)
+    if len(items) > 6:
+        # Тот же класс, что у `waterfall`/`pie`/`network` (18.12.2026): у
+        # наклонного каждая строка — именованная траектория, «прочее» для
+        # неё не придумать, поэтому оставляем 6 с самым крупным движением
+        # (|стало-было|) — это и есть самые показательные строки.
+        print("  slope: строк было %d, оставлены 6 с самым крупным движением"
+              % len(items), file=sys.stderr)
+        items = sorted(items, key=lambda i: abs(float(i["to"]) - float(i["from"])),
+                        reverse=True)[:6]
     vals = [float(i["from"]) for i in items] + [float(i["to"]) for i in items]
     lo, hi = min(vals), max(vals)
     pad = (hi - lo) * 0.18 or 1
@@ -2867,8 +2918,13 @@ def sankey(out=None, kick="", title="", flows=(), unit="", note=None,
     if not flows:
         return _foot(im, source, watermark, note, t, 1.2)
     if len(flows) > 9:
-        print("  sankey: лент больше девяти (%d) — глаз их не разбирает, "
-              "сверни мелкие в «прочее»" % len(flows), file=sys.stderr)
+        # БЫЛО: только предупреждение, ленты всё равно лезли все (тот же
+        # класс, что `waterfall`/`pie`, 18.12.2026). «Прочее» у потоков
+        # неоднозначно (у какого узла?) — поэтому не сворачиваем, а честно
+        # обрезаем до девяти самых крупных по модулю, без выдумывания сумм.
+        print("  sankey: лент было %d, оставлены 9 крупнейших по модулю"
+              % len(flows), file=sys.stderr)
+        flows = sorted(flows, key=lambda f: abs(float(f["value"])), reverse=True)[:9]
 
     # ---- уровни узлов: источник тот, в кого никто не втекает ----
     names, level = [], {}
@@ -3031,6 +3087,31 @@ def sankey(out=None, kick="", title="", flows=(), unit="", note=None,
 
 # ─────────────────────────── 14. ВОДОПАД ────────────────────────────────────
 
+def _ne_bolshe_stolbtsov(items, maks=4, хвост_метка="ОСТАЛЬНОЕ", порядок_исходный=True):
+    """Не больше `maks` элементов (с «value») на холсте — лишнее сворачиваем в хвост.
+
+    Повод (18.12.2026, отзыв YouTube Studio по истории канала, его прямое
+    слово «очень ценная находка... лепить дальше движок на её основе»):
+    `waterfall`/`pie` без явных `card_args` собирались эвристикой по ВСЕМ
+    числам фразы — шесть и больше долей/столбцов на одной ширине холста,
+    шрифт фиксированный (не зависит от n), подписи наезжали друг на друга.
+    Шрифт не уменьшаем до бесконечности — мелкие буквы остаются мелкими
+    буквами, даже если влезли; РЕЖЕМ КОЛИЧЕСТВО, оставляя самые крупные по
+    модулю статьи, а мелкие складываем честно (сумма/итог не теряется).
+    """
+    if len(items) <= maks:
+        return list(items)
+    by_size = sorted(items, key=lambda s: abs(float(s["value"])), reverse=True)
+    главные, мелкие = by_size[:maks - 1], by_size[maks - 1:]
+    хвост = {"label": хвост_метка, "value": sum(float(s["value"]) for s in мелкие)}
+    if not порядок_исходный:
+        return главные + [хвост]
+    # порядок на экране — тот, в котором статьи шли в тексте (хвост всегда
+    # последним), иначе лесенка/доли скачут не по смыслу фразы, а по размеру.
+    главные_set = set(id(s) for s in главные)
+    return [s for s in items if id(s) in главные_set] + [хвост]
+
+
 def waterfall(out=None, kick="", title="", start=None, steps=(), end=None,
               unit="", note=None, source="", watermark="ДО ПРИГОВОРА",
               sobytiya=False, t=None, sfx=None):
@@ -3050,6 +3131,7 @@ def waterfall(out=None, kick="", title="", start=None, steps=(), end=None,
     steps = [s for s in steps if isinstance(s.get("value"), (int, float))]
     if start is None or not steps:
         return _foot(im, source, watermark, note, t, 1.2)
+    steps = _ne_bolshe_stolbtsov(steps)
 
     v0 = float(start.get("value", 0))
     cum, bars = v0, [{"label": start.get("label", "НАЧАЛО"), "lo": 0, "hi": v0,
@@ -3184,8 +3266,21 @@ def network(out=None, kick="", title="", nodes=(), links=(), unit="",
     if len(nodes) < 2:
         return _foot(im, source, watermark, note, t, 1.2)
     if len(nodes) > 10:
-        print("  network: узлов больше десяти (%d) — на экране это клубок, "
-              "оставь главное" % len(nodes), file=sys.stderr)
+        # БЫЛО: только предупреждение, клубок всё равно рисовался целиком
+        # (18.12.2026, тот же класс, что у `waterfall`/`pie`). «Прочее» для
+        # узла связей не придумать (у него своя структура), поэтому не
+        # сворачиваем — оставляем 10 самых связанных, остальные убираем
+        # вместе с их рёбрами.
+        _deg0 = {i: 0 for i in ids}
+        for l in links:
+            _deg0[l["from"]] += 1
+            _deg0[l["to"]] += 1
+        print("  network: узлов было %d, оставлены 10 самых связанных"
+              % len(nodes), file=sys.stderr)
+        keep = set(sorted(ids, key=lambda i: _deg0[i], reverse=True)[:10])
+        nodes = [n for n in nodes if (n.get("id") or n.get("label")) in keep]
+        ids = [i for i in ids if i in keep]
+        links = [l for l in links if l.get("from") in keep and l.get("to") in keep]
 
     deg = {i: 0 for i in ids}
     for l in links:
@@ -3314,11 +3409,24 @@ def radar(out=None, kick="", title="", axes=(), series=(), unit="",
     if len(axes) < 3 or not series:
         return _foot(im, source, watermark, note, t, 1.2)
     if len(axes) > 8:
-        print("  radar: осей больше восьми (%d) — это паутина, оставь главные"
-              % len(axes), file=sys.stderr)
+        # БЫЛО: только предупреждение, паутина всё равно рисовалась целиком
+        # (18.12.2026, тот же класс, что у `waterfall`/`pie`). Средняя ось не
+        # складывается в «прочее» осмысленно — оставляем 8 осей с наибольшим
+        # значением хоть в одной серии (это и есть «главные»), остальные
+        # убираем вместе с соответствующими значениями во всех сериях.
+        print("  radar: осей было %d, оставлены 8 главных" % len(axes),
+              file=sys.stderr)
+        важность = [max((float(s["values"][i]) if i < len(s["values"]) else 0)
+                        for s in series) for i in range(len(axes))]
+        keep_idx = sorted(sorted(range(len(axes)), key=lambda i: важность[i],
+                                  reverse=True)[:8])
+        axes = [axes[i] for i in keep_idx]
+        series = [{**s, "values": [s["values"][i] for i in keep_idx
+                                    if i < len(s["values"])]} for s in series]
     if len(series) > 2:
-        print("  radar: профилей больше двух (%d) — они перекрывают друг друга"
+        print("  radar: профилей было %d, оставлены первые два"
               % len(series), file=sys.stderr)
+        series = series[:2]
 
     import math as _m
     n = len(axes)

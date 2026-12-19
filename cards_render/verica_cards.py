@@ -306,14 +306,42 @@ def oscillo(out=None, t=None, accent="", value="", channel="", watermark="",
 def pismo(out=None, t=None, text="", kick="", author="", channel="",
          watermark="", dur=6.0, sfx=None, **_):
     """P8. --text — текст письма (печатается по буквам), --author —
-    рукописная пометка-подпись (пишется по маске, не наложенный шрифт)."""
-    tt, real_t = _settle(t, 2.4, dur)
+    рукописная пометка-подпись (пишется по маске, не наложенный шрифт).
+
+    ТРИ РЕАЛЬНЫХ СОБЫТИЯ ПО ВСЕЙ ДЛИТЕЛЬНОСТИ, НЕ ОДНО В НАЧАЛЕ (18.12.2026,
+    его прямое слово — отзыв YouTube Studio поймал статику именно здесь:
+    письмо допечатывалось за ~2,4с из заявленных 10+, остальное держало тот
+    же кадр). Было: `tt` насыщался за фиксированное окно 2,4с, типирование
+    и подпись заканчивались почти сразу. Стало: (1) бумага въезжает сверху
+    с тенью — 1с; (2) текст печатается ПО ВСЕЙ сцене, скорость считается от
+    `dur`, а не от короткого окна — на 14-секундной сцене печать идёт все
+    14, а не 2; (3) подпись появляется ОТДЕЛЬНЫМ, более поздним движением —
+    только когда письмо дописано, не одновременно с ним."""
+    real_t = t if t is not None else max(0.0, dur - 0.5)
+    ENTR = min(1.0, dur * 0.25)
+    tt_entr = clamp(real_t / max(0.05, ENTR))
+    TYPE0 = ENTR
+    TYPE1 = TYPE0 + max(1.2, (dur - TYPE0) * 0.62)
+    tt_type = clamp((real_t - TYPE0) / max(0.1, TYPE1 - TYPE0))
+    SIGN0 = TYPE1
+    SIGN1 = max(SIGN0 + 0.4, dur - 0.3)
+    tt_sign = clamp((real_t - SIGN0) / max(0.1, SIGN1 - SIGN0))
+
     img = Image.new("RGB", (W, H), (14, 13, 12))
     img = vc.vignette(img, 0.6)
-    pw, ph = 1180, 980
+    # ВЫСОТА ЛИСТА ПОД ПОЛОСУ СУБТИТРОВ (18.12.2026, его прямое слово —
+    # «внизу есть письмо, на письме фамилия, их перекроют субтитры, надо
+    # сдвигать наверх»). Было: pw,ph=1180,980, лист центрировался по
+    # H*0.52 — низ листа садился на y≈1052 из 1080, глубоко в полосе
+    # субтитров (`template/safe_area.py`: POLOSA=0.18 → граница y≈885.6).
+    # Стало: лист ниже (780) и стоит от фиксированного верхнего отступа,
+    # а не от центра экрана — низ листа ≈855, с запасом ~30px до границы.
+    pw, ph = 1180, 780
     x0 = int(W / 2 - pw / 2)
-    y0 = int(H * 0.52 - ph / 2)
-    sh, sx, sy = vc.shadow_of((pw, ph), *LAMP, W / 2, H * 0.52, blur=28, a=170)
+    # БУМАГА ВЪЕЗЖАЕТ СВЕРХУ (была статичной, появлялась сразу на месте) —
+    # первое из трёх событий, своя небольшая дистанция, не весь экран.
+    y0 = 75 - int((1 - out_cubic(tt_entr)) * 90)
+    sh, sx, sy = vc.shadow_of((pw, ph), *LAMP, W / 2, 75 + ph / 2, blur=28, a=170)
     img = img.convert("RGBA")
     img.alpha_composite(sh, (sx, sy))
     sheet = vc.paper(pw, ph, seed=81, tone=(196, 187, 168)).convert("RGBA")
@@ -321,7 +349,7 @@ def pismo(out=None, t=None, text="", kick="", author="", channel="",
     d.line([(90, 120), (pw - 90, 120)], fill=(130, 120, 104, 255), width=2)
     lines = wrap(text or "", 48, pw - 220, font_path=F_SERIF)
     total_chars = sum(len(ln) for ln in lines) or 1
-    budget = int(total_chars * clamp(tt * 1.4))
+    budget = int(total_chars * tt_type)
     y = 220
     for ln in lines:
         n = min(len(ln), budget)
@@ -333,7 +361,7 @@ def pismo(out=None, t=None, text="", kick="", author="", channel="",
             break
     if author:
         note = vc.masked_write(("— " + str(author)).strip(), 58, F_HAND,
-                               (40, 32, 64), clamp((tt - 0.55) / 0.4), (pw, ph))
+                               (40, 32, 64), tt_sign, (pw, ph))
         note = note.rotate(-3, Image.BICUBIC, expand=False,
                             center=(pw - 420, ph - 220))
         sheet.alpha_composite(note, (pw - 780, ph - 320))
@@ -832,9 +860,16 @@ def chertezh(out=None, t=None, accent="", items=None, channel="", watermark="",
 # ===========================================================================
 def pustaya_shkala(out=None, t=None, items=None, itog="", channel="",
                     watermark="", dur=6.0, sfx=None, **_):
-    """P16. --item (повторить 2-5 раз) — пункты списка, у каждого пустая
-    шкала «СРОК:». --itog — итоговая подпись внизу (например «сроков нет»)."""
-    items = [str(x).strip() for x in (items or []) if str(x).strip()][:5]
+    """P16. --item (повторить 2-4 раза) — пункты списка, у каждого пустая
+    шкала «СРОК:». --itog — итоговая подпись внизу (например «сроков нет»).
+
+    БЫЛО ДО 5 ПУНКТОВ И ИТОГ НА y=H*0.88≈950 (18.12.2026) — при пяти
+    пунктах нижняя строка последнего пункта уже сама садилась на y≈915,
+    а «итог» на 950 падал в полосу субтитров (safe_area.py: POLOSA=0.18,
+    граница y≈886) при ЛЮБОМ числе пунктов. Потолок пунктов снижен до 4,
+    шаг и «итог» подняты — низ последнего пункта ≈714, «итог» ≈799, оба
+    с запасом до границы."""
+    items = [str(x).strip() for x in (items or []) if str(x).strip()][:4]
     if len(items) < 2:
         items = (items + ["ПУНКТ", "ПУНКТ"])[:2]
     n = len(items)
@@ -856,7 +891,7 @@ def pustaya_shkala(out=None, t=None, items=None, itog="", channel="",
         if ki <= 0:
             break
         a = int(255 * smoother(ki))
-        y = H * 0.24 + i * 150
+        y = H * 0.22 + i * 140
         dx = (1 - out_cubic(ki)) * 40
         tracked(d, (SAFE_X + 40 + dx) * SS, y * SS, "%02d" % (i + 1), f_num, GREY + (a,), 0.1, "ls")
         tracked(d, (SAFE_X + 120 + dx) * SS, y * SS, txt[:40], f_txt, WHITE + (a,), 0.04, "ls")
@@ -876,7 +911,7 @@ def pustaya_shkala(out=None, t=None, items=None, itog="", channel="",
         # (204, 34, 30) на графите не проходит порог контраста даже при 100%.
         ai = smoother(seg(tt, 0.8, 1.0))
         if ai > 0:
-            tracked(d, W * SS / 2, H * 0.88 * SS, itog.upper(), f_itog,
+            tracked(d, W * SS / 2, H * 0.74 * SS, itog.upper(), f_itog,
                     (250, 150, 120) + (int(255 * ai),), 0.08, "ms")
     img = Image.alpha_composite(img, done(lay)).convert("RGB")
     return _finish(img, out, real_t, dur)
@@ -1269,10 +1304,14 @@ def reshetka_schetchik(out=None, t=None, value="", accent="", channel="",
         a2 = clamp((kk - 0.98) * 50)
         lay2 = layer()
         d2 = ImageDraw.Draw(lay2)
-        tracked(d2, W / 2 * SS, H * 0.78 * SS, v, vc.font(F_HEAD, num_px * SS),
+        # БЫЛО H*0.78 (18.12.2026) — подпись-единица под числом (+56) садилась
+        # на y≈898, за границей субтитров (safe_area.py POLOSA=0.18, граница
+        # y≈886); поймано реальным OCR-прогоном ещё 14.12. Число подняли на
+        # H*0.72 — подпись теперь на y≈834, с запасом ~32px.
+        tracked(d2, W / 2 * SS, H * 0.72 * SS, v, vc.font(F_HEAD, num_px * SS),
                 acc + (int(255 * a2),), 0.04, "ms")
         if accent:
-            tracked(d2, W / 2 * SS, (H * 0.78 + 56) * SS, accent.upper(), vc.font(F_SANS, 36 * SS),
+            tracked(d2, W / 2 * SS, (H * 0.72 + 56) * SS, accent.upper(), vc.font(F_SANS, 36 * SS),
                     WHITE + (int(255 * a2),), 0.1, "ms")
         lay = Image.alpha_composite(lay, lay2)
     img = Image.alpha_composite(_graphite_bg(seed=67).convert("RGBA"), done(lay))

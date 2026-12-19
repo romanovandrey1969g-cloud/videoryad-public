@@ -198,14 +198,60 @@ def _page_card(photo, outlet, date, head, line, size=(1280, 760)):
     return card
 
 
+def _page_card_s_foto(photo, outlet, date, head, line, size=(1280, 760)):
+    """Та же газетная карточка, что `_page_card`, НО с фото: раньше --photo
+    у card_in ПОЛНОСТЬЮ заменяло газетный текст одним кадром без единой
+    подписи (18.12.2026, живой случай: его прямое слово «вставить фото,
+    обогатить» — а карточка вместо этого осталась БЕЗ заголовка вообще).
+    Теперь фото — верхние ~42% карты, снизу та же шапка издания + заголовок
+    + строка текста, что и в типографском варианте."""
+    cw, ch = size
+    card = Image.new("RGB", (cw, ch), (244, 242, 238))
+    d = ImageDraw.Draw(card)
+    ph = int(ch * 0.42)
+    if photo and os.path.isfile(photo):
+        im = Image.open(photo).convert("RGB")
+        iw, ih = im.size
+        hh = iw * ph / cw
+        crop = im.crop((0, 0, iw, int(min(ih, hh))))
+        card.paste(crop.resize((cw, ph), Image.LANCZOS), (0, 0))
+    d.rectangle([0, ph, cw, ph + 92], fill=(22, 22, 26))
+    d.text((48, ph + 46), outlet or "ИСТОЧНИК", font=C.font("black", 44), fill=(245, 245, 245), anchor="lm")
+    d.text((cw - 48, ph + 46), (date or "").upper(), font=C.font("head_l", 30), fill=(190, 190, 190), anchor="rm")
+    y = ph + 92 + 48
+    for ln in C.wrap(head or "", "sans_b", 48, cw - 96):
+        d.text((48, y), ln, font=C.font("sans_b", 48), fill=(20, 20, 24))
+        y += 58
+    y += 20
+    d.rectangle([48, y, cw - 48, y + 2], fill=(200, 200, 200))
+    y += 30
+    for ln in C.wrap(line or "", "serif", 36, cw - 96):
+        if y > ch - 40:
+            break
+        d.text((48, y), ln, font=C.font("serif", 36), fill=(40, 40, 44))
+        y += 46
+    return card
+
+
 def card_in(out=None, t=None, text="", title="", author="", kick="", source="",
             photo="", channel="", watermark="", dur=3.0, **_):
     """D16-Ш2. Карточка публикации на весь кадр: --author — издание,
     --kick — дата, --title — заголовок, --text — первая строка текста,
-    --photo — настоящий скрин (необязательно, без него — типографская копия)."""
+    --photo — настоящий скрин/тематическое фото (необязательно; ЕСТЬ фото —
+    карта делится на фото сверху + ту же шапку/заголовок/строку снизу, а не
+    голый кадр без единой подписи)."""
     img = _bg(13)
-    card = _page_card(photo, author, kick, title, text)
-    lay = V.card_layer(card, W / 2, H / 2, scale=0.62, tilt=-0.4, rot=2.0, a=1.0)
+    if photo and os.path.isfile(photo):
+        card = _page_card_s_foto(photo, author, kick, title, text)
+    else:
+        card = _page_card(photo, author, kick, title, text)
+    # УКРУПНЕНО 18.12.2026 (его прямое слово: «карточка маленькая, сделай
+    # больше, укрупни шрифты») — было scale=0.62 (карточка читалась как
+    # маленькая вкладка браузера посреди тёмного кадра). 0.92 — почти во
+    # всю безопасную ширину кадра, текст внутри растёт вместе с размером
+    # холста (шрифты в _page_card не трогаем — они уже крупнее вместе с
+    # картой).
+    lay = V.card_layer(card, W / 2, H / 2, scale=0.92, tilt=-0.4, rot=2.0, a=1.0)
     img = Image.alpha_composite(img, lay)
     if source:
         acc = _accent(channel)
@@ -587,19 +633,83 @@ def video_card(out=None, t=None, photo="", video="", text="", author="",
 
 # ───────────────────── P44 — пирамида власти ─────────────────────────────
 def piramida(out=None, t=None, sobytiya=None, kick="", channel="", watermark="",
-             photo="", video="", dur=3.0, **_):
+             photo="", video="", pod_foto="СКАЗАЛ САМ",
+             title="", title_sub="", itog="", data="", cherez="", dur=3.0, **_):
     """D16-Ш13. Три яруса-прямоугольника. --sobytiya «текст» ровно 3 раза
     (верх/середина/низ), по умолчанию ВЕРХИ/РУКОВОДИТЕЛИ/МИНИСТРЫ. --photo/
     --video (необязательно) — фото-отпечаток слева, тот же приём, что в
-    video_card (P43)."""
+    video_card (P43), под ним — плашка-бейдж (--pod_foto, по умолчанию
+    «СКАЗАЛ САМ», пусто — убрать совсем). --title/--title_sub — заголовок и
+    подзаголовок НАД пирамидой. --itog — строка ПОД пирамидой. --data/
+    --cherez — штамп даты в правом верхнем углу (крупно/мелко).
+
+    ДОПИСАНО ДО ПОЛНОГО ОРИГИНАЛА 18.12.2026 (его слово — предыдущая правка
+    того же дня, добавившая только плашку под фото, оказалась «жалким
+    подобием»: в демо-кадре из `kino-shamany` есть ЕЩЁ заголовок над
+    пирамидой, строка-итог под ней и штамп даты в углу — при переносе 08.12
+    унесли только фото и три яруса, остальной текст сцены пропал. Исходника
+    `scenes5.py` на этой машине больше нет (не нашёлся ни в одной из папок
+    фильма) — геометрия ниже подобрана по самому демо-кадру и проверена
+    числом против `safe_area.py`, не идёт один в один по пикселю с
+    оригиналом, но содержание теперь то же самое, не обрезанное."""
     labels = list(sobytiya or [])[:3] or ["ВЕРХИ", "РУКОВОДИТЕЛИ", "МИНИСТРЫ"]
     labels = (labels + ["", "", ""])[:3]
     acc = _accent(channel)
     img = _bg(51)
     insert = _foto_otpechatok(photo, video)
+    foto_cx, foto_cy, foto_bottom = W * 0.22, H * 0.52, None
     if insert is not None:
-        img = Image.alpha_composite(img, V.card_layer(insert, W * 0.22, H * 0.52, scale=0.56, tilt=-2.0, rot=2.0))
+        img = Image.alpha_composite(img, V.card_layer(insert, foto_cx, foto_cy, scale=0.56, tilt=-2.0, rot=2.0))
+        foto_bottom = foto_cy + 460 * 0.56 / 2 * 1.04  # небольшой запас на разворот rot=2°
+    if insert is not None and pod_foto:
+        bd_lay = C.layer()
+        bd = ImageDraw.Draw(bd_lay)
+        px = 22
+        f = C.font("head", int(px * SS))
+        _d0 = ImageDraw.Draw(Image.new("RGBA", (4, 4)))
+        tw = C.text_w(_d0, pod_foto, f, 0.1) / SS
+        r, pad = px * 0.55, px * 0.55
+        bw = tw + r * 2.6 + pad * 2.2
+        bh = px * 1.9
+        by = foto_bottom + 24 + bh / 2
+        box = [(foto_cx - bw / 2) * SS, (by - bh / 2) * SS, (foto_cx + bw / 2) * SS, (by + bh / 2) * SS]
+        bd.rounded_rectangle(box, int(bh * 0.3 * SS), fill=(14, 14, 17, 210),
+                             outline=acc + (255,), width=int(3 * SS))
+        gx = (foto_cx - bw / 2 + pad + r * 1.1) * SS
+        _glyph(bd, "mic", gx, by * SS, r, C.WHITE + (255,))
+        C.tracked(bd, (foto_cx - bw / 2 + pad + r * 2.6) * SS, (by + px * 0.36) * SS,
+                  pod_foto, f, C.WHITE + (255,), 0.1)
+        img = Image.alpha_composite(img, C.done(bd_lay))
     cx, cy = (W * 0.62 if insert is not None else W * 0.5), H * 0.5
+
+    # ШТАМП ДАТЫ В УГЛУ (как в демо-кадре): крупно дата, мельче — через
+    # сколько. Отдельный слой, правый край — тот же SAFE_X, что и везде.
+    if data:
+        st_lay = C.layer()
+        sd = ImageDraw.Draw(st_lay)
+        fd = C.font("head", 46 * SS)
+        tw = C.text_w(sd, data.upper(), fd, 0.04) / SS
+        C.tracked(sd, (W - SAFE_X) * SS, 130 * SS, data.upper(), fd, C.WHITE + (255,), 0.04, "rs")
+        sd.line([((W - SAFE_X - tw) * SS, 140 * SS), ((W - SAFE_X) * SS, 140 * SS)],
+                fill=acc + (255,), width=4 * SS)
+        if cherez:
+            C.tracked(sd, (W - SAFE_X) * SS, 172 * SS, cherez.upper(),
+                       C.font("head_l", 24 * SS), C.GREY_L + (255,), 0.12, "rs")
+        img = Image.alpha_composite(img, C.done(st_lay))
+
+    # ЗАГОЛОВОК НАД ПИРАМИДОЙ — та же cx, что у неё (сдвигается вместе с
+    # пирамидой, когда слева встаёт фото). Низ подзаголовка оставляет ~40px
+    # до верхнего яруса (y=310 при dy=-170).
+    if title:
+        tt_lay = C.layer()
+        td = ImageDraw.Draw(tt_lay)
+        C.tracked(td, cx * SS, 230 * SS, title.upper(), C.font("head", 50 * SS),
+                   C.WHITE + (255,), 0.04, "ms")
+        if title_sub:
+            C.tracked(td, cx * SS, 268 * SS, title_sub.upper(),
+                       C.font("head_l", 26 * SS), C.GREY_L + (255,), 0.1, "ms")
+        img = Image.alpha_composite(img, C.done(tt_lay))
+
     rows = [(labels[0], 420, -170), (labels[1], 620, -10), (labels[2], 820, 150)]
     lay = C.layer()
     d = ImageDraw.Draw(lay)
@@ -612,6 +722,17 @@ def piramida(out=None, t=None, sobytiya=None, kick="", channel="", watermark="",
             d.line([((cx - w / 2 + 20) * SS, (y - 44) * SS), ((cx + w / 2 - 20) * SS, (y + 44) * SS)],
                    fill=acc + (255,), width=6 * SS)
     img = Image.alpha_composite(img, C.done(lay))
+
+    # СТРОКА-ИТОГ ПОД ПИРАМИДОЙ — низ нижнего яруса 750 (dy=150, h=820/2=
+    # 60 → 690+60), 820 оставляет границе субтитров (y≈886, safe_area.py
+    # POLOSA=0.18) запас ~45px.
+    if itog:
+        it_lay = C.layer()
+        idw = ImageDraw.Draw(it_lay)
+        C.tracked(idw, cx * SS, 820 * SS, itog.upper(), C.font("head", 46 * SS),
+                   C.WHITE + (255,), 0.04, "ms")
+        img = Image.alpha_composite(img, C.done(it_lay))
+
     img = _kicker(img, kick, channel)
     return _finish(img, out)
 
@@ -654,11 +775,30 @@ def qa_scene(out=None, t=None, text="", sobytiya=None, rows=None, kick="",
     """D16-Ш15. Листок с цитатой (ключевые слова подсвечены) + пары
     вопрос-ответ ниже, ответ — крупным словом со свечением. --text —
     вырезка цитаты, --sobytiya «слово» (какие слова в цитате подсветить,
-    1-4 раза), --row «вопрос=ответ» (1-2 раза)."""
+    1-4 раза), --row «вопрос=ответ» (1-2 раза).
+
+    ЧЕТЫРЕ РЕАЛЬНЫХ СОБЫТИЯ ПО ВСЕЙ ДЛИТЕЛЬНОСТИ, НЕ ОДИН СТАТИЧНЫЙ КАДР
+    (18.12.2026, его прямое слово — YouTube Studio поймал этот вид статичным
+    на сцене 22: параметр `t` раньше не читался вообще, кадр был один и тот
+    же с первой секунды до последней). Было: листок и обе пары появлялись
+    разом. Стало: (1) листок въезжает/проявляется; (2) цитата печатается
+    слово за словом (как письмо); (3)-(4) каждая пара вопрос-ответ всплывает
+    своим чередом ПОСЛЕ того, как цитата дочитана — вопрос, затем ответ."""
+    real_t = t if t is not None else max(0.0, dur - 0.5)
     hl_words = [w.strip().lower() for w in (sobytiya or []) if w.strip()]
+    rows_list = list(rows or [])[:2]
+
+    SHEET_END = min(0.8, dur * 0.12)
+    tt_sheet = C.clamp(real_t / max(0.05, SHEET_END))
+    TEXT_END = SHEET_END + max(1.0, (dur - SHEET_END) * (0.45 if rows_list else 0.8))
+    tt_text = C.clamp((real_t - SHEET_END) / max(0.1, TEXT_END - SHEET_END))
+
     img = _bg(57)
-    sheet = _sentence_sheet(text or "", hl_words, _accent(channel))
+    sheet = _sentence_sheet(text or "", hl_words, _accent(channel), reveal=tt_text)
+    if tt_sheet < 1.0:
+        sheet = Image.blend(Image.new("RGBA", sheet.size, (0, 0, 0, 0)), sheet, tt_sheet)
     img = Image.alpha_composite(img, sheet)
+
     y = H * 0.62
     # ШАГ 60 px (14.12) САЖАЛ ВОПРОС СЛЕДУЮЩЕЙ ПАРЫ НА ОТВЕТ ПРЕДЫДУЩЕЙ
     # (15.12.2026, улов usuario-50 — «два --row рендерятся друг на друге»,
@@ -669,18 +809,31 @@ def qa_scene(out=None, t=None, text="", sobytiya=None, rows=None, kick="",
     # высоты (H*0.62..H*0.82 = 216 px) делится на максимум ДВЕ пары по
     # 110 px, не три. Докстринг и дверь (`card_put.VIEWS`) ограничены до
     # 1-2 вместо 1-3 — честно, по месту, а не оптимистично.
-    for row in list(rows or [])[:2]:
+    qa_start = TEXT_END
+    slice_len = max(0.6, (dur - 0.3 - qa_start) / max(1, len(rows_list)))
+    for i, row in enumerate(rows_list):
         q, a = (row.split("=", 1) + [""])[:2]
-        lab = C.text_layer([q], "head_l", 34, C.GREY_L, SAFE_X, y, "ls", 0.35, halo=0.85)
-        img = Image.alpha_composite(img, lab)
-        w_lab = C.text_layer([a.upper()], "head", 56, C.WHITE, SAFE_X, y + 50, "ls", 0.08, halo=0.7)
-        img = Image.alpha_composite(img, w_lab)
+        row_t0 = qa_start + i * slice_len
+        tt_q = C.clamp((real_t - row_t0) / (slice_len * 0.35))
+        tt_a = C.clamp((real_t - row_t0 - slice_len * 0.4) / (slice_len * 0.45))
+        if tt_q > 0:
+            rise_q = int((1 - C.out_cubic(tt_q)) * 24)
+            lab = C.text_layer([q], "head_l", 34, C.GREY_L, SAFE_X, y + rise_q, "ls", 0.35,
+                                a=tt_q, halo=0.85)
+            img = Image.alpha_composite(img, lab)
+        if tt_a > 0:
+            rise_a = int((1 - C.out_cubic(tt_a)) * 24)
+            w_lab = C.text_layer([a.upper()], "head", 56, C.WHITE, SAFE_X, y + 50 + rise_a, "ls", 0.08,
+                                   a=tt_a, halo=0.7)
+            img = Image.alpha_composite(img, w_lab)
         y += 110
     img = _kicker(img, kick, channel)
     return _finish(img, out)
 
 
-def _sentence_sheet(text, hl_words, acc, cx=None, cy=None, w=1600, h=240):
+def _sentence_sheet(text, hl_words, acc, cx=None, cy=None, w=1600, h=240, reveal=1.0):
+    """reveal — 0..1, доля слов цитаты, уже написанных (18.12.2026: цитата
+    печатается постепенно, как письмо, а не ложится на лист разом)."""
     cx = cx if cx is not None else W * 0.5
     cy = cy if cy is not None else H * 0.30
     lay = C.layer()
@@ -690,10 +843,15 @@ def _sentence_sheet(text, hl_words, acc, cx=None, cy=None, w=1600, h=240):
                 outline=(150, 140, 120, 255), width=2 * SS)
     f = C.font("serif", 40 * SS)
     lines = C.wrap(text, "serif", 40, w - 80)
+    all_words = [wd for ln in lines for wd in ln.split(" ")]
+    budget = int(len(all_words) * C.clamp(reveal))
     y = y0 + 70
     for ln in lines:
         x = x0 + 40
         for wd in ln.split(" "):
+            if budget <= 0:
+                break
+            budget -= 1
             tw = d.textlength(wd + " ", font=f) / SS
             key = wd.strip(",.:;«»").lower()
             hl = any(key.startswith(h_) for h_ in hl_words)
@@ -702,6 +860,8 @@ def _sentence_sheet(text, hl_words, acc, cx=None, cy=None, w=1600, h=240):
             d.text((x * SS, y * SS), wd, font=f, fill=((245, 245, 245, 255) if hl else (50, 46, 42, 255)), anchor="ls")
             x += tw
         y += 56
+        if budget <= 0:
+            break
     return C.done(lay)
 
 
@@ -749,7 +909,11 @@ def silhouette(out=None, t=None, accent="", title="", kick="", channel="",
     установлена». --accent — подпись под силуэтом, --title — заголовок."""
     acc = _accent(channel)
     img = _bg(63)
-    cx, cy, hgt = W / 2, H * 0.56, 500
+    # БЫЛО cy=H*0.56 — подпись под силуэтом (cy+hgt*0.5+60) садилась на
+    # y≈915 из 1080, глубоко за границей субтитров (y≈886, safe_area.py
+    # POLOSA=0.18). Поймано 14.12.2026 реальным OCR-прогоном safe_area —
+    # фигуру и подпись подняли, запас теперь ~35px.
+    cx, cy, hgt = W / 2, H * 0.50, 500
     r = hgt * 0.17
     hy = cy - hgt * 0.28
     lay = C.layer()
