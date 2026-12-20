@@ -1,0 +1,196 @@
+[
+ {
+  "scene": 4,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 11.6,
+  "anim": 11.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "card_004.jpg",
+   "rows": [
+    "Цель — разработчик спутников",
+    "Ограничен доступ к технологиям"
+   ],
+   "kick": "Брюссель",
+   "title": "22-Й ПАКЕТ САНКЦИЙ",
+   "caption": "Рассвет — альтернатива Starlink",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 11.6,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 12,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 9.63,
+  "anim": 9.63,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "card_012.jpg",
+   "rows": [
+    "Беспилотники поразили 3 судна",
+    "Капитан пропал без вести"
+   ],
+   "kick": "Румыния",
+   "title": "УДАР У СУЛИНЫ",
+   "caption": "Танкер Oris Sofi в огне",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 9.635,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 13,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 13.6,
+  "anim": 13.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "card_013.jpg",
+   "rows": [
+    "13 членов экипажа спасены"
+   ],
+   "kick": "Румыния",
+   "title": "ОТВЕТСТВЕННОСТЬ ЗА АТАКУ",
+   "caption": "Президент Дан обвиняет Россию",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 13.6,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 16,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 11.5,
+  "anim": 11.5,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "card_016.jpg",
+   "rows": [
+    "Пострадали от дыма"
+   ],
+   "kick": "Мольсайм, Франция",
+   "title": "ПОЖАР НА ЗАВОДЕ SAFRAN",
+   "caption": "Пожар на промплощадке",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 11.5,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 17,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 13.4,
+  "anim": 13.4,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "card_017.jpg",
+   "rows": [
+    "Связь с пожаром не доказана"
+   ],
+   "kick": "Мольсайм",
+   "title": "АВИАКОМПОНЕНТЫ SAFRAN",
+   "caption": "Оборонные проекты с Украиной",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 13.4,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 18,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 11.7,
+  "anim": 11.7,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "card_018.jpg",
+   "rows": [
+    "Промышленность под вопросом"
+   ],
+   "kick": "Франция",
+   "title": "ЦЕПОЧКИ ПОД УГРОЗОЙ",
+   "caption": "Гражданская и военная авиация",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 11.7,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 22,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 11.7,
+  "anim": 11.7,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "card_022.jpg",
+   "rows": [
+    "Штаб НАТО в Великобритании"
+   ],
+   "kick": "The Washington Post",
+   "title": "ДЕЛО ТАЙНЕРА",
+   "caption": "Офицер отправил письмо в посольство",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 11.7,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 24,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 12.2,
+  "anim": 12.2,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "card_024.jpg",
+   "rows": [
+    "Угроза прямого столкновения"
+   ],
+   "kick": "The Guardian",
+   "title": "ОЦЕНКА РИСКА",
+   "caption": "Спецслужбы Европы расходятся в оценках",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 12.2,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
