@@ -1,0 +1,51 @@
+[
+ {
+  "scene": 19,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 12.9,
+  "anim": 12.9,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "card_019.mp4",
+   "rows": [
+    "Разведка США: российский след",
+    "Более 1700 пострадавших"
+   ],
+   "kick": "Сербия",
+   "title": "ВЗРЫВ НА ЗАВОДЕ",
+   "caption": "Прва Искра, подозревают ГРУ",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 12.9,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 20,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 12.1,
+  "anim": 12.1,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "card_020.mp4",
+   "rows": [
+    "Международное расследование"
+   ],
+   "kick": "Сербия",
+   "title": "МОСКВА ОТВЕРГАЕТ",
+   "caption": "Причины трагедии ещё устанавливают",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 12.1,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
