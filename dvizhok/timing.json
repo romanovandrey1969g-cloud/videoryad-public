@@ -1,0 +1,275 @@
+{
+ "scenes": [
+  {
+   "id": "01",
+   "part": "01",
+   "para": 0,
+   "insert": 0.0,
+   "voice_start": 0.0,
+   "voice_end": 11.72,
+   "film_start": 0.0,
+   "film_end": 11.72,
+   "dur": 11.72,
+   "first": "номер Дипломатия силы где прох",
+   "repliki": [
+    1
+   ]
+  },
+  {
+   "id": "02",
+   "part": "01",
+   "para": 1,
+   "insert": 0.0,
+   "voice_start": 11.72,
+   "voice_end": 21.02,
+   "film_start": 11.72,
+   "film_end": 21.02,
+   "dur": 9.3,
+   "first": "На первый взгляд это разные но",
+   "repliki": [
+    2
+   ]
+  },
+  {
+   "id": "03",
+   "part": "01",
+   "para": 2,
+   "insert": 0.0,
+   "voice_start": 21.02,
+   "voice_end": 31.32,
+   "film_start": 21.02,
+   "film_end": 31.32,
+   "dur": 10.3,
+   "first": "всё сильнее зависит от инфраст",
+   "repliki": [
+    3
+   ]
+  },
+  {
+   "id": "04",
+   "part": "01",
+   "para": 3,
+   "insert": 0.0,
+   "voice_start": 31.32,
+   "voice_end": 61.716,
+   "film_start": 31.32,
+   "film_end": 61.716,
+   "dur": 30.396,
+   "first": "Евросоюз принял двадцать второ",
+   "repliki": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "05",
+   "part": "01",
+   "para": 4,
+   "insert": 0.0,
+   "voice_start": 61.716,
+   "voice_end": 91.347,
+   "film_start": 61.716,
+   "film_end": 91.347,
+   "dur": 29.631,
+   "first": "Его покажут реальные возможнос",
+   "repliki": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "06",
+   "part": "01",
+   "para": 5,
+   "insert": 0.0,
+   "voice_start": 91.347,
+   "voice_end": 120.79,
+   "film_start": 91.347,
+   "film_end": 120.79,
+   "dur": 29.443,
+   "first": "Правила международного турнира",
+   "repliki": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "id": "07",
+   "part": "01",
+   "para": 6,
+   "insert": 0.0,
+   "voice_start": 120.79,
+   "voice_end": 146.39,
+   "film_start": 120.79,
+   "film_end": 146.39,
+   "dur": 25.6,
+   "first": "начался пожар; капитан пропал ",
+   "repliki": [
+    13,
+    14
+   ]
+  },
+  {
+   "id": "08",
+   "part": "01",
+   "para": 7,
+   "insert": 0.0,
+   "voice_start": 146.39,
+   "voice_end": 170.79,
+   "film_start": 146.39,
+   "film_end": 170.79,
+   "dur": 24.4,
+   "first": "как реагировать на опасный инц",
+   "repliki": [
+    15,
+    16
+   ]
+  },
+  {
+   "id": "09",
+   "part": "01",
+   "para": 8,
+   "insert": 0.0,
+   "voice_start": 170.79,
+   "voice_end": 195.89,
+   "film_start": 170.79,
+   "film_end": 195.89,
+   "dur": 25.1,
+   "first": "Safran упоминалась среди участ",
+   "repliki": [
+    17,
+    18
+   ]
+  },
+  {
+   "id": "10",
+   "part": "01",
+   "para": 9,
+   "insert": 0.0,
+   "voice_start": 195.89,
+   "voice_end": 220.89,
+   "film_start": 195.89,
+   "film_end": 220.89,
+   "dur": 25.0,
+   "first": "Взрывы на предприятии «Прва Ис",
+   "repliki": [
+    19,
+    20
+   ]
+  },
+  {
+   "id": "11",
+   "part": "01",
+   "para": 10,
+   "insert": 0.0,
+   "voice_start": 220.89,
+   "voice_end": 245.89,
+   "film_start": 220.89,
+   "film_end": 245.89,
+   "dur": 25.0,
+   "first": "это серьёзно изменит отношения",
+   "repliki": [
+    21,
+    22
+   ]
+  },
+  {
+   "id": "12",
+   "part": "01",
+   "para": 11,
+   "insert": 0.0,
+   "voice_start": 245.89,
+   "voice_end": 270.89,
+   "film_start": 245.89,
+   "film_end": 270.89,
+   "dur": 25.0,
+   "first": "По данным The Washington Post,",
+   "repliki": [
+    23,
+    24
+   ]
+  },
+  {
+   "id": "13",
+   "part": "01",
+   "para": 12,
+   "insert": 0.0,
+   "voice_start": 270.89,
+   "voice_end": 295.89,
+   "film_start": 270.89,
+   "film_end": 295.89,
+   "dur": 25.0,
+   "first": "Одни допускают ограниченный ин",
+   "repliki": [
+    25,
+    26
+   ]
+  },
+  {
+   "id": "14",
+   "part": "01",
+   "para": 13,
+   "insert": 0.0,
+   "voice_start": 295.89,
+   "voice_end": 320.79,
+   "film_start": 295.89,
+   "film_end": 320.79,
+   "dur": 24.9,
+   "first": "Для Москвы ограничения судоход",
+   "repliki": [
+    27,
+    28
+   ]
+  },
+  {
+   "id": "15",
+   "part": "01",
+   "para": 14,
+   "insert": 0.0,
+   "voice_start": 320.79,
+   "voice_end": 345.79,
+   "film_start": 320.79,
+   "film_end": 345.79,
+   "dur": 25.0,
+   "first": "Представитель альянса Джеймс А",
+   "repliki": [
+    29,
+    30
+   ]
+  },
+  {
+   "id": "16",
+   "part": "01",
+   "para": 15,
+   "insert": 0.0,
+   "voice_start": 345.79,
+   "voice_end": 370.59,
+   "film_start": 345.79,
+   "film_end": 370.59,
+   "dur": 24.8,
+   "first": "В этом и состоит главный дипло",
+   "repliki": [
+    31,
+    32
+   ]
+  },
+  {
+   "id": "17",
+   "part": "01",
+   "para": 16,
+   "insert": 0.0,
+   "voice_start": 370.59,
+   "voice_end": 382.6,
+   "film_start": 370.59,
+   "film_end": 382.6,
+   "dur": 12.01,
+   "first": "Нужно расследовать инциденты, ",
+   "repliki": [
+    33
+   ]
+  }
+ ]
+}
