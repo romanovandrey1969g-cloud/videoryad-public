@@ -1,0 +1,29 @@
+[
+ {
+  "scene": 19,
+  "view": "charts.waterfall",
+  "card_view": "waterfall",
+  "dur": 17.0,
+  "anim": 17.0,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "start": {
+    "label": "Начало",
+    "value": 0.0
+   },
+   "steps": [
+    {
+     "label": "Пострадавшие",
+     "value": 1700.0
+    }
+   ],
+   "end": {
+    "label": "ИТОГ"
+   },
+   "kick": "ПРВА ИСКРА",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
