@@ -57,10 +57,21 @@ def read_text(path):
     raw = open(path, "rb").read()
     for enc in ("utf-8-sig", "utf-8", "cp1251", "koi8-r"):
         try:
-            return raw.decode(enc)
+            return _strip_markdown_headings(raw.decode(enc))
         except UnicodeDecodeError:
             continue
-    return raw.decode("cp1251", "replace")
+    return _strip_markdown_headings(raw.decode("cp1251", "replace"))
+
+
+def _strip_markdown_headings(text):
+    """Снять ведущую markdown-разметку заголовков («# Текст» → «Текст»).
+
+    21.12.2026, живой случай ДИПЛОМАТИЯ СИЛЫ·Расплата: рерайт начинается с
+    «# Текст», сервис озвучивает решётку как слово «номер». Режем только
+    саму разметку (1-6 «#» и пробел в начале строки), текст после неё не
+    трогаем.
+    """
+    return re.sub(r"(?m)^#{1,6}[ \t]+", "", text)
 
 
 HERE = os.path.dirname(os.path.abspath(__file__))
