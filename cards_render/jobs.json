@@ -1,0 +1,23 @@
+[
+ {
+  "scene": 901,
+  "view": "piramida",
+  "card_view": "piramida",
+  "dur": 3.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "",
+  "kwargs": {
+   "channel": "",
+   "dur": 3.0,
+   "sobytiya": [
+    "БРЮССЕЛЬ: условия",
+    "ЕВРОКОМИССАРЫ: сроки",
+    "НАЦИОНАЛЬНЫЕ МИНИСТРЫ: голос"
+   ],
+   "pod_foto": "СКАЗАЛ САМ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
