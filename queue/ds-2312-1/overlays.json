@@ -1,0 +1,12 @@
+{
+ "anchor": "top",
+ "6": {"text": {"words": "ЗАПОРОЖЬЕ", "pos": "tc"}, "sound": "soft-whoosh"},
+ "15": {"text": {"words": "ПЕРЕПРАВЫ", "pos": "tl"}, "sound": "soft-whoosh"},
+ "18": {"text": {"words": "ЛЕВЫЙ БЕРЕГ", "pos": "tc"}, "sound": "soft-whoosh"},
+ "21": {"text": {"words": "ФЛЭШ", "pos": "tr"}, "sound": "soft-whoosh"},
+ "22": {"text": {"words": "ВОЗДУШНЫЕ АТАКИ", "pos": "tc"}, "sound": "soft-whoosh"},
+ "37": {"text": {"words": "ЛЕГИОН", "pos": "tl"}, "sound": "soft-whoosh"},
+ "44": {"text": {"words": "ТЫСЯЧА БОЙЦОВ", "pos": "tc"}, "sound": "soft-whoosh"},
+ "51": {"text": {"words": "ЛОНДОН", "pos": "tr"}, "sound": "soft-whoosh"},
+ "58": {"text": {"words": "ПРЕЗИДЕНТ?", "pos": "tc"}, "sound": "soft-whoosh"}
+}

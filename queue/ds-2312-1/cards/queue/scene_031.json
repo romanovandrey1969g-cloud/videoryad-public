@@ -1,0 +1,21 @@
+{
+ "scene": 31,
+ "view": "video_okno.video_okno",
+ "card_view": "video_okno",
+ "dur": 12.21,
+ "anim": 12.21,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "photo": "cards/photo/card_031.jpg",
+  "rows": [
+   "Эстония: ситуация у границы не изменилась"
+  ],
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "side": "right",
+  "map_span": 14.0,
+  "dur": 12.21,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
