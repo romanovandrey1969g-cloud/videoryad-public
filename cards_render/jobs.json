@@ -1,0 +1,74 @@
+[
+ {
+  "scene": 8,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 9.36,
+  "anim": 9.36,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "card_008.jpg",
+   "rows": [
+    "каждое решение откладывает развязку",
+    "логика одна и та же"
+   ],
+   "kick": "немного времени",
+   "title": "РЕШЕНИЯ",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 9.36,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 48,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 11.2,
+  "anim": 11.2,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "card_048.jpg",
+   "rows": [
+    "Зеленский обращался к Залужному",
+    "политическая борьба обостряется"
+   ],
+   "kick": "борьба за будущее",
+   "title": "КИЕВ",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 11.2,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 70,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 9.94,
+  "anim": 9.94,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "card_070.jpg",
+   "rows": [
+    "у этого человека уже произошло",
+    "ждать больше незачем"
+   ],
+   "kick": "обещанное не происходит",
+   "title": "ОЖИДАНИЕ",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 9.936,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
