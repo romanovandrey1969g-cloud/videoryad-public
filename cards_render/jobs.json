@@ -1,0 +1,115 @@
+[
+ {
+  "scene": 17,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 12.08,
+  "anim": 12.08,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "card_017.jpg",
+   "rows": [
+    "Запорожье переходит на раздельные маршруты"
+   ],
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 12.08,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 11.44,
+  "anim": 11.44,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "card_029.jpg",
+   "rows": [
+    "Военная промышленность России выросла с января 2026"
+   ],
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 11.438,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 31,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 12.21,
+  "anim": 12.21,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "card_031.jpg",
+   "rows": [
+    "Эстония: ситуация у границы не изменилась"
+   ],
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 12.21,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 56,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 12.64,
+  "anim": 12.64,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "card_056.jpg",
+   "rows": [
+    "Залужного усиленно охраняли в Лондоне"
+   ],
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 12.64,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 68,
+  "view": "charts.slope",
+  "card_view": "slope",
+  "dur": 12.91,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "items": [
+    {
+     "label": "ЧАСЫ КУЛЕБЫ",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "ждут перемен в России"
+    },
+    {
+     "label": "ЧАСЫ ЗАЛУЖНОГО",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "готовят политику в Киеве"
+    }
+   ],
+   "source": "Украина",
+   "sobytiya": true,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
