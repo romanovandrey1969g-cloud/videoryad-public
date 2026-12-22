@@ -1,0 +1,29 @@
+{
+ "scene": 68,
+ "view": "charts.slope",
+ "card_view": "slope",
+ "dur": 12.91,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "items": [
+   {
+    "label": "ЧАСЫ КУЛЕБЫ",
+    "from": 1.0,
+    "to": 1.0,
+    "to_label": "ждут перемен в России"
+   },
+   {
+    "label": "ЧАСЫ ЗАЛУЖНОГО",
+    "from": 1.0,
+    "to": 1.0,
+    "to_label": "готовят политику в Киеве"
+   }
+  ],
+  "source": "Украина",
+  "sobytiya": true,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
