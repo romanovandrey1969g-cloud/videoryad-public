@@ -1,0 +1,466 @@
+{
+ "scenes": [
+  {
+   "id": "01",
+   "part": "01",
+   "para": 0,
+   "insert": 0.0,
+   "voice_start": 0.0,
+   "voice_end": 13.4,
+   "film_start": 0.0,
+   "film_end": 13.4,
+   "dur": 13.4,
+   "first": "У Украины появился единственны",
+   "repliki": [
+    1
+   ]
+  },
+  {
+   "id": "02",
+   "part": "01",
+   "para": 1,
+   "insert": 0.0,
+   "voice_start": 13.4,
+   "voice_end": 23.4,
+   "film_start": 13.4,
+   "film_end": 23.4,
+   "dur": 10.0,
+   "first": "всё это не слишком убедительно",
+   "repliki": [
+    2
+   ]
+  },
+  {
+   "id": "03",
+   "part": "01",
+   "para": 2,
+   "insert": 0.0,
+   "voice_start": 23.4,
+   "voice_end": 33.4,
+   "film_start": 23.4,
+   "film_end": 33.4,
+   "dur": 10.0,
+   "first": "и чем у него всё закончится? Д",
+   "repliki": [
+    3
+   ]
+  },
+  {
+   "id": "04",
+   "part": "01",
+   "para": 3,
+   "insert": 0.0,
+   "voice_start": 33.4,
+   "voice_end": 64.691,
+   "film_start": 33.4,
+   "film_end": 64.691,
+   "dur": 31.291,
+   "first": "продолжать боевые действия. Во",
+   "repliki": [
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "id": "05",
+   "part": "01",
+   "para": 4,
+   "insert": 0.0,
+   "voice_start": 64.69,
+   "voice_end": 96.205,
+   "film_start": 64.69,
+   "film_end": 96.205,
+   "dur": 31.515,
+   "first": "что план сработал? Кулеба назы",
+   "repliki": [
+    7,
+    8,
+    9
+   ]
+  },
+  {
+   "id": "06",
+   "part": "01",
+   "para": 5,
+   "insert": 0.0,
+   "voice_start": 96.2,
+   "voice_end": 125.037,
+   "film_start": 96.2,
+   "film_end": 125.037,
+   "dur": 28.837,
+   "first": "жизнь на Украине меняется сама",
+   "repliki": [
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "id": "07",
+   "part": "01",
+   "para": 6,
+   "insert": 0.0,
+   "voice_start": 125.04,
+   "voice_end": 158.93,
+   "film_start": 125.04,
+   "film_end": 158.93,
+   "dur": 33.89,
+   "first": "объявил, что некоторое время З",
+   "repliki": [
+    13,
+    14,
+    15
+   ]
+  },
+  {
+   "id": "08",
+   "part": "01",
+   "para": 7,
+   "insert": 0.0,
+   "voice_start": 158.93,
+   "voice_end": 190.13,
+   "film_start": 158.93,
+   "film_end": 190.13,
+   "dur": 31.2,
+   "first": "последствия. Движение через Дн",
+   "repliki": [
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "id": "09",
+   "part": "01",
+   "para": 8,
+   "insert": 0.0,
+   "voice_start": 190.13,
+   "voice_end": 221.195,
+   "film_start": 190.13,
+   "film_end": 221.195,
+   "dur": 31.065,
+   "first": "за две недели число ударов кор",
+   "repliki": [
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "id": "10",
+   "part": "01",
+   "para": 9,
+   "insert": 0.0,
+   "voice_start": 221.19,
+   "voice_end": 251.993,
+   "film_start": 221.19,
+   "film_end": 251.993,
+   "dur": 30.803,
+   "first": "Он прямо говорит, что эффектив",
+   "repliki": [
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "id": "11",
+   "part": "01",
+   "para": 10,
+   "insert": 0.0,
+   "voice_start": 251.99,
+   "voice_end": 276.15,
+   "film_start": 251.99,
+   "film_end": 276.15,
+   "dur": 24.16,
+   "first": "расстояние двух километров и у",
+   "repliki": [
+    25,
+    26
+   ]
+  },
+  {
+   "id": "12",
+   "part": "01",
+   "para": 11,
+   "insert": 0.0,
+   "voice_start": 276.15,
+   "voice_end": 300.841,
+   "film_start": 276.15,
+   "film_end": 300.841,
+   "dur": 24.691,
+   "first": "что время изменит ситуацию в Р",
+   "repliki": [
+    27,
+    28
+   ]
+  },
+  {
+   "id": "13",
+   "part": "01",
+   "para": 12,
+   "insert": 0.0,
+   "voice_start": 300.84,
+   "voice_end": 324.995,
+   "film_start": 300.84,
+   "film_end": 324.995,
+   "dur": 24.155,
+   "first": "её возможности значительно выр",
+   "repliki": [
+    29,
+    30
+   ]
+  },
+  {
+   "id": "14",
+   "part": "01",
+   "para": 13,
+   "insert": 0.0,
+   "voice_start": 325.0,
+   "voice_end": 360.406,
+   "film_start": 325.0,
+   "film_end": 360.406,
+   "dur": 35.406,
+   "first": "меняют позиции, создают угрозу",
+   "repliki": [
+    31,
+    32,
+    33
+   ]
+  },
+  {
+   "id": "15",
+   "part": "01",
+   "para": 14,
+   "insert": 0.0,
+   "voice_start": 360.4,
+   "voice_end": 394.882,
+   "film_start": 360.4,
+   "film_end": 394.882,
+   "dur": 34.482,
+   "first": "Выходит, в этой логике Украине",
+   "repliki": [
+    34,
+    35,
+    36
+   ]
+  },
+  {
+   "id": "16",
+   "part": "01",
+   "para": 15,
+   "insert": 0.0,
+   "voice_start": 394.88,
+   "voice_end": 420.237,
+   "film_start": 394.88,
+   "film_end": 420.237,
+   "dur": 25.357,
+   "first": "городов, у других, по количест",
+   "repliki": [
+    37,
+    38
+   ]
+  },
+  {
+   "id": "17",
+   "part": "01",
+   "para": 16,
+   "insert": 0.0,
+   "voice_start": 420.24,
+   "voice_end": 445.57,
+   "film_start": 420.24,
+   "film_end": 445.57,
+   "dur": 25.33,
+   "first": "чтобы они пошли служить в евро",
+   "repliki": [
+    39,
+    40
+   ]
+  },
+  {
+   "id": "18",
+   "part": "01",
+   "para": 17,
+   "insert": 0.0,
+   "voice_start": 445.57,
+   "voice_end": 479.622,
+   "film_start": 445.57,
+   "film_end": 479.622,
+   "dur": 34.052,
+   "first": "убийства. В подобной ситуации ",
+   "repliki": [
+    41,
+    42,
+    43
+   ]
+  },
+  {
+   "id": "19",
+   "part": "01",
+   "para": 18,
+   "insert": 0.0,
+   "voice_start": 479.62,
+   "voice_end": 513.12,
+   "film_start": 479.62,
+   "film_end": 513.12,
+   "dur": 33.5,
+   "first": "Командующий Национальной гвард",
+   "repliki": [
+    44,
+    45,
+    46
+   ]
+  },
+  {
+   "id": "20",
+   "part": "01",
+   "para": 19,
+   "insert": 0.0,
+   "voice_start": 513.12,
+   "voice_end": 548.147,
+   "film_start": 513.12,
+   "film_end": 548.147,
+   "dur": 35.027,
+   "first": "а Сикорский одновременно рассу",
+   "repliki": [
+    47,
+    48,
+    49
+   ]
+  },
+  {
+   "id": "21",
+   "part": "01",
+   "para": 20,
+   "insert": 0.0,
+   "voice_start": 548.15,
+   "voice_end": 583.601,
+   "film_start": 548.15,
+   "film_end": 583.601,
+   "dur": 35.451,
+   "first": "пытался отговорить бывшего гла",
+   "repliki": [
+    50,
+    51,
+    52
+   ]
+  },
+  {
+   "id": "22",
+   "part": "01",
+   "para": 21,
+   "insert": 0.0,
+   "voice_start": 583.6,
+   "voice_end": 619.23,
+   "film_start": 583.6,
+   "film_end": 619.23,
+   "dur": 35.63,
+   "first": "что именно после отказа от сов",
+   "repliki": [
+    53,
+    54,
+    55
+   ]
+  },
+  {
+   "id": "23",
+   "part": "01",
+   "para": 22,
+   "insert": 0.0,
+   "voice_start": 619.23,
+   "voice_end": 644.962,
+   "film_start": 619.23,
+   "film_end": 644.962,
+   "dur": 25.732,
+   "first": "как в Лондоне Залужного усилен",
+   "repliki": [
+    56,
+    57
+   ]
+  },
+  {
+   "id": "24",
+   "part": "01",
+   "para": 23,
+   "insert": 0.0,
+   "voice_start": 644.96,
+   "voice_end": 669.76,
+   "film_start": 644.96,
+   "film_end": 669.76,
+   "dur": 24.8,
+   "first": "изменится в Киеве, если Залужн",
+   "repliki": [
+    58,
+    59
+   ]
+  },
+  {
+   "id": "25",
+   "part": "01",
+   "para": 24,
+   "insert": 0.0,
+   "voice_start": 669.76,
+   "voice_end": 705.035,
+   "film_start": 669.76,
+   "film_end": 705.035,
+   "dur": 35.275,
+   "first": "Блумберг добавляет к этому кра",
+   "repliki": [
+    60,
+    61,
+    62
+   ]
+  },
+  {
+   "id": "26",
+   "part": "01",
+   "para": 25,
+   "insert": 0.0,
+   "voice_start": 705.04,
+   "voice_end": 740.848,
+   "film_start": 705.04,
+   "film_end": 740.848,
+   "dur": 35.808,
+   "first": "недовольство которым ты собира",
+   "repliki": [
+    63,
+    64,
+    65
+   ]
+  },
+  {
+   "id": "27",
+   "part": "01",
+   "para": 26,
+   "insert": 0.0,
+   "voice_start": 740.84,
+   "voice_end": 764.92,
+   "film_start": 740.84,
+   "film_end": 764.92,
+   "dur": 24.08,
+   "first": "режима, а смену руководителя п",
+   "repliki": [
+    66,
+    67
+   ]
+  },
+  {
+   "id": "28",
+   "part": "01",
+   "para": 27,
+   "insert": 0.0,
+   "voice_start": 764.92,
+   "voice_end": 799.396,
+   "film_start": 764.92,
+   "film_end": 799.396,
+   "dur": 34.476,
+   "first": "рассчитывает на перемены в сам",
+   "repliki": [
+    68,
+    69,
+    70
+   ]
+  }
+ ]
+}

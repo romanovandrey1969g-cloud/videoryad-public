@@ -1,20 +1,26 @@
 {
  "отпечатки": {
-  "dossier/infantmilitario_203541_photo0.jpg": "edba0a2f7fed5a9881de3502fb6b130d",
-  "foto/persony/ПУТИН/20261203_n5I6wN_01.mp4": "79544f36cbe93d2899270b2f1000fe56",
-  "dossier/PresidentDonaldTrumpRU_22872_photo0.jpg": "029b2c5c3bf53ec7fd643e9e90df1314",
-  "foto/persony/ТРАМП/20261203_SvpFfP_02.mp4": "ad40546b48a3717703af30656a86754e",
-  "dossier/XU_kraine_105113_photo0.jpg": "670678518ca69283dcbfb12becfc736c",
-  "dossier/kozakrichala_57432_photo0.jpg": "31c6388f1ea6f77319c9063cbc2a22b0"
+  "foto/persony/УМЕРОВ/10_3000x2002.jpg": "6fe87c9f7880b5e8904bde84aaec7266",
+  "foto/persony/СЫРСКИЙ/01_5100x3402.jpg": "bd9782c7c3fc8f9f8e3020cd0a4a2408",
+  "kartochki/scene_024.mp4": "55bbaa4bcfcfc0f946efc1c9d789fdbe",
+  "foto/persony/КИЕВ-ЭНЕРГЕТИКА/Screenshot_14.jpg": "4e8e2d063138b727b00293059ef6fc6b",
+  "foto/persony/КИЕВ-ЭНЕРГЕТИКА/Screenshot_15.jpg": "83802f81ad420efbdb638d0fcd168830",
+  "kartochki/scene_025.mp4": "efb950bc6ad0f376c630da44ee1e654e",
+  "kartochki/scene_017.mp4": "e798f62bca228fddb11f805079e31993",
+  "kartochki/scene_007.mp4": "20b69e6cf10bb3829aa21defb7287ca7",
+  "kartochki/scene_009.mp4": "3a92f6655855b56dd85ab8b0e90df2ac"
  },
  "files": [
-  "dossier/infantmilitario_203541_photo0.jpg",
-  "foto/persony/ПУТИН/20261203_n5I6wN_01.mp4",
-  "dossier/PresidentDonaldTrumpRU_22872_photo0.jpg",
-  "foto/persony/ТРАМП/20261203_SvpFfP_02.mp4",
-  "dossier/XU_kraine_105113_photo0.jpg",
-  "dossier/kozakrichala_57432_photo0.jpg"
+  "foto/persony/УМЕРОВ/10_3000x2002.jpg",
+  "foto/persony/СЫРСКИЙ/01_5100x3402.jpg",
+  "kartochki/scene_024.mp4",
+  "foto/persony/КИЕВ-ЭНЕРГЕТИКА/Screenshot_14.jpg",
+  "foto/persony/КИЕВ-ЭНЕРГЕТИКА/Screenshot_15.jpg",
+  "kartochki/scene_025.mp4",
+  "kartochki/scene_017.mp4",
+  "kartochki/scene_007.mp4",
+  "kartochki/scene_009.mp4"
  ],
  "ban": [],
- "ts": "2026-12-20 15:32"
+ "ts": "2026-12-22 11:36"
 }
