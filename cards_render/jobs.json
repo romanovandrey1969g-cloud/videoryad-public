@@ -1,0 +1,227 @@
+[
+ {
+  "scene": 2,
+  "view": "sceny.repliki",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.8,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "repliki",
+   "seconds": 11.8,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "ЕВРОПЕЙСКАЯ СЛУЖБА ВНЕШНИХ СВЯЗЕЙ",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 11.8,
+    "repliki_": [
+     "ЕС|печенье с предсказанием для России",
+     "предсказание|ещё больше санкций",
+     "предсказание|новые последствия"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "ЕВРОПЕЙСКАЯ СЛУЖБА ВНЕШНИХ СВЯЗЕЙ",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.8,
+   "repliki_": [
+    "ЕС|печенье с предсказанием для России",
+    "предсказание|ещё больше санкций",
+    "предсказание|новые последствия"
+   ]
+  }
+ },
+ {
+  "scene": 4,
+  "view": "quote",
+  "card_view": "quote",
+  "dur": 13.2,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Рубли горят, а будущее для России уже нарисовано",
+   "kick": "БРЮССЕЛЬ",
+   "title": "ЕВРОКОМИССИЯ ОТМЕЧАЕТ 22 ПАКЕТ САНКЦИЙ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 13,
+  "view": "sceny.globus_map",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.0,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "globus",
+   "seconds": 11.0,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Сессия ОБСЕ уедет из Белграда",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 11.0,
+    "region": "Сербия"
+   }
+  },
+  "kwargs": {
+   "text": "Сессия ОБСЕ уедет из Белграда",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.0,
+   "region": "Сербия"
+  }
+ },
+ {
+  "scene": 20,
+  "view": "tv_v_komnate",
+  "card_view": "tv_v_komnate",
+  "dur": 15.1,
+  "anim": 15.1,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "kick": "NYT",
+   "title": "ЗА ВЗРЫВОМ МОЖЕТ СТОЯТЬ РАЗВЕДКА РОССИИ",
+   "photo": "card_020.jpg",
+   "video": "",
+   "caption": "Мерц: связь очевидна, но не доказана",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "shkala_vremeni",
+  "card_view": "shkala_vremeni",
+  "dur": 12.1,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "marks": [
+    "2026=нынешний Кубок мира",
+    "2027=Париж без турнира"
+   ],
+   "spans": [],
+   "thumbs": [],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 37,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 6.9,
+  "anim": 6.9,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "card_037.jpg",
+   "rows": [
+    "санкции ЕС против России",
+    "под удар попал спорт"
+   ],
+   "caption": "Французская федерация: мы заложники ситуации",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 6.9,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 38,
+  "view": "charts.slope",
+  "card_view": "slope",
+  "dur": 17.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "items": [
+    {
+     "label": "Париж принимает турнир",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "турнир отменён"
+    },
+    {
+     "label": "Спортсмены едут в Париж",
+     "from": 1.0,
+     "to": 1.0,
+     "to_label": "Старты ищут в другой стране"
+    }
+   ],
+   "left_label": "ДО САНКЦИЙ",
+   "right_label": "ПОСЛЕ",
+   "source": "FIE",
+   "sobytiya": true,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 39,
+  "view": "charts.cartogram",
+  "card_view": "map",
+  "dur": 14.2,
+  "anim": 14.2,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "data": [
+    "Франция"
+   ],
+   "accent": [
+    "Франция"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 40,
+  "view": "sceny.mehanizm",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.1,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "mehanizm",
+   "seconds": 11.1,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "КУБОК МИРА НЕЛЬЗЯ ПРОВЕСТИ НАПОЛОВИНУ",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 11.1,
+    "pary": [
+     "Федерация>Организаторы"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "КУБОК МИРА НЕЛЬЗЯ ПРОВЕСТИ НАПОЛОВИНУ",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.1,
+   "pary": [
+    "Федерация>Организаторы"
+   ]
+  }
+ }
+]
