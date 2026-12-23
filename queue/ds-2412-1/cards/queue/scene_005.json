@@ -1,0 +1,18 @@
+{
+ "scene": 5,
+ "view": "zal_pol",
+ "card_view": "zal_pol",
+ "dur": 11.7,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 11.7,
+  "sheets": [],
+  "text": "Когда в Брюсселе берутся кому нибудь",
+  "na_polu": "УСТРОИЛИ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
