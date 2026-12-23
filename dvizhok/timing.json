@@ -10,7 +10,7 @@
    "film_start": 0.0,
    "film_end": 13.4,
    "dur": 13.4,
-   "first": "У Украины появился единственны",
+   "first": "В Евросоюзе уже взялись за печ",
    "repliki": [
     1
    ]
@@ -21,11 +21,11 @@
    "para": 1,
    "insert": 0.0,
    "voice_start": 13.4,
-   "voice_end": 23.4,
+   "voice_end": 25.2,
    "film_start": 13.4,
-   "film_end": 23.4,
-   "dur": 10.0,
-   "first": "всё это не слишком убедительно",
+   "film_end": 25.2,
+   "dur": 11.8,
+   "first": "на этот раз европейские диплом",
    "repliki": [
     2
    ]
@@ -35,12 +35,12 @@
    "part": "01",
    "para": 2,
    "insert": 0.0,
-   "voice_start": 23.4,
-   "voice_end": 33.4,
-   "film_start": 23.4,
-   "film_end": 33.4,
-   "dur": 10.0,
-   "first": "и чем у него всё закончится? Д",
+   "voice_start": 25.2,
+   "voice_end": 37.0,
+   "film_start": 25.2,
+   "film_end": 37.0,
+   "dur": 11.8,
+   "first": "для России. Заглядываешь в зап",
    "repliki": [
     3
    ]
@@ -50,12 +50,12 @@
    "part": "01",
    "para": 3,
    "insert": 0.0,
-   "voice_start": 33.4,
-   "voice_end": 64.691,
-   "film_start": 33.4,
-   "film_end": 64.691,
-   "dur": 31.291,
-   "first": "продолжать боевые действия. Во",
+   "voice_start": 37.0,
+   "voice_end": 71.6,
+   "film_start": 37.0,
+   "film_end": 71.6,
+   "dur": 34.6,
+   "first": "Еврокомиссии тоже своя картинк",
    "repliki": [
     4,
     5,
@@ -67,12 +67,12 @@
    "part": "01",
    "para": 4,
    "insert": 0.0,
-   "voice_start": 64.69,
-   "voice_end": 96.205,
-   "film_start": 64.69,
-   "film_end": 96.205,
-   "dur": 31.515,
-   "first": "что план сработал? Кулеба назы",
+   "voice_start": 71.6,
+   "voice_end": 100.2,
+   "film_start": 71.6,
+   "film_end": 100.2,
+   "dur": 28.6,
+   "first": "фразу. Зато какая фраза! А есл",
    "repliki": [
     7,
     8,
@@ -84,12 +84,12 @@
    "part": "01",
    "para": 5,
    "insert": 0.0,
-   "voice_start": 96.2,
-   "voice_end": 125.037,
-   "film_start": 96.2,
-   "film_end": 125.037,
-   "dur": 28.837,
-   "first": "жизнь на Украине меняется сама",
+   "voice_start": 100.2,
+   "voice_end": 129.9,
+   "film_start": 100.2,
+   "film_end": 129.9,
+   "dur": 29.7,
+   "first": "привлечь Москву к ответственно",
    "repliki": [
     10,
     11,
@@ -101,12 +101,12 @@
    "part": "01",
    "para": 6,
    "insert": 0.0,
-   "voice_start": 125.04,
-   "voice_end": 158.93,
-   "film_start": 125.04,
-   "film_end": 158.93,
-   "dur": 33.89,
-   "first": "объявил, что некоторое время З",
+   "voice_start": 129.9,
+   "voice_end": 160.6,
+   "film_start": 129.9,
+   "film_end": 160.6,
+   "dur": 30.7,
+   "first": "с резолюцией о переносе из Бел",
    "repliki": [
     13,
     14,
@@ -118,12 +118,12 @@
    "part": "01",
    "para": 7,
    "insert": 0.0,
-   "voice_start": 158.93,
-   "voice_end": 190.13,
-   "film_start": 158.93,
-   "film_end": 190.13,
-   "dur": 31.2,
-   "first": "последствия. Движение через Дн",
+   "voice_start": 160.6,
+   "voice_end": 195.9,
+   "film_start": 160.6,
+   "film_end": 195.9,
+   "dur": 35.3,
+   "first": "а у конгрессмена уже самая мас",
    "repliki": [
     16,
     17,
@@ -135,12 +135,12 @@
    "part": "01",
    "para": 8,
    "insert": 0.0,
-   "voice_start": 190.13,
-   "voice_end": 221.195,
-   "film_start": 190.13,
-   "film_end": 221.195,
-   "dur": 31.065,
-   "first": "за две недели число ударов кор",
+   "voice_start": 195.9,
+   "voice_end": 231.1,
+   "film_start": 195.9,
+   "film_end": 231.1,
+   "dur": 35.2,
+   "first": "то чего же вы пока не знаете? ",
    "repliki": [
     19,
     20,
@@ -152,16 +152,15 @@
    "part": "01",
    "para": 9,
    "insert": 0.0,
-   "voice_start": 221.19,
-   "voice_end": 251.993,
-   "film_start": 221.19,
-   "film_end": 251.993,
-   "dur": 30.803,
-   "first": "Он прямо говорит, что эффектив",
+   "voice_start": 231.1,
+   "voice_end": 255.9,
+   "film_start": 231.1,
+   "film_end": 255.9,
+   "dur": 24.8,
+   "first": "у европейских разведок на тот ",
    "repliki": [
     22,
-    23,
-    24
+    23
    ]
   },
   {
@@ -169,15 +168,15 @@
    "part": "01",
    "para": 10,
    "insert": 0.0,
-   "voice_start": 251.99,
-   "voice_end": 276.15,
-   "film_start": 251.99,
-   "film_end": 276.15,
-   "dur": 24.16,
-   "first": "расстояние двух километров и у",
+   "voice_start": 255.9,
+   "voice_end": 281.5,
+   "film_start": 255.9,
+   "film_end": 281.5,
+   "dur": 25.6,
+   "first": "обвиняли. Признаков диверсии о",
    "repliki": [
-    25,
-    26
+    24,
+    25
    ]
   },
   {
@@ -185,13 +184,14 @@
    "part": "01",
    "para": 11,
    "insert": 0.0,
-   "voice_start": 276.15,
-   "voice_end": 300.841,
-   "film_start": 276.15,
-   "film_end": 300.841,
-   "dur": 24.691,
-   "first": "что время изменит ситуацию в Р",
+   "voice_start": 281.5,
+   "voice_end": 317.2,
+   "film_start": 281.5,
+   "film_end": 317.2,
+   "dur": 35.7,
+   "first": "Дождаться, что скажут сербы и ",
    "repliki": [
+    26,
     27,
     28
    ]
@@ -201,15 +201,16 @@
    "part": "01",
    "para": 12,
    "insert": 0.0,
-   "voice_start": 300.84,
-   "voice_end": 324.995,
-   "film_start": 300.84,
-   "film_end": 324.995,
-   "dur": 24.155,
-   "first": "её возможности значительно выр",
+   "voice_start": 317.2,
+   "voice_end": 350.7,
+   "film_start": 317.2,
+   "film_end": 350.7,
+   "dur": 33.5,
+   "first": "Песков напомнил, как системати",
    "repliki": [
     29,
-    30
+    30,
+    31
    ]
   },
   {
@@ -217,16 +218,16 @@
    "part": "01",
    "para": 13,
    "insert": 0.0,
-   "voice_start": 325.0,
-   "voice_end": 360.406,
-   "film_start": 325.0,
-   "film_end": 360.406,
-   "dur": 35.406,
-   "first": "меняют позиции, создают угрозу",
+   "voice_start": 350.7,
+   "voice_end": 384.8,
+   "film_start": 350.7,
+   "film_end": 384.8,
+   "dur": 34.1,
+   "first": "от которого европейским диплом",
    "repliki": [
-    31,
     32,
-    33
+    33,
+    34
    ]
   },
   {
@@ -234,16 +235,16 @@
    "part": "01",
    "para": 14,
    "insert": 0.0,
-   "voice_start": 360.4,
-   "voice_end": 394.882,
-   "film_start": 360.4,
-   "film_end": 394.882,
-   "dur": 34.482,
-   "first": "Выходит, в этой логике Украине",
+   "voice_start": 384.8,
+   "voice_end": 413.7,
+   "film_start": 384.8,
+   "film_end": 413.7,
+   "dur": 28.9,
+   "first": "причине турнир пришлось перено",
    "repliki": [
-    34,
     35,
-    36
+    36,
+    37
    ]
   },
   {
@@ -251,15 +252,15 @@
    "part": "01",
    "para": 15,
    "insert": 0.0,
-   "voice_start": 394.88,
-   "voice_end": 420.237,
-   "film_start": 394.88,
-   "film_end": 420.237,
-   "dur": 25.357,
-   "first": "городов, у других, по количест",
+   "voice_start": 413.7,
+   "voice_end": 445.5,
+   "film_start": 413.7,
+   "film_end": 445.5,
+   "dur": 31.8,
+   "first": "Особенно вовремя всё это прикл",
    "repliki": [
-    37,
-    38
+    38,
+    39
    ]
   },
   {
@@ -267,15 +268,15 @@
    "part": "01",
    "para": 16,
    "insert": 0.0,
-   "voice_start": 420.24,
-   "voice_end": 445.57,
-   "film_start": 420.24,
-   "film_end": 445.57,
-   "dur": 25.33,
-   "first": "чтобы они пошли служить в евро",
+   "voice_start": 445.5,
+   "voice_end": 470.4,
+   "film_start": 445.5,
+   "film_end": 470.4,
+   "dur": 24.9,
+   "first": "заложниками которой они себя н",
    "repliki": [
-    39,
-    40
+    40,
+    41
    ]
   },
   {
@@ -283,14 +284,13 @@
    "part": "01",
    "para": 17,
    "insert": 0.0,
-   "voice_start": 445.57,
-   "voice_end": 479.622,
-   "film_start": 445.57,
-   "film_end": 479.622,
-   "dur": 34.052,
-   "first": "убийства. В подобной ситуации ",
+   "voice_start": 470.4,
+   "voice_end": 494.1,
+   "film_start": 470.4,
+   "film_end": 494.1,
+   "dur": 23.7,
+   "first": "Италии в этой истории досталос",
    "repliki": [
-    41,
     42,
     43
    ]
@@ -300,12 +300,12 @@
    "part": "01",
    "para": 18,
    "insert": 0.0,
-   "voice_start": 479.62,
-   "voice_end": 513.12,
-   "film_start": 479.62,
-   "film_end": 513.12,
-   "dur": 33.5,
-   "first": "Командующий Национальной гвард",
+   "voice_start": 494.1,
+   "voice_end": 529.6,
+   "film_start": 494.1,
+   "film_end": 529.6,
+   "dur": 35.5,
+   "first": "ограничилось. Права на проведе",
    "repliki": [
     44,
     45,
@@ -317,16 +317,15 @@
    "part": "01",
    "para": 19,
    "insert": 0.0,
-   "voice_start": 513.12,
-   "voice_end": 548.147,
-   "film_start": 513.12,
-   "film_end": 548.147,
-   "dur": 35.027,
-   "first": "а Сикорский одновременно рассу",
+   "voice_start": 529.6,
+   "voice_end": 555.0,
+   "film_start": 529.6,
+   "film_end": 555.0,
+   "dur": 25.4,
+   "first": "и в Египте. А внутри Евросоюза",
    "repliki": [
     47,
-    48,
-    49
+    48
    ]
   },
   {
@@ -334,16 +333,16 @@
    "part": "01",
    "para": 20,
    "insert": 0.0,
-   "voice_start": 548.15,
-   "voice_end": 583.601,
-   "film_start": 548.15,
-   "film_end": 583.601,
-   "dur": 35.451,
-   "first": "пытался отговорить бывшего гла",
+   "voice_start": 555.0,
+   "voice_end": 590.3,
+   "film_start": 555.0,
+   "film_end": 590.3,
+   "dur": 35.3,
+   "first": "безопасности задержало четверы",
    "repliki": [
+    49,
     50,
-    51,
-    52
+    51
    ]
   },
   {
@@ -351,115 +350,16 @@
    "part": "01",
    "para": 21,
    "insert": 0.0,
-   "voice_start": 583.6,
-   "voice_end": 619.23,
-   "film_start": 583.6,
-   "film_end": 619.23,
-   "dur": 35.63,
-   "first": "что именно после отказа от сов",
+   "voice_start": 590.3,
+   "voice_end": 623.89,
+   "film_start": 590.3,
+   "film_end": 623.89,
+   "dur": 33.59,
+   "first": "как с сербским заводом управил",
    "repliki": [
+    52,
     53,
-    54,
-    55
-   ]
-  },
-  {
-   "id": "23",
-   "part": "01",
-   "para": 22,
-   "insert": 0.0,
-   "voice_start": 619.23,
-   "voice_end": 644.962,
-   "film_start": 619.23,
-   "film_end": 644.962,
-   "dur": 25.732,
-   "first": "как в Лондоне Залужного усилен",
-   "repliki": [
-    56,
-    57
-   ]
-  },
-  {
-   "id": "24",
-   "part": "01",
-   "para": 23,
-   "insert": 0.0,
-   "voice_start": 644.96,
-   "voice_end": 669.76,
-   "film_start": 644.96,
-   "film_end": 669.76,
-   "dur": 24.8,
-   "first": "изменится в Киеве, если Залужн",
-   "repliki": [
-    58,
-    59
-   ]
-  },
-  {
-   "id": "25",
-   "part": "01",
-   "para": 24,
-   "insert": 0.0,
-   "voice_start": 669.76,
-   "voice_end": 705.035,
-   "film_start": 669.76,
-   "film_end": 705.035,
-   "dur": 35.275,
-   "first": "Блумберг добавляет к этому кра",
-   "repliki": [
-    60,
-    61,
-    62
-   ]
-  },
-  {
-   "id": "26",
-   "part": "01",
-   "para": 25,
-   "insert": 0.0,
-   "voice_start": 705.04,
-   "voice_end": 740.848,
-   "film_start": 705.04,
-   "film_end": 740.848,
-   "dur": 35.808,
-   "first": "недовольство которым ты собира",
-   "repliki": [
-    63,
-    64,
-    65
-   ]
-  },
-  {
-   "id": "27",
-   "part": "01",
-   "para": 26,
-   "insert": 0.0,
-   "voice_start": 740.84,
-   "voice_end": 764.92,
-   "film_start": 740.84,
-   "film_end": 764.92,
-   "dur": 24.08,
-   "first": "режима, а смену руководителя п",
-   "repliki": [
-    66,
-    67
-   ]
-  },
-  {
-   "id": "28",
-   "part": "01",
-   "para": 27,
-   "insert": 0.0,
-   "voice_start": 764.92,
-   "voice_end": 799.396,
-   "film_start": 764.92,
-   "film_end": 799.396,
-   "dur": 34.476,
-   "first": "рассчитывает на перемены в сам",
-   "repliki": [
-    68,
-    69,
-    70
+    54
    ]
   }
  ]
