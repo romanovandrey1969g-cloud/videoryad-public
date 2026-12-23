@@ -1,0 +1,75 @@
+{
+ "1": {
+  "text": {
+   "words": "ПЕЧЕНЬЕ",
+   "pos": "tc",
+   "color": "white",
+   "sound": "pop"
+  }
+ },
+ "10": {
+  "text": {
+   "words": "ТЕРРОРИЗМ",
+   "pos": "mc",
+   "color": "red",
+   "sound": "pop"
+  }
+ },
+ "14": {
+  "text": {
+   "words": "1999",
+   "pos": "tr",
+   "color": "green",
+   "sound": "pop"
+  }
+ },
+ "28": {
+  "text": {
+   "words": "ОПРОВЕРГ",
+   "pos": "mr",
+   "color": "white",
+   "sound": "pop"
+  }
+ },
+ "47": {
+  "text": {
+   "words": "ЕГИПЕТ",
+   "pos": "tl",
+   "color": "red",
+   "sound": "pop"
+  }
+ },
+ "9": {
+  "text": {
+   "words": "ОБВИНЕНИЕ",
+   "pos": "tl",
+   "color": "yellow",
+   "sound": "pop"
+  }
+ },
+ "22": {
+  "text": {
+   "words": "НЕ ПОДТВЕРЖДЕНО",
+   "pos": "ml",
+   "color": "orange",
+   "sound": "pop"
+  }
+ },
+ "43": {
+  "text": {
+   "words": "ИТАЛИЯ",
+   "pos": "tc",
+   "color": "yellow",
+   "sound": "pop"
+  }
+ },
+ "49": {
+  "text": {
+   "words": "ПОЛЬША",
+   "pos": "mc",
+   "color": "green",
+   "sound": "pop"
+  }
+ },
+ "anchor": "top"
+}
