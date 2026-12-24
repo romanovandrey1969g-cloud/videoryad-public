@@ -1,0 +1,203 @@
+[
+ {
+  "scene": 9,
+  "view": "poisk_naydeno",
+  "card_view": "poisk_naydeno",
+  "dur": 9.91,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.91,
+   "text": "Европейские оптимисты готовятся к переменам",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 11,
+  "view": "duel",
+  "card_view": "duel",
+  "dur": 9.49,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "top": {
+    "who": "",
+    "text": "ЗЕЛЕНСКИЙ НАСТАИВАЛ",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "",
+    "text": "ЕВРОПА РЕШИЛА ИНАЧЕ",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 15,
+  "view": "sortirovka",
+  "card_view": "sortirovka",
+  "dur": 13.15,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.15,
+   "left": "СНЯТЬ",
+   "right": "ОСТАВИТЬ",
+   "items": [
+    "энергетика",
+    "банки",
+    "технологии",
+    "торговля"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 19,
+  "view": "charts.cartogram",
+  "card_view": "bubbles",
+  "dur": 13.73,
+  "anim": 13.73,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "data": [
+    "Россия",
+    "Германия",
+    "Франция",
+    "Польша"
+   ],
+   "mode": "bubble",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 24,
+  "view": "schetchik_let",
+  "card_view": "schetchik_let",
+  "dur": 12.21,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.21,
+   "value": "2027",
+   "accent": "САНКЦИИ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 37,
+  "view": "hronologiya",
+  "card_view": "hronologiya",
+  "dur": 11.46,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.46,
+   "items": [
+    "2014=Украина",
+    "2026=Грузия?"
+   ],
+   "kick": "РИСК СЦЕНАРИЯ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 47,
+  "view": "charts.map_dist",
+  "card_view": "map_dist",
+  "dur": 10.39,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "points": [
+    {
+     "label": "Калининград",
+     "lat": 54.71,
+     "lon": 20.51,
+     "accent": false
+    },
+    {
+     "label": "Белосток",
+     "lat": 53.13,
+     "lon": 23.16,
+     "accent": false
+    }
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 49,
+  "view": "sceny.mehanizm",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.56,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "mehanizm",
+   "seconds": 11.56,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Белоруссия давит на Польшу дронами",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 11.56,
+    "pary": [
+     "Белоруссия=Польша"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Белоруссия давит на Польшу дронами",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.56,
+   "pary": [
+    "Белоруссия=Польша"
+   ]
+  }
+ },
+ {
+  "scene": 51,
+  "view": "zal_makety",
+  "card_view": "zal_makety",
+  "dur": 10.8,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.8,
+   "sheets": [],
+   "text": "ВАРШАВА ВКЛАДЫВАЕТСЯ",
+   "makety": [
+    "лэп=ГРАНИЦА"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
