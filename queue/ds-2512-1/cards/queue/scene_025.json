@@ -1,0 +1,27 @@
+{
+ "scene": 25,
+ "view": "charts.pie",
+ "card_view": "pie",
+ "dur": 10.76,
+ "anim": 10.76,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "segments": [
+   {
+    "label": "США",
+    "value": 63.0
+   },
+   {
+    "label": "Россия",
+    "value": 15.0
+   },
+   {
+    "label": "остальные",
+    "value": 22.0
+   }
+  ],
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
