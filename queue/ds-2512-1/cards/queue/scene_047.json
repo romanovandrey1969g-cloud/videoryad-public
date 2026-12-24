@@ -1,0 +1,27 @@
+{
+ "scene": 47,
+ "view": "charts.map_dist",
+ "card_view": "map_dist",
+ "dur": 10.39,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "points": [
+   {
+    "label": "Калининград",
+    "lat": 54.71,
+    "lon": 20.51,
+    "accent": false
+   },
+   {
+    "label": "Белосток",
+    "lat": 53.13,
+    "lon": 23.16,
+    "accent": false
+   }
+  ],
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
