@@ -1,0 +1,69 @@
+{
+ "2": {
+  "text": {
+   "words": "СВОИ ИНТЕРЕСЫ",
+   "color": "white",
+   "pos": "tc"
+  },
+  "sound": "pop",
+  "at": 1.5
+ },
+ "5": {
+  "text": {
+   "words": "СНИЗИТЬ НАПРЯЖЕНИЕ",
+   "color": "yellow",
+   "pos": "tl"
+  },
+  "sound": "mashinka",
+  "at": 1.5
+ },
+ "9": {
+  "sound": "pshik",
+  "at": 1.5
+ },
+ "15": {
+  "sound": "zatvor",
+  "at": 1.5
+ },
+ "21": {
+  "text": {
+   "words": "ИНТЕРЕСНОЕ ДЕЛО",
+   "color": "orange",
+   "pos": "ml"
+  },
+  "sound": "whoosh",
+  "at": 1.5
+ },
+ "28": {
+  "text": {
+   "words": "ЗАНЯТЬ ИХ МЕСТО",
+   "color": "white",
+   "pos": "mr"
+  },
+  "sound": "pop",
+  "at": 1.5
+ },
+ "35": {
+  "text": {
+   "words": "РЕШЕНИЕ СУДА",
+   "color": "yellow",
+   "pos": "tc"
+  },
+  "sound": "mashinka",
+  "at": 1.5
+ },
+ "41": {
+  "text": {
+   "words": "УКРАИНСКИЙ СЛЕД",
+   "color": "red",
+   "pos": "tl"
+  },
+  "sound": "pshik",
+  "at": 1.5
+ },
+ "47": {
+  "sound": "zatvor",
+  "at": 1.5
+ },
+ "anchor": "top"
+}
