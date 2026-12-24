@@ -1,0 +1,20 @@
+{
+ "scene": 51,
+ "view": "zal_makety",
+ "card_view": "zal_makety",
+ "dur": 10.8,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 10.8,
+  "sheets": [],
+  "text": "ВАРШАВА ВКЛАДЫВАЕТСЯ",
+  "makety": [
+   "лэп=ГРАНИЦА"
+  ],
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
