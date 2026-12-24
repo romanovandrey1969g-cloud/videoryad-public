@@ -1,0 +1,56 @@
+[
+ {
+  "scene": 6,
+  "view": "charts.cartogram",
+  "card_view": "map",
+  "dur": 11.37,
+  "anim": 11.37,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "data": [
+    "Брюссель"
+   ],
+   "kick": "ВЛАДИМИРА АЛЕКСАНДРОВИЧА",
+   "title": "Новая система европейской безопасности",
+   "accent": [
+    "Брюссель"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 10,
+  "view": "sceny.kreslo",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.04,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "kreslo",
+   "seconds": 11.04,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Некоторые европейцы уже внутри",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "source": "t.me/Media_Post_UA",
+    "dur": 11.04,
+    "role": "Европейские участники разговора",
+    "photo": "card_010.jpg"
+   }
+  },
+  "kwargs": {
+   "text": "Некоторые европейцы уже внутри",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "source": "t.me/Media_Post_UA",
+   "dur": 11.04,
+   "role": "Европейские участники разговора",
+   "photo": "card_010.jpg"
+  }
+ }
+]
