@@ -1,0 +1,20 @@
+{
+ "scene": 37,
+ "view": "hronologiya",
+ "card_view": "hronologiya",
+ "dur": 11.46,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 11.46,
+  "items": [
+   "2014=Украина",
+   "2026=Грузия?"
+  ],
+  "kick": "РИСК СЦЕНАРИЯ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
