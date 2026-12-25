@@ -1,0 +1,35 @@
+{
+ "scene": 13,
+ "view": "neon_foto",
+ "card_view": "neon_foto",
+ "mode": "cli",
+ "script": "neon_cli.py",
+ "dur": 9.33,
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "cfg": {
+  "spec": {
+   "effects": [
+    "1"
+   ],
+   "box": "",
+   "title": "кто и каким способом должен будет",
+   "value": "",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.33
+  },
+  "seconds": 9.33,
+  "kwargs": {
+   "photo": "cards/photo/card_013.jpg",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.33,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ "kwargs": {
+  "photo": "cards/photo/card_013.jpg",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 9.33,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}

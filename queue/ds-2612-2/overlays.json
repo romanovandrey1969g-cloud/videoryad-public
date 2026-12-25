@@ -1,0 +1,93 @@
+{
+ "1": {
+  "text": {
+   "words": "МИР НАСТУПИЛ",
+   "color": "white",
+   "pos": "tc"
+  },
+  "sound": "pop",
+  "at": 2.0
+ },
+ "11": {
+  "text": {
+   "words": "ТЕРРИТОРИИ",
+   "color": "yellow",
+   "pos": "tl"
+  },
+  "sound": "pop",
+  "at": 2.0
+ },
+ "15": {
+  "text": {
+   "words": "ВЕЧНЫЙ МИР",
+   "color": "red",
+   "pos": "mc"
+  },
+  "sound": "pop",
+  "at": 1.5
+ },
+ "18": {
+  "text": {
+   "words": "КОНСТИТУЦИЯ ПРОТИВ",
+   "color": "green",
+   "pos": "tr"
+  },
+  "sound": "pop",
+  "at": 2.0
+ },
+ "21": {
+  "text": {
+   "words": "СОБЛАЗН ОТМЕНИТЬ",
+   "color": "orange",
+   "pos": "ml"
+  },
+  "sound": "pop",
+  "at": 2.0
+ },
+ "28": {
+  "text": {
+   "words": "ПРЕТЕНЗИИ МОСКВЫ",
+   "color": "white",
+   "pos": "mr"
+  },
+  "sound": "pop",
+  "at": 2.0
+ },
+ "34": {
+  "text": {
+   "words": "ОБВИНЕНИЕ БАБАКА",
+   "color": "yellow",
+   "pos": "tc"
+  },
+  "sound": "pop",
+  "at": 2.5
+ },
+ "40": {
+  "text": {
+   "words": "УДОБНОЕ СОВПАДЕНИЕ",
+   "color": "red",
+   "pos": "tl"
+  },
+  "sound": "pop",
+  "at": 2.0
+ },
+ "43": {
+  "text": {
+   "words": "СУД ПОД ВОПРОСОМ",
+   "color": "green",
+   "pos": "mc"
+  },
+  "sound": "pop",
+  "at": 2.0
+ },
+ "47": {
+  "text": {
+   "words": "ПАРЛАМЕНТСКИЙ РИСК",
+   "color": "orange",
+   "pos": "tr"
+  },
+  "sound": "pop",
+  "at": 2.0
+ },
+ "anchor": "top"
+}
