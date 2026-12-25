@@ -1,0 +1,22 @@
+{
+ "scene": 4,
+ "view": "video_okno.video_okno",
+ "card_view": "video_okno",
+ "dur": 9.84,
+ "anim": 9.84,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "video": "cards/photo/card_004.mp4",
+  "rows": [
+   "Заявление Владимира Путина"
+  ],
+  "caption": "Мирное соглашение должны подписывать представители власти с законными полномочиями",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "side": "right",
+  "map_span": 14.0,
+  "dur": 9.84,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
