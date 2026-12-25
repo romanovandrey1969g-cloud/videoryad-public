@@ -1,0 +1,19 @@
+{
+ "scene": 49,
+ "view": "charts.cartogram",
+ "card_view": "map_regions",
+ "dur": 13.28,
+ "anim": 13.28,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "data": [
+   "Киевская область"
+  ],
+  "kick": "Верховная рада",
+  "level": "region",
+  "admin": "Украина",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
