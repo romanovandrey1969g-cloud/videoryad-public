@@ -1,24 +1,32 @@
 {
  "отпечатки": {
-  "dossier/lib_ЗЕЛЕНСКИЙ_Нарезки Политика Украина -ЗЕ - Зеленский сборка__cut_bottom16.mp4": "79bccbae7a4d62910775bd3201ca6236",
-  "kartochki/scene_006.mp4": "d272afe4601e92de3b15932d6d5957a6",
-  "kartochki/scene_052.mp4": "a64f53413a0c5ae65b2a4f965d042009",
-  "dossier/lib_ЗЕЛЕНСКИЙ_Нарезки Политика Украина -ЗЕ - зеленский сборка 2__cut_bottom16.mp4": "540b29451c9b419f0b65b85cb809d00c",
-  "foto/persony/УИТКОФФ/10_1920x1280.jpg": "65015866136db4943b084e14f43564a1",
-  "foto/persony/КУШНЕР/05_3936x2632.jpg": "3c6b2ab2b85fb32842c52cfcf35f7db9",
-  "kartochki/scene_013.mp4": "1f3c5c7fab0532e3ab831f788be5870f",
-  "kartochki/scene_004.mp4": "ccd830cb235107641961bdc1b2aa01b9"
+  "foto/persony/ПУТИН/20261203_n5I6wN_01.mp4": "79544f36cbe93d2899270b2f1000fe56",
+  "kartochki/scene_043.mp4": "c95010a37dcdc7eed712e51d2c578f80",
+  "kartochki/scene_006.mp4": "513af2de28d55ae3c301b85b80e567d1",
+  "kartochki/scene_008.mp4": "43af91a86c8152fb03282f34fca0e9a1",
+  "kartochki/scene_005.mp4": "37e7c827394dd6c154306852ce84560e",
+  "kartochki/scene_045.mp4": "dc23f914300c9b8476143ac6236c57dd",
+  "kartochki/scene_052.mp4": "e5a40bfe47c9b65e44e06f54ba3a3144",
+  "kartochki/scene_037.mp4": "84c20fe77043bad3e228a81643809ce9",
+  "kartochki/scene_049.mp4": "76c499e4f1b89182737f6d2fe6e2e3d6",
+  "kartochki/scene_022.mp4": "5b4e388f2e757ea00110acf2c937d9a1",
+  "kartochki/scene_055.mp4": "1bbb73a795a4308b1e9c607d82689d87",
+  "kartochki/scene_056.mp4": "32b51ea93675ce32250d2ea9ef9b8497"
  },
  "files": [
-  "dossier/lib_ЗЕЛЕНСКИЙ_Нарезки Политика Украина -ЗЕ - Зеленский сборка__cut_bottom16.mp4",
+  "foto/persony/ПУТИН/20261203_n5I6wN_01.mp4",
+  "kartochki/scene_043.mp4",
   "kartochki/scene_006.mp4",
+  "kartochki/scene_008.mp4",
+  "kartochki/scene_005.mp4",
+  "kartochki/scene_045.mp4",
   "kartochki/scene_052.mp4",
-  "dossier/lib_ЗЕЛЕНСКИЙ_Нарезки Политика Украина -ЗЕ - зеленский сборка 2__cut_bottom16.mp4",
-  "foto/persony/УИТКОФФ/10_1920x1280.jpg",
-  "foto/persony/КУШНЕР/05_3936x2632.jpg",
-  "kartochki/scene_013.mp4",
-  "kartochki/scene_004.mp4"
+  "kartochki/scene_037.mp4",
+  "kartochki/scene_049.mp4",
+  "kartochki/scene_022.mp4",
+  "kartochki/scene_055.mp4",
+  "kartochki/scene_056.mp4"
  ],
  "ban": [],
- "ts": "2026-12-24 12:51"
+ "ts": "2026-12-25 14:02"
 }

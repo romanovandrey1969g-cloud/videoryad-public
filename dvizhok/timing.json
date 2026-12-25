@@ -1,0 +1,456 @@
+{
+ "scenes": [
+  {
+   "id": "01",
+   "part": "01",
+   "para": 0,
+   "insert": 0.0,
+   "voice_start": 0.0,
+   "voice_end": 12.33,
+   "film_start": 0.0,
+   "film_end": 12.33,
+   "dur": 12.33,
+   "first": "Ну хорошо, допустим, договорил",
+   "repliki": [
+    1
+   ]
+  },
+  {
+   "id": "02",
+   "part": "01",
+   "para": 1,
+   "insert": 0.0,
+   "voice_start": 12.33,
+   "voice_end": 22.04,
+   "film_start": 12.33,
+   "film_end": 22.04,
+   "dur": 9.71,
+   "first": "И чем дальше разбираешься в эт",
+   "repliki": [
+    2
+   ]
+  },
+  {
+   "id": "03",
+   "part": "01",
+   "para": 2,
+   "insert": 0.0,
+   "voice_start": 22.04,
+   "voice_end": 32.68,
+   "film_start": 22.04,
+   "film_end": 32.68,
+   "dur": 10.64,
+   "first": "Двадцать четвёртого декабря Вл",
+   "repliki": [
+    3
+   ]
+  },
+  {
+   "id": "04",
+   "part": "01",
+   "para": 3,
+   "insert": 0.0,
+   "voice_start": 32.68,
+   "voice_end": 42.52,
+   "film_start": 32.68,
+   "film_end": 42.52,
+   "dur": 9.84,
+   "first": "у которых есть законные полном",
+   "repliki": [
+    4
+   ]
+  },
+  {
+   "id": "05",
+   "part": "01",
+   "para": 4,
+   "insert": 0.0,
+   "voice_start": 42.52,
+   "voice_end": 52.12,
+   "film_start": 42.52,
+   "film_end": 52.12,
+   "dur": 9.6,
+   "first": "а вопрос, кто в итоге поставит",
+   "repliki": [
+    5
+   ]
+  },
+  {
+   "id": "06",
+   "part": "01",
+   "para": 5,
+   "insert": 0.0,
+   "voice_start": 52.12,
+   "voice_end": 83.13,
+   "film_start": 52.12,
+   "film_end": 83.13,
+   "dur": 31.01,
+   "first": "В магазине за полученный товар",
+   "repliki": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "07",
+   "part": "01",
+   "para": 6,
+   "insert": 0.0,
+   "voice_start": 83.13,
+   "voice_end": 113.77,
+   "film_start": 83.13,
+   "film_end": 113.77,
+   "dur": 30.64,
+   "first": "Командиры получают приказ прек",
+   "repliki": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "08",
+   "part": "01",
+   "para": 7,
+   "insert": 0.0,
+   "voice_start": 113.77,
+   "voice_end": 142.96,
+   "film_start": 113.77,
+   "film_end": 142.96,
+   "dur": 29.19,
+   "first": "Вот тут дело уже вышло далеко ",
+   "repliki": [
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "id": "09",
+   "part": "01",
+   "para": 8,
+   "insert": 0.0,
+   "voice_start": 142.96,
+   "voice_end": 175.17,
+   "film_start": 142.96,
+   "film_end": 175.17,
+   "dur": 32.21,
+   "first": "Он говорит, что России нужен в",
+   "repliki": [
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "id": "10",
+   "part": "01",
+   "para": 9,
+   "insert": 0.0,
+   "voice_start": 175.17,
+   "voice_end": 205.73,
+   "film_start": 175.17,
+   "film_end": 205.73,
+   "dur": 30.56,
+   "first": "украинская Конституция не пред",
+   "repliki": [
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "id": "11",
+   "part": "01",
+   "para": 10,
+   "insert": 0.0,
+   "voice_start": 205.73,
+   "voice_end": 229.24,
+   "film_start": 205.73,
+   "film_end": 229.24,
+   "dur": 23.51,
+   "first": "как сядет в президентское крес",
+   "repliki": [
+    21,
+    22
+   ]
+  },
+  {
+   "id": "12",
+   "part": "01",
+   "para": 11,
+   "insert": 0.0,
+   "voice_start": 229.24,
+   "voice_end": 264.45,
+   "film_start": 229.24,
+   "film_end": 264.45,
+   "dur": 35.21,
+   "first": "Он считает, что после признани",
+   "repliki": [
+    23,
+    24,
+    25
+   ]
+  },
+  {
+   "id": "13",
+   "part": "01",
+   "para": 12,
+   "insert": 0.0,
+   "voice_start": 264.45,
+   "voice_end": 287.81,
+   "film_start": 264.45,
+   "film_end": 287.81,
+   "dur": 23.36,
+   "first": "Судей по штатному составу долж",
+   "repliki": [
+    26,
+    27
+   ]
+  },
+  {
+   "id": "14",
+   "part": "01",
+   "para": 13,
+   "insert": 0.0,
+   "voice_start": 287.81,
+   "voice_end": 312.37,
+   "film_start": 287.81,
+   "film_end": 312.37,
+   "dur": 24.56,
+   "first": "нужно заключение Конституционн",
+   "repliki": [
+    28,
+    29
+   ]
+  },
+  {
+   "id": "15",
+   "part": "01",
+   "para": 14,
+   "insert": 0.0,
+   "voice_start": 312.37,
+   "voice_end": 337.73,
+   "film_start": 312.37,
+   "film_end": 337.73,
+   "dur": 25.36,
+   "first": "уехал за границу и не вернулся",
+   "repliki": [
+    30,
+    31
+   ]
+  },
+  {
+   "id": "16",
+   "part": "01",
+   "para": 15,
+   "insert": 0.0,
+   "voice_start": 337.73,
+   "voice_end": 364.51,
+   "film_start": 337.73,
+   "film_end": 364.51,
+   "dur": 26.78,
+   "first": "на основании которого его отде",
+   "repliki": [
+    32,
+    33
+   ]
+  },
+  {
+   "id": "17",
+   "part": "01",
+   "para": 16,
+   "insert": 0.0,
+   "voice_start": 364.51,
+   "voice_end": 399.99,
+   "film_start": 364.51,
+   "film_end": 399.99,
+   "dur": 35.48,
+   "first": "И подпишитесь, если ещё не под",
+   "repliki": [
+    34,
+    35,
+    36
+   ]
+  },
+  {
+   "id": "18",
+   "part": "01",
+   "para": 17,
+   "insert": 0.0,
+   "voice_start": 399.99,
+   "voice_end": 425.84,
+   "film_start": 399.99,
+   "film_end": 425.84,
+   "dur": 25.85,
+   "first": "и провести президентские выбор",
+   "repliki": [
+    37,
+    38
+   ]
+  },
+  {
+   "id": "19",
+   "part": "01",
+   "para": 18,
+   "insert": 0.0,
+   "voice_start": 425.84,
+   "voice_end": 449.65,
+   "film_start": 425.84,
+   "film_end": 449.65,
+   "dur": 23.81,
+   "first": "Если эту программу действитель",
+   "repliki": [
+    39,
+    40
+   ]
+  },
+  {
+   "id": "20",
+   "part": "01",
+   "para": 19,
+   "insert": 0.0,
+   "voice_start": 449.65,
+   "voice_end": 476.36,
+   "film_start": 449.65,
+   "film_end": 476.36,
+   "dur": 26.71,
+   "first": "Речь идёт, по его утверждению,",
+   "repliki": [
+    41,
+    42
+   ]
+  },
+  {
+   "id": "21",
+   "part": "01",
+   "para": 20,
+   "insert": 0.0,
+   "voice_start": 476.36,
+   "voice_end": 501.64,
+   "film_start": 476.36,
+   "film_end": 501.64,
+   "dur": 25.28,
+   "first": "Конституционный суд. Тот самый",
+   "repliki": [
+    43,
+    44
+   ]
+  },
+  {
+   "id": "22",
+   "part": "01",
+   "para": 21,
+   "insert": 0.0,
+   "voice_start": 501.64,
+   "voice_end": 527.13,
+   "film_start": 501.64,
+   "film_end": 527.13,
+   "dur": 25.49,
+   "first": "Бабак также утверждает, что в ",
+   "repliki": [
+    45,
+    46
+   ]
+  },
+  {
+   "id": "23",
+   "part": "01",
+   "para": 22,
+   "insert": 0.0,
+   "voice_start": 527.13,
+   "voice_end": 551.53,
+   "film_start": 527.13,
+   "film_end": 551.53,
+   "dur": 24.4,
+   "first": "Сам Бабак как раз видит здесь ",
+   "repliki": [
+    47,
+    48
+   ]
+  },
+  {
+   "id": "24",
+   "part": "01",
+   "para": 23,
+   "insert": 0.0,
+   "voice_start": 551.53,
+   "voice_end": 576.6,
+   "film_start": 551.53,
+   "film_end": 576.6,
+   "dur": 25.07,
+   "first": "Выбор избирателями главы госуд",
+   "repliki": [
+    49,
+    50
+   ]
+  },
+  {
+   "id": "25",
+   "part": "01",
+   "para": 24,
+   "insert": 0.0,
+   "voice_start": 576.6,
+   "voice_end": 601.24,
+   "film_start": 576.6,
+   "film_end": 601.24,
+   "dur": 24.64,
+   "first": "Само распространение документа",
+   "repliki": [
+    51,
+    52
+   ]
+  },
+  {
+   "id": "26",
+   "part": "01",
+   "para": 25,
+   "insert": 0.0,
+   "voice_start": 601.24,
+   "voice_end": 626.36,
+   "film_start": 601.24,
+   "film_end": 626.36,
+   "dur": 25.12,
+   "first": "Почему они требуют ответа о на",
+   "repliki": [
+    53,
+    54
+   ]
+  },
+  {
+   "id": "27",
+   "part": "01",
+   "para": 26,
+   "insert": 0.0,
+   "voice_start": 626.36,
+   "voice_end": 660.09,
+   "film_start": 626.36,
+   "film_end": 660.09,
+   "dur": 33.73,
+   "first": "Если у депутатов появятся собс",
+   "repliki": [
+    55,
+    56,
+    57
+   ]
+  },
+  {
+   "id": "28",
+   "part": "01",
+   "para": 27,
+   "insert": 0.0,
+   "voice_start": 660.09,
+   "voice_end": 694.21,
+   "film_start": 660.09,
+   "film_end": 694.21,
+   "dur": 34.12,
+   "first": "когда и при каких условиях эти",
+   "repliki": [
+    58,
+    59,
+    60
+   ]
+  }
+ ]
+}
