@@ -1,0 +1,460 @@
+[
+ {
+  "scene": 2,
+  "view": "tezisy_nomer",
+  "card_view": "tezisy_nomer",
+  "dur": 9.71,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.71,
+   "items": [
+    "Чем дальше разбираешься в этой детали, тем больше возникает вопросов.",
+    "Кто на Украине вправе поставить подпись, за которую завтра не придётся краснеть?"
+   ],
+   "kick": "Вопрос о подписи",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 4,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 9.84,
+  "anim": 9.84,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "card_004.mp4",
+   "rows": [
+    "Заявление Владимира Путина"
+   ],
+   "caption": "Мирное соглашение должны подписывать представители власти с законными полномочиями",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 9.84,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 5,
+  "view": "zal_pol",
+  "card_view": "zal_pol",
+  "dur": 9.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.6,
+   "sheets": [
+    "а вопрос, кто в итоге поставит",
+    "Причём речь идёт о подписи под"
+   ],
+   "text": "Кто вправе поставить подпись?",
+   "na_polu": "ПОЛНОМОЧИЯ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 6,
+  "view": "otbivka",
+  "card_view": "otbivka",
+  "dur": 10.98,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 10.98,
+   "accent": "Проверка полномочий",
+   "kick": "Обычная практика подписания",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 7,
+  "view": "karta_brifing",
+  "card_view": "karta_brifing",
+  "dur": 10.62,
+  "anim": 10.62,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "И что, подмахнули бумагу, разошлись по домам, а там уж юристы как нибудь разберутся?",
+   "accent": "разошлись",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 8,
+  "view": "sceny.prolog",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 9.41,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "prolog",
+   "seconds": 9.41,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Одна задача — остановить огонь",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 9.41
+   }
+  },
+  "kwargs": {
+   "text": "Одна задача — остановить огонь",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.41
+  }
+ },
+ {
+  "scene": 13,
+  "view": "neon_foto",
+  "card_view": "neon_foto",
+  "mode": "cli",
+  "script": "neon_cli.py",
+  "dur": 9.33,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "spec": {
+    "effects": [
+     "1"
+    ],
+    "box": "",
+    "title": "кто и каким способом должен будет",
+    "value": "",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 9.33
+   },
+   "seconds": 9.33,
+   "kwargs": {
+    "photo": "card_013.jpg",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 9.33,
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+   }
+  },
+  "kwargs": {
+   "photo": "card_013.jpg",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.33,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 24,
+  "view": "sceny.lenta",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 9.67,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "lenta",
+   "seconds": 9.67,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Путин: начало СВО — вынужденная мера",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 9.67,
+    "soobshcheniya": [
+     "Зона безопасности — ответ на вторжение в Курск"
+    ]
+   }
+  },
+  "kwargs": {
+   "text": "Путин: начало СВО — вынужденная мера",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 9.67,
+   "soobshcheniya": [
+    "Зона безопасности — ответ на вторжение в Курск"
+   ]
+  }
+ },
+ {
+  "scene": 25,
+  "view": "charts.network",
+  "card_view": "network",
+  "dur": 12.85,
+  "anim": 12.85,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "nodes": [
+    {
+     "id": "Зеленского",
+     "label": "Зеленского",
+     "weight": 1.0
+    },
+    {
+     "id": "Путин",
+     "label": "Путин",
+     "weight": 2.0
+    },
+    {
+     "id": "Конституционный",
+     "label": "Конституционный",
+     "weight": 2.0
+    },
+    {
+     "id": "Украины",
+     "label": "Украины",
+     "weight": 1.0
+    }
+   ],
+   "links": [
+    {
+     "from": "Зеленского",
+     "to": "Путин",
+     "weight": 1.0
+    },
+    {
+     "from": "Путин",
+     "to": "Конституционный",
+     "weight": 1.0
+    },
+    {
+     "from": "Конституционный",
+     "to": "Украины",
+     "weight": 1.0
+    }
+   ],
+   "title": "При таких расхождениях в вопросе о",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 29,
+  "view": "sceny.tribuna",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 11.76,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "tribuna",
+   "seconds": 11.76,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "Человек, опасаясь за свою безопасность",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 11.76,
+    "role": "председатель Верховного суда Украины",
+    "рол_номер": 1
+   }
+  },
+  "kwargs": {
+   "text": "Человек, опасаясь за свою безопасность",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.76,
+   "role": "председатель Верховного суда Украины",
+   "рол_номер": 1
+  }
+ },
+ {
+  "scene": 31,
+  "view": "pereskaz",
+  "card_view": "pereskaz",
+  "dur": 13.76,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 13.76,
+   "items": [
+    "Новое украинское руководство может оспорить мирный договор.",
+    "Под сомнение можно поставить и решение, давшее силу отдельным пунктам договора."
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 32,
+  "view": "tezisy_kartinka",
+  "card_view": "tezisy_kartinka",
+  "dur": 13.44,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "items": [
+    {
+     "text": "Отсутствие надлежащего заключения суда",
+     "photo": ""
+    },
+    {
+     "text": "Риск оспаривания результатов референдума",
+     "photo": ""
+    },
+    {
+     "text": "Основания для возобновления конфликта",
+     "photo": ""
+    }
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "torn_split.torn_split",
+  "card_view": "torn",
+  "dur": 13.34,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "a_path": "card_033.jpg",
+   "b_path": "card_033_2.jpg",
+   "title": "Юридический спор об одной бумаге",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 36,
+  "view": "stroki_faktov",
+  "card_view": "stroki_faktov",
+  "dur": 12.07,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.07,
+   "items": [
+    "Первое предложение=Прекратить полномочия Владимира Зеленского",
+    "Основание=Утверждение Бабака о содержании документа"
+   ],
+   "kick": "Приоритеты документа — по словам Бабака",
+   "video": "",
+   "photo": "card_036.jpg",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 37,
+  "view": "shkala_vremeni",
+  "card_view": "shkala_vremeni",
+  "dur": 12.31,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "kick": "Предполагаемый график",
+   "marks": [
+    "2027=Президентские выборы в начале года",
+    "2027=Предполагаемая смена президента"
+   ],
+   "spans": [],
+   "thumbs": [],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 38,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 13.54,
+  "anim": 13.54,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "card_038.mp4",
+   "rows": [
+    "Депутат Рады Михаил Папиев"
+   ],
+   "caption": "Выборы на Украине невозможны раньше, чем через полгода после окончания войны",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 13.54,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 45,
+  "view": "kartochka_naklon",
+  "card_view": "kartochka_naklon",
+  "dur": 12.61,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.61,
+   "text": "Участие в выборах рассматривается",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 52,
+  "view": "zal_shkala",
+  "card_view": "zal_shkala",
+  "dur": 11.22,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 11.22,
+   "sheets": [],
+   "text": "Раньше — риск оспаривания",
+   "value": "ПОЛГОДА",
+   "value_sub": "после завершения войны",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 54,
+  "view": "stena_ulik",
+  "card_view": "stena_ulik",
+  "dur": 12.32,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 12.32,
+   "items": [
+    "cards/photo/card_054.jpg=Зеленский Турция",
+    "cards/photo/card_054_2.jpg=Зеленский Турция",
+    "cards/photo/card_054_3.jpg=Зеленский Турция",
+    "cards/photo/card_054_4.jpg=Зеленский Турция",
+    "cards/photo/card_054_5.jpg=Зеленский Турция",
+    "cards/photo/card_054_6.jpg=Зеленский Турция"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
