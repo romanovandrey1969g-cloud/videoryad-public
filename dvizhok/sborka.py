@@ -21,6 +21,13 @@ import core as C          # noqa: E402
 
 FF = C.ffmpeg()
 
+# ГРОМКОСТЬ ГОЛОСА ПО КАНАЛУ (его прямое слово 18.12.2026, проект ДИПЛОМАТИЯ
+# СИЛЫ: «на канал Дипломатия Силы нужно не 100%, а на 120% громкость голоса»).
+# Множитель на амплитуду (ffmpeg volume=1.2), не дБ — проще мерить на слух.
+# 26.12: сведено из двух разных реализаций по трубам (cptand-pub/andiv-pub) в одну, на всех шести.
+VOICE_GAIN = {"ДИПЛОМАТИЯ СИЛЫ": 1.2}
+
+
 # откуда брать звук оригинала для вставок: (файл в большом архиве, секунда)
 # «Эдгар Кейси 2027»: (файл врезки в archiv, секунда, целевая средняя громкость дБ — «без слов» значит тихо)
 # «Эдгар Кейси 2027»: голос Кейси (A.R.E. 2008, фонограф 1934, чтение 442-2) — в хуке 3 с после 1 с тишины
@@ -202,16 +209,26 @@ def _restyle_s(lines, total_dur):
     Plate и одну сквозную Dialogue-плашку ПЕРЕД остальными репликами (её
     рисует ПЕРВОЙ, остальные ложатся поверх — порядок строк в [Events]
     и есть порядок отрисовки в ASS)."""
-    _text, _plate = "", ""
+    _text, _plate, _font, _marginv = "", "", "", ""
     for ln in lines:
         if ln.startswith("Style: Caption,"):
             f = ln.split(",")
-            if len(f) > 7:
+            if len(f) > 22:
                 _text, _plate = f[3].strip(), f[6].strip()
+                _font, _marginv = f[1].strip(), f[22].strip()
             break
     cap, plate = _CAPTION_STYLE, _PLATE_STYLE
     if _text and _plate:
-        _c = cap.split(","); _c[3] = _text; cap = ",".join(_c)
+        _c = cap.split(",")
+        _c[3] = _text
+        # шрифт и отступ снизу берём у настоящего канального стиля тоже
+        # (16-17.12.2026, живой случай: копия держала «Roboto Condensed»/86,
+        # канал реально жжёт Arial/75 — текст выше плашки и другим шрифтом)
+        if _font:
+            _c[1] = _font
+        if _marginv:
+            _c[22] = _marginv
+        cap = ",".join(_c)
         _p = plate.split(","); _p[3] = _p[5] = _p[6] = _plate; plate = ",".join(_p)
     out, in_events, plate_done = [], False, False
     for ln in lines:
@@ -404,7 +421,13 @@ def main():
     alist = os.path.join(tmp, "alist.txt")
     open(alist, "w", encoding="utf-8").write("".join("file '%s'\n" % p for p in parts))
     audio = os.path.join(tmp, "audio.wav")
-    run([FF, "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", alist, "-c", "copy", audio])
+    _channel = str(json.load(open(os.path.join(HERE, "proekt.json"), encoding="utf-8")).get("channel", ""))
+    _gain = VOICE_GAIN.get(_channel.strip().upper().replace("Ё", "Е"), 1.0)
+    if _gain != 1.0:
+        run([FF, "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", alist,
+             "-af", "volume=%.3f" % _gain, "-c:a", "pcm_s16le", audio])
+    else:
+        run([FF, "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", alist, "-c", "copy", audio])
     # 3. субтитры — СНЯТЫ его решением 19.11 (журнал п.43); вернуть: KINO_SUBS=1
     vf = []
     # ДВИЖОК: субтитры канала (captions.ass из проекта news-video, стиль по палитре канала) — KINO_ASS=<файл>;
