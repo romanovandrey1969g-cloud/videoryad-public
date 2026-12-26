@@ -1,0 +1,84 @@
+{
+ "anchor": "top",
+ "1": {
+  "text": {
+   "words": "УМЕРИТЬ ПЫЛ",
+   "color": "white",
+   "pos": "tc"
+  },
+  "sound": "pop",
+  "at": 2.0
+ },
+ "5": {
+  "text": {
+   "words": "УСТАВ ООН",
+   "color": "yellow",
+   "pos": "tl"
+  },
+  "sound": "pop",
+  "at": 2.0
+ },
+ "9": {
+  "text": {
+   "words": "ТРИБУНАЛ",
+   "color": "red",
+   "pos": "mc"
+  },
+  "sound": "pop",
+  "at": 1.5
+ },
+ "16": {
+  "text": {
+   "words": "БЕЗ ИЗМЕНЕНИЙ",
+   "color": "green",
+   "pos": "tr"
+  },
+  "sound": "pop",
+  "at": 2.0
+ },
+ "23": {
+  "text": {
+   "words": "УСТУПКИ",
+   "color": "white",
+   "pos": "tc"
+  },
+  "sound": "pop",
+  "at": 2.0
+ },
+ "30": {
+  "text": {
+   "words": "КОМПЕНСАЦИИ",
+   "color": "yellow",
+   "pos": "tl"
+  },
+  "sound": "pop",
+  "at": 1.5
+ },
+ "35": {
+  "text": {
+   "words": "БЕЗ РЕШЕНИЯ",
+   "color": "red",
+   "pos": "mc"
+  },
+  "sound": "pop",
+  "at": 2.0
+ },
+ "40": {
+  "text": {
+   "words": "РУБИО",
+   "color": "green",
+   "pos": "tr"
+  },
+  "sound": "pop",
+  "at": 1.5
+ },
+ "44": {
+  "text": {
+   "words": "КОНГРЕСС",
+   "color": "white",
+   "pos": "tc"
+  },
+  "sound": "pop",
+  "at": 2.0
+ }
+}
