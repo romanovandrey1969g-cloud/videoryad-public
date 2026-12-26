@@ -1,0 +1,18 @@
+{
+ "scene": 5,
+ "view": "vyrezka.gazeta",
+ "card_view": "vyrezka",
+ "dur": 10.36,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+ "channel": "ПЕРЕВОД с ДИПЛОМАТИЧЕСКОГО",
+ "kwargs": {
+  "photo": "cards/photo/card_005.jpg",
+  "author": "Зеленский",
+  "role": "Президент Украины",
+  "kick": "Конституционный вопрос",
+  "title": "Спор о полномочиях",
+  "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО"
+ }
+}
