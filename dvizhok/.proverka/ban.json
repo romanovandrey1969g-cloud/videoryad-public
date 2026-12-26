@@ -1,28 +1,22 @@
 {
  "отпечатки": {
   "foto/persony/ЗЕЛЕНСКИЙ/20261225_02_2335x1557.jpg": "34326e318dfb75e98c7f6314aaa8612f",
-  "foto/persony/РУБИО/19_4984x3323.jpg": "33f9d051f7ba3c3cdecdaa2800c4899a",
-  "kartochki/scene_003.mp4": "f38033988c142dcfef915f6e8c3a6722",
-  "kartochki/scene_037.mp4": "f021c1d5f045e5f26b1ce662d0b658db",
-  "kartochki/scene_020.mp4": "64e92d6f0b195d3be5dfaca6093916dd",
-  "kartochki/scene_028.mp4": "89f087870a9188ee44812061bc8abf22",
-  "kartochki/scene_005.mp4": "1be7fcfa2c98e8f9dbe478676e7abd3e",
-  "kartochki/scene_010.mp4": "9ada88435e3c19e02da77c7e9200be80",
-  "kartochki/scene_022.mp4": "e59ac7bf072fbcc2c1669803e5344ada",
-  "kartochki/scene_014.mp4": "38e9c617b1ad63bb43180ad2b1c4e068"
+  "foto/persony/ТРАМП/20261224_bort_01_7699x4879.jpg": "fb95044d72186883c3161dd3373bd56c",
+  "kartochki/scene_015.mp4": "3a311c789f03dd8f1860355714773c2c",
+  "kadry/r_002.mp4": "6f55ccaa0f86a62fec83cb4d0b7ad060",
+  "foto/persony/ПУТИН/20261203_n5I6wN_01.mp4": "79544f36cbe93d2899270b2f1000fe56",
+  "kartochki/scene_018.mp4": "c105faadc878f7b581053220a9e44fc7",
+  "kartochki/scene_009.mp4": "ec93ce1c1c97d29c99e855500031bb65"
  },
  "files": [
   "foto/persony/ЗЕЛЕНСКИЙ/20261225_02_2335x1557.jpg",
-  "foto/persony/РУБИО/19_4984x3323.jpg",
-  "kartochki/scene_003.mp4",
-  "kartochki/scene_037.mp4",
-  "kartochki/scene_020.mp4",
-  "kartochki/scene_028.mp4",
-  "kartochki/scene_005.mp4",
-  "kartochki/scene_010.mp4",
-  "kartochki/scene_022.mp4",
-  "kartochki/scene_014.mp4"
+  "foto/persony/ТРАМП/20261224_bort_01_7699x4879.jpg",
+  "kartochki/scene_015.mp4",
+  "kadry/r_002.mp4",
+  "foto/persony/ПУТИН/20261203_n5I6wN_01.mp4",
+  "kartochki/scene_018.mp4",
+  "kartochki/scene_009.mp4"
  ],
  "ban": [],
- "ts": "2026-12-26 14:04"
+ "ts": "2026-12-26 17:42"
 }
