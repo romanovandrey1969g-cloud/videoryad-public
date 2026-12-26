@@ -1,0 +1,26 @@
+{
+ "scene": 23,
+ "view": "film.film_strip",
+ "card_view": "film",
+ "dur": 12.4,
+ "anim": 12.4,
+ "tail_zoom": 0.045,
+ "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО",
+ "channel": "ПЕРЕВОД с ДИПЛОМАТИЧЕСКОГО",
+ "kwargs": {
+  "shots": [
+   "cards/photo/card_023.jpg",
+   "cards/photo/card_023_2.jpg",
+   "cards/photo/card_023_3.jpg",
+   "cards/photo/card_023_4.jpg"
+  ],
+  "title": "УКРАИНСКОЙ",
+  "captions": [
+   "Кабинет-Министров-",
+   "Кабинет-Министров-",
+   "Кабинет-Министров-",
+   "Кабинет-Министров-"
+  ],
+  "watermark": "ПЕРЕВОД С ДИПЛОМАТИЧЕСКОГО"
+ }
+}
