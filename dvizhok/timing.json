@@ -1,0 +1,444 @@
+{
+ "scenes": [
+  {
+   "id": "01",
+   "part": "01",
+   "para": 0,
+   "insert": 0.0,
+   "voice_start": 0.0,
+   "voice_end": 11.16,
+   "film_start": 0.0,
+   "film_end": 11.16,
+   "dur": 11.16,
+   "first": "Ну что, немцы, доигрались со с",
+   "repliki": [
+    1
+   ]
+  },
+  {
+   "id": "02",
+   "part": "01",
+   "para": 1,
+   "insert": 0.0,
+   "voice_start": 11.16,
+   "voice_end": 20.84,
+   "film_start": 11.16,
+   "film_end": 20.84,
+   "dur": 9.68,
+   "first": "европейские политики как то не",
+   "repliki": [
+    2
+   ]
+  },
+  {
+   "id": "03",
+   "part": "01",
+   "para": 2,
+   "insert": 0.0,
+   "voice_start": 20.84,
+   "voice_end": 32.92,
+   "film_start": 20.84,
+   "film_end": 32.92,
+   "dur": 12.08,
+   "first": "думаете, что Мерц уже назвал н",
+   "repliki": [
+    3
+   ]
+  },
+  {
+   "id": "04",
+   "part": "01",
+   "para": 3,
+   "insert": 0.0,
+   "voice_start": 32.92,
+   "voice_end": 46.52,
+   "film_start": 32.92,
+   "film_end": 46.52,
+   "dur": 13.6,
+   "first": "Фридрих Мерц призвал граждан Г",
+   "repliki": [
+    4
+   ]
+  },
+  {
+   "id": "05",
+   "part": "01",
+   "para": 4,
+   "insert": 0.0,
+   "voice_start": 46.52,
+   "voice_end": 59.0,
+   "film_start": 46.52,
+   "film_end": 59.0,
+   "dur": 12.48,
+   "first": "какая прелесть. Человек пришёл",
+   "repliki": [
+    5
+   ]
+  },
+  {
+   "id": "06",
+   "part": "01",
+   "para": 5,
+   "insert": 0.0,
+   "voice_start": 59.0,
+   "voice_end": 90.4,
+   "film_start": 59.0,
+   "film_end": 90.4,
+   "dur": 31.4,
+   "first": "А теперь одна маленькая поправ",
+   "repliki": [
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "07",
+   "part": "01",
+   "para": 6,
+   "insert": 0.0,
+   "voice_start": 90.4,
+   "voice_end": 118.48,
+   "film_start": 90.4,
+   "film_end": 118.48,
+   "dur": 28.08,
+   "first": "сколько часов им проводить у с",
+   "repliki": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "id": "08",
+   "part": "01",
+   "para": 7,
+   "insert": 0.0,
+   "voice_start": 118.48,
+   "voice_end": 147.949,
+   "film_start": 118.48,
+   "film_end": 147.949,
+   "dur": 29.469,
+   "first": "предлагает лечить её дополните",
+   "repliki": [
+    12,
+    13,
+    14
+   ]
+  },
+  {
+   "id": "09",
+   "part": "01",
+   "para": 8,
+   "insert": 0.0,
+   "voice_start": 147.95,
+   "voice_end": 179.39,
+   "film_start": 147.95,
+   "film_end": 179.39,
+   "dur": 31.44,
+   "first": "в каких канцлер объясняет людя",
+   "repliki": [
+    15,
+    16,
+    17
+   ]
+  },
+  {
+   "id": "10",
+   "part": "01",
+   "para": 9,
+   "insert": 0.0,
+   "voice_start": 179.39,
+   "voice_end": 210.83,
+   "film_start": 179.39,
+   "film_end": 210.83,
+   "dur": 31.44,
+   "first": "а собственные компании, которы",
+   "repliki": [
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "id": "11",
+   "part": "01",
+   "para": 10,
+   "insert": 0.0,
+   "voice_start": 210.83,
+   "voice_end": 245.67,
+   "film_start": 210.83,
+   "film_end": 245.67,
+   "dur": 34.84,
+   "first": "возникает один маленький вопро",
+   "repliki": [
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "id": "12",
+   "part": "01",
+   "para": 11,
+   "insert": 0.0,
+   "voice_start": 245.67,
+   "voice_end": 281.43,
+   "film_start": 245.67,
+   "film_end": 281.43,
+   "dur": 35.76,
+   "first": "пусть Мерц объясняет своим гра",
+   "repliki": [
+    24,
+    25,
+    26
+   ]
+  },
+  {
+   "id": "13",
+   "part": "01",
+   "para": 12,
+   "insert": 0.0,
+   "voice_start": 281.43,
+   "voice_end": 306.26,
+   "film_start": 281.43,
+   "film_end": 306.26,
+   "dur": 24.83,
+   "first": "У Соединённых Штатов дополните",
+   "repliki": [
+    27,
+    28
+   ]
+  },
+  {
+   "id": "14",
+   "part": "01",
+   "para": 13,
+   "insert": 0.0,
+   "voice_start": 306.26,
+   "voice_end": 332.03,
+   "film_start": 306.26,
+   "film_end": 332.03,
+   "dur": 25.77,
+   "first": "Востоке и украинские атаки на ",
+   "repliki": [
+    29,
+    30
+   ]
+  },
+  {
+   "id": "15",
+   "part": "01",
+   "para": 14,
+   "insert": 0.0,
+   "voice_start": 332.03,
+   "voice_end": 365.11,
+   "film_start": 332.03,
+   "film_end": 365.11,
+   "dur": 33.08,
+   "first": "что делает Европа. Она отказал",
+   "repliki": [
+    31,
+    32,
+    33
+   ]
+  },
+  {
+   "id": "16",
+   "part": "01",
+   "para": 15,
+   "insert": 0.0,
+   "voice_start": 365.11,
+   "voice_end": 388.39,
+   "film_start": 365.11,
+   "film_end": 388.39,
+   "dur": 23.28,
+   "first": "Если вам интересно, чем оборач",
+   "repliki": [
+    34,
+    35
+   ]
+  },
+  {
+   "id": "17",
+   "part": "01",
+   "para": 16,
+   "insert": 0.0,
+   "voice_start": 388.39,
+   "voice_end": 413.27,
+   "film_start": 388.39,
+   "film_end": 413.27,
+   "dur": 24.88,
+   "first": "Эстония закрыла все автомобиль",
+   "repliki": [
+    36,
+    37
+   ]
+  },
+  {
+   "id": "18",
+   "part": "01",
+   "para": 17,
+   "insert": 0.0,
+   "voice_start": 413.27,
+   "voice_end": 448.59,
+   "film_start": 413.27,
+   "film_end": 448.59,
+   "dur": 35.32,
+   "first": "увольнять людей. В самом Талли",
+   "repliki": [
+    38,
+    39,
+    40
+   ]
+  },
+  {
+   "id": "19",
+   "part": "01",
+   "para": 18,
+   "insert": 0.0,
+   "voice_start": 448.58,
+   "voice_end": 483.62,
+   "film_start": 448.58,
+   "film_end": 483.62,
+   "dur": 35.04,
+   "first": "туристическая отрасль теряет с",
+   "repliki": [
+    41,
+    42,
+    43
+   ]
+  },
+  {
+   "id": "20",
+   "part": "01",
+   "para": 19,
+   "insert": 0.0,
+   "voice_start": 483.62,
+   "voice_end": 517.02,
+   "film_start": 483.62,
+   "film_end": 517.02,
+   "dur": 33.4,
+   "first": "о котором говорит министр. Реш",
+   "repliki": [
+    44,
+    45,
+    46
+   ]
+  },
+  {
+   "id": "21",
+   "part": "01",
+   "para": 20,
+   "insert": 0.0,
+   "voice_start": 517.01,
+   "voice_end": 552.93,
+   "film_start": 517.01,
+   "film_end": 552.93,
+   "dur": 35.92,
+   "first": "пятьдесят тысяч евро на турист",
+   "repliki": [
+    47,
+    48,
+    49
+   ]
+  },
+  {
+   "id": "22",
+   "part": "01",
+   "para": 21,
+   "insert": 0.0,
+   "voice_start": 552.93,
+   "voice_end": 577.214,
+   "film_start": 552.93,
+   "film_end": 577.214,
+   "dur": 24.284,
+   "first": "загрузка гостиниц редко превыш",
+   "repliki": [
+    50,
+    51
+   ]
+  },
+  {
+   "id": "23",
+   "part": "01",
+   "para": 22,
+   "insert": 0.0,
+   "voice_start": 577.22,
+   "voice_end": 602.5,
+   "film_start": 577.22,
+   "film_end": 602.5,
+   "dur": 25.28,
+   "first": "Россией. На сербском заводе \"П",
+   "repliki": [
+    52,
+    53
+   ]
+  },
+  {
+   "id": "24",
+   "part": "01",
+   "para": 23,
+   "insert": 0.0,
+   "voice_start": 602.5,
+   "voice_end": 627.54,
+   "film_start": 602.5,
+   "film_end": 627.54,
+   "dur": 25.04,
+   "first": "предыдущую историю, когда росс",
+   "repliki": [
+    54,
+    55
+   ]
+  },
+  {
+   "id": "25",
+   "part": "01",
+   "para": 24,
+   "insert": 0.0,
+   "voice_start": 627.54,
+   "voice_end": 663.1,
+   "film_start": 627.54,
+   "film_end": 663.1,
+   "dur": 35.56,
+   "first": "общественные настроения в Серб",
+   "repliki": [
+    56,
+    57,
+    58
+   ]
+  },
+  {
+   "id": "26",
+   "part": "01",
+   "para": 25,
+   "insert": 0.0,
+   "voice_start": 663.1,
+   "voice_end": 696.22,
+   "film_start": 663.1,
+   "film_end": 696.22,
+   "dur": 33.12,
+   "first": "которые фигурируют в разговоре",
+   "repliki": [
+    59,
+    60,
+    61
+   ]
+  },
+  {
+   "id": "27",
+   "part": "01",
+   "para": 26,
+   "insert": 0.0,
+   "voice_start": 696.22,
+   "voice_end": 708.302,
+   "film_start": 696.22,
+   "film_end": 708.302,
+   "dur": 12.082,
+   "first": "Когда политики снова предложат",
+   "repliki": [
+    62
+   ]
+  }
+ ]
+}
