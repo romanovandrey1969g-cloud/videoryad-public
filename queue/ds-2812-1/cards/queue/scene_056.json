@@ -1,0 +1,20 @@
+{
+ "scene": 56,
+ "view": "siluet_rol_svyazi",
+ "card_view": "siluet_rol_svyazi",
+ "dur": 12.52,
+ "anim": 12.52,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "author": "Сербия",
+  "role": "на распутье",
+  "rows": [
+   "Москва",
+   "Брюссель"
+  ],
+  "seconds": 12.52,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}

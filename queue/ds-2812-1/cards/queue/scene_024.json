@@ -1,0 +1,19 @@
+{
+ "scene": 24,
+ "view": "qa_scene",
+ "card_view": "qa_scene",
+ "dur": 10.96,
+ "anim": 10.96,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 10.96,
+  "text": "Расчёт опубликовала Financial Times",
+  "rows": [
+   "Масштаб денег?=Миллиарды"
+  ],
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}

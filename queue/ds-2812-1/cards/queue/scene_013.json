@@ -1,0 +1,19 @@
+{
+ "scene": 13,
+ "view": "zal_schetchik",
+ "card_view": "zal_schetchik",
+ "dur": 9.68,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 9.68,
+  "sheets": [],
+  "text": "Потери Германии 134 млрд",
+  "value": "134",
+  "value_sub": "МЕРЦУ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
