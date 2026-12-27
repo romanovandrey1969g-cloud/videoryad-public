@@ -1,0 +1,19 @@
+{
+ "scene": 17,
+ "view": "zal_shkala",
+ "card_view": "zal_shkala",
+ "dur": 9.2,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 9.2,
+  "sheets": [],
+  "text": "Спасение импортёров обошлось дорого",
+  "value": "50 млрд",
+  "value_sub": "евро бюджетных расходов",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}

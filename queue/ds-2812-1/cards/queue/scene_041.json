@@ -1,0 +1,19 @@
+{
+ "scene": 41,
+ "view": "tri_stolbika",
+ "card_view": "tri_stolbika",
+ "dur": 12.32,
+ "anim": 12.32,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "rows": [
+   "ТУРИЗМ|4 млн €",
+   "МУНИЦИПАЛИТЕТЫ|600 тыс €",
+   "ТОРГОВЫЕ ЦЕНТРЫ|спад"
+  ],
+  "seconds": 12.32,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}

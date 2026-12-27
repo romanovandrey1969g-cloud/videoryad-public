@@ -1,0 +1,66 @@
+{
+ "anchor": "top",
+ "53": {
+  "text": {
+   "words": "РАБОТАТЬ БОЛЬШЕ",
+   "color": "red",
+   "pos": "tl"
+  },
+  "sound": "pop",
+  "at": 2.0
+ },
+ "55": {
+  "text": {
+   "words": "134 МИЛЛИАРДА",
+   "color": "green",
+   "pos": "tr"
+  },
+  "sound": "pop",
+  "at": 2.0
+ },
+ "5": {
+  "text": {
+   "words": "ДОИГРАЛИСЬ",
+   "color": "white",
+   "pos": "tc"
+  },
+  "sound": "pop",
+  "at": 2.0
+ },
+ "15": {
+  "text": {
+   "words": "РАБОТАТЬ БОЛЬШЕ",
+   "color": "yellow",
+   "pos": "tl"
+  },
+  "sound": "pop",
+  "at": 2.0
+ },
+ "16": {
+  "text": {
+   "words": "134 МИЛЛИАРДА",
+   "color": "red",
+   "pos": "tr"
+  },
+  "sound": "pop",
+  "at": 2.0
+ },
+ "52": {
+  "text": {
+   "words": "СОКРАТИЛИ ВЫБОР",
+   "color": "white",
+   "pos": "tc"
+  },
+  "sound": "pop",
+  "at": 2.0
+ },
+ "60": {
+  "text": {
+   "words": "ОТЕЛИ ПУСТЫ",
+   "color": "yellow",
+   "pos": "tr"
+  },
+  "sound": "pop",
+  "at": 2.0
+ }
+}
