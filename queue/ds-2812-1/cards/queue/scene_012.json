@@ -1,0 +1,19 @@
+{
+ "scene": 12,
+ "view": "schet_na_oplatu",
+ "card_view": "schet_na_oplatu",
+ "dur": 10.4,
+ "anim": 10.4,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "СЧЁТ ЗА САНКЦИИ",
+  "rows": [
+   "Газ из США|дороже российского",
+   "Счёт немцам|134 млрд €"
+  ],
+  "seconds": 10.4,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
