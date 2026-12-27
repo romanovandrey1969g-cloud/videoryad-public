@@ -1,0 +1,23 @@
+{
+ "scene": 2,
+ "view": "dva_slova_razlom",
+ "card_view": "dva_slova_razlom",
+ "dur": 9.68,
+ "anim": 9.68,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Благополучие против равнодушия",
+  "seconds": 9.68,
+  "top": {
+   "text": "",
+   "source": ""
+  },
+  "bottom": {
+   "text": "",
+   "source": ""
+  },
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
