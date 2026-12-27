@@ -1,0 +1,16 @@
+{
+ "scene": 30,
+ "view": "schetchik_deneg",
+ "card_view": "schetchik_deneg",
+ "dur": 12.72,
+ "anim": 12.72,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Весь мир переплачивал за топливо",
+  "value": "2,2 млрд $",
+  "seconds": 12.72,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}

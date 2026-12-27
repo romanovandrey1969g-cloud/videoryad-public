@@ -1,0 +1,22 @@
+{
+ "scene": 31,
+ "view": "bylo_stalo",
+ "card_view": "bylo_stalo",
+ "dur": 12.08,
+ "anim": 12.08,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "seconds": 12.08,
+  "top": {
+   "text": "Собственный газ из России",
+   "source": "до 2022"
+  },
+  "bottom": {
+   "text": "Зависимость от дорогих поставщиков",
+   "source": "рост цен 2026"
+  },
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}

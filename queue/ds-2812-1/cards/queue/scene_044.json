@@ -1,0 +1,15 @@
+{
+ "scene": 44,
+ "view": "beydzh",
+ "card_view": "beydzh",
+ "dur": 10.16,
+ "anim": 10.16,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "о котором говорит министр",
+  "seconds": 10.16,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
