@@ -1,0 +1,100 @@
+[
+ {
+  "scene": 18,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 9.84,
+  "anim": 9.84,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "photo": "card_018.jpg",
+   "rows": [
+    "Спасение компаний — из бюджета"
+   ],
+   "title": "ЦЕНА РЕШЕНИЯ",
+   "caption": "Государство спасало газовых закупщиков бюджетными деньгами",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 9.84,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 21,
+  "view": "brigada_sostav",
+  "card_view": "brigada_sostav",
+  "dur": 12.76,
+  "anim": 12.76,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "rows": [
+    "ПОСТАВЩИК|сменили",
+    "ПОКУПАТЕЛЬ|ищут"
+   ],
+   "seconds": 12.76,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 22,
+  "view": "citata_na_blanke",
+  "card_view": "citata_na_blanke",
+  "dur": 12.32,
+  "anim": 12.32,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Вы сами отказались от прежней схемы снабжения и сократили себе выбор",
+   "seconds": 12.32,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 42,
+  "view": "video_okno.video_okno",
+  "card_view": "video_okno",
+  "dur": 11.12,
+  "anim": 11.12,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "video": "card_042.mp4",
+   "rows": [
+    "Минус 10-15 процентов выручки"
+   ],
+   "title": "ПРИГРАНИЧЬЕ",
+   "caption": "Эстонские приграничные компании ждут падения выручки",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "side": "right",
+   "map_span": 14.0,
+   "dur": 11.12,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 46,
+  "view": "obeshchali_sdelali",
+  "card_view": "obeshchali_sdelali",
+  "dur": 11.36,
+  "anim": 11.36,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "ПОДДЕРЖКА ПРИГРАНИЧЬЯ",
+   "rows": [
+    "ЗАРПЛАТЫ ПЕРСОНАЛУ|да",
+    "СОХРАНЕНИЕ РАБОЧИХ МЕСТ|да"
+   ],
+   "seconds": 11.36,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ }
+]
