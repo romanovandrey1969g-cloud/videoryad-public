@@ -1,0 +1,27 @@
+{
+ "scene": 73,
+ "view": "film.film_strip",
+ "card_view": "film",
+ "dur": 7.97,
+ "anim": 7.97,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "shots": [
+   "cards/photo/card_073.jpg",
+   "cards/photo/card_073_2.jpg",
+   "cards/photo/card_073_3.jpg",
+   "cards/photo/card_073_4.jpg"
+  ],
+  "title": "РАДИКАЛЬНОСТЬ",
+  "captions": [
+   "1224-03-Пашинян-До",
+   "1224-03-Пашинян-До",
+   "1224-03-Пашинян-До",
+   "1224-03-Пашинян-До"
+  ],
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_073.jpg"
+ }
+}

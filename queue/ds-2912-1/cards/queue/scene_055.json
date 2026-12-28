@@ -1,0 +1,21 @@
+{
+ "scene": 55,
+ "view": "nine_cells",
+ "card_view": "nine_cells",
+ "dur": 8.0,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 8.0,
+  "sobytiya": [
+   "Поддержали",
+   "Воздержались",
+   "Против"
+  ],
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_055.jpg"
+ }
+}
