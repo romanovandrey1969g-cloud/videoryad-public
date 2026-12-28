@@ -1,0 +1,20 @@
+{
+ "scene": 4,
+ "view": "charts.cartogram",
+ "card_view": "map",
+ "dur": 7.69,
+ "anim": 7.69,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "data": [
+   "Германия"
+  ],
+  "accent": [
+   "Германия"
+  ],
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_004.jpg"
+ }
+}

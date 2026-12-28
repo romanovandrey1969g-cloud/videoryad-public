@@ -1,0 +1,16 @@
+{
+ "scene": 44,
+ "view": "otschet_do_sobytiya",
+ "card_view": "otschet_do_sobytiya",
+ "dur": 7.65,
+ "anim": 7.65,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Когда война начнётся?",
+  "seconds": 7.65,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_044.jpg"
+ }
+}

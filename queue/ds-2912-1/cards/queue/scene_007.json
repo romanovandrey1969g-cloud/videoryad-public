@@ -1,0 +1,16 @@
+{
+ "scene": 7,
+ "view": "gazeta_shapka",
+ "card_view": "gazeta_shapka",
+ "dur": 7.33,
+ "anim": 7.33,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "собран давно,",
+  "seconds": 7.33,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_007.jpg"
+ }
+}
