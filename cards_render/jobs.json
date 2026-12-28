@@ -1,0 +1,86 @@
+[
+ {
+  "scene": 16,
+  "view": "zona_svechenie",
+  "card_view": "zona_svechenie",
+  "dur": 7.28,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "accent": "Германия",
+   "kick": "Военный транзит",
+   "title": "Колоссальная нагрузка на территорию",
+   "lon_c": 10.45,
+   "lat_c": 51.17,
+   "country": "Германия",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_016.jpg"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "paper_typed",
+  "card_view": "paper_typed",
+  "dur": 7.65,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Раз уж речь зашла о сроках, посмотрим, какой срок отмерили себе военные",
+   "accent": "посмотрим",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_044.jpg"
+  }
+ },
+ {
+  "scene": 52,
+  "view": "paper_hand",
+  "card_view": "paper_hand",
+  "dur": 8.56,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "И вот на этом фоне в Германии разворачивается вторая история, куда более шумная",
+   "accent": "Германии",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_052.jpg"
+  }
+ },
+ {
+  "scene": 53,
+  "view": "marker_serif",
+  "card_view": "marker_serif",
+  "dur": 8.12,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "земель поддержали в Бундесрате создание совместной рабочей группы федерального правительства и земель",
+   "accent": "Бундесрате",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_053.jpg"
+  }
+ },
+ {
+  "scene": 83,
+  "view": "beydzh",
+  "card_view": "beydzh",
+  "dur": 8.4,
+  "anim": 8.4,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "До финиша проверки АдГ и до срока готовности бундесвера Германии предстоит принять множество",
+   "seconds": 8.4,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_083.jpg"
+  }
+ }
+]
