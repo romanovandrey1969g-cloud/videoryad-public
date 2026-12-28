@@ -1,0 +1,16 @@
+{
+ "scene": 8,
+ "view": "glitch",
+ "card_view": "glitch",
+ "dur": 7.7,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 7.7,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_008.jpg"
+ }
+}

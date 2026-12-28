@@ -1,0 +1,18 @@
+{
+ "scene": 48,
+ "view": "schetchik_dney",
+ "card_view": "schetchik_dney",
+ "dur": 6.1,
+ "anim": 6.1,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Украинская сторона вопроса осложняется",
+  "title": "Дни",
+  "value": "30",
+  "seconds": 6.1,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_048.jpg"
+ }
+}

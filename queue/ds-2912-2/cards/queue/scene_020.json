@@ -1,0 +1,22 @@
+{
+ "scene": 20,
+ "view": "video_okno.video_okno_dannye",
+ "card_view": "video_okno_dannye",
+ "dur": 10.7,
+ "anim": 10.7,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "video": "cards/photo/card_020.mp4",
+  "rows": [
+   "факт"
+  ],
+  "caption": "Украинская военная операция",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "side": "right",
+  "dur": 10.7,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_020.jpg"
+ }
+}

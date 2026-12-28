@@ -1,0 +1,18 @@
+{
+ "scene": 39,
+ "view": "bars_citat",
+ "card_view": "bars_citat",
+ "dur": 10.1,
+ "anim": 10.1,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "rows": [
+   "Залужный|остался в том периоде"
+  ],
+  "seconds": 10.1,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_039.jpg"
+ }
+}

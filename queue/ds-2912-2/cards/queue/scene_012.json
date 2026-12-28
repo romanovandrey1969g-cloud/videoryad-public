@@ -1,0 +1,25 @@
+{
+ "scene": 12,
+ "view": "slider",
+ "dur": 7.9,
+ "anim": 7.9,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {},
+ "mode": "cli",
+ "script": "build_chart_slider.py",
+ "cfg": {
+  "title": "по его мысли, можно и разговаривать. Пер",
+  "min": 0.0,
+  "max": 100.0,
+  "low": 0.0,
+  "high": 100.0,
+  "marker_value": 57.0,
+  "marker_display": "57",
+  "seconds": 7.9,
+  "range_label": "РАЗБРОС ОЦЕНОК",
+  "caption": "",
+  "source": ""
+ }
+}

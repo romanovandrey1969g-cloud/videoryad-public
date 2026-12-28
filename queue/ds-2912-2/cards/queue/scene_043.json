@@ -1,0 +1,19 @@
+{
+ "scene": 43,
+ "view": "chat_perevod",
+ "card_view": "chat_perevod",
+ "dur": 7.5,
+ "anim": 7.5,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "rows": [
+   "L|Арсенал",
+   "R|Ядерный"
+  ],
+  "seconds": 7.5,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_043.jpg"
+ }
+}

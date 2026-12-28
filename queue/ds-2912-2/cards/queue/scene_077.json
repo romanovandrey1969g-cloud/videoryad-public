@@ -1,0 +1,16 @@
+{
+ "scene": 77,
+ "view": "kavychki_krupno",
+ "card_view": "kavychki_krupno",
+ "dur": 11.3,
+ "anim": 11.3,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "В Сирии, как утверждает Те Неу Иорк Тимес, два украинских подразделения действовали заодно",
+  "seconds": 11.3,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_077.jpg"
+ }
+}

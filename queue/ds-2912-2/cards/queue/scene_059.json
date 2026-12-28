@@ -1,0 +1,18 @@
+{
+ "scene": 59,
+ "view": "aerodrom_tochki",
+ "card_view": "aerodrom_tochki",
+ "dur": 4.2,
+ "anim": 4.2,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "tochki": [
+   "Брюссель:4.4:50.8"
+  ],
+  "seconds": 4.2,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_059.jpg"
+ }
+}

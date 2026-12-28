@@ -1,0 +1,17 @@
+{
+ "scene": 75,
+ "view": "perevod_termina",
+ "card_view": "perevod_termina",
+ "dur": 8.3,
+ "anim": 8.3,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Осада Омдурмана была снята украинцами",
+  "fix": "Украинские войска участвовали в военных операциях в Мали.",
+  "seconds": 8.3,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_075.jpg"
+ }
+}

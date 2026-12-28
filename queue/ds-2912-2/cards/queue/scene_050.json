@@ -1,0 +1,19 @@
+{
+ "scene": 50,
+ "view": "chasy_mirovye",
+ "card_view": "chasy_mirovye",
+ "dur": 7.5,
+ "anim": 7.5,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "rows": [
+   "Брюссель|1",
+   "Москва|3|!"
+  ],
+  "seconds": 7.5,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_050.jpg"
+ }
+}
