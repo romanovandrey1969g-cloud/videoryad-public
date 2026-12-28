@@ -1,0 +1,16 @@
+{
+ "scene": 8,
+ "view": "gazeta_shapka",
+ "card_view": "gazeta_shapka",
+ "dur": 9.26,
+ "anim": 9.26,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "У немцев есть секретный оперативный план",
+  "seconds": 9.26,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_008.jpg"
+ }
+}
