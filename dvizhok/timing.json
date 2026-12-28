@@ -1,0 +1,459 @@
+{
+ "scenes": [
+  {
+   "id": "01",
+   "part": "01",
+   "para": 0,
+   "insert": 0.0,
+   "voice_start": 0.0,
+   "voice_end": 8.52,
+   "film_start": 0.0,
+   "film_end": 8.52,
+   "dur": 8.52,
+   "first": "Скажите честно, жители Германи",
+   "repliki": [
+    1
+   ]
+  },
+  {
+   "id": "02",
+   "part": "01",
+   "para": 1,
+   "insert": 0.0,
+   "voice_start": 8.52,
+   "voice_end": 16.6,
+   "film_start": 8.52,
+   "film_end": 16.6,
+   "dur": 8.08,
+   "first": "собран давно, просто вам об эт",
+   "repliki": [
+    2
+   ]
+  },
+  {
+   "id": "03",
+   "part": "01",
+   "para": 2,
+   "insert": 0.0,
+   "voice_start": 16.6,
+   "voice_end": 24.243,
+   "film_start": 16.6,
+   "film_end": 24.243,
+   "dur": 7.643,
+   "first": "и у тех же самых осторожных лю",
+   "repliki": [
+    3
+   ]
+  },
+  {
+   "id": "04",
+   "part": "01",
+   "para": 3,
+   "insert": 0.0,
+   "voice_start": 24.24,
+   "voice_end": 31.929,
+   "film_start": 24.24,
+   "film_end": 31.929,
+   "dur": 7.689,
+   "first": "тем настойчивее лезет один воп",
+   "repliki": [
+    4
+   ]
+  },
+  {
+   "id": "05",
+   "part": "01",
+   "para": 4,
+   "insert": 0.0,
+   "voice_start": 31.93,
+   "voice_end": 65.03,
+   "film_start": 31.93,
+   "film_end": 65.03,
+   "dur": 33.1,
+   "first": "Издание \"Ди Вельт\" выложило по",
+   "repliki": [
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "id": "06",
+   "part": "01",
+   "para": 5,
+   "insert": 0.0,
+   "voice_start": 65.03,
+   "voice_end": 98.156,
+   "film_start": 65.03,
+   "film_end": 98.156,
+   "dur": 33.126,
+   "first": "В случае большой войны через т",
+   "repliki": [
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  {
+   "id": "07",
+   "part": "01",
+   "para": 6,
+   "insert": 0.0,
+   "voice_start": 98.15,
+   "voice_end": 128.87,
+   "film_start": 98.15,
+   "film_end": 128.87,
+   "dur": 30.72,
+   "first": "получится около четырёх с поло",
+   "repliki": [
+    13,
+    14,
+    15,
+    16
+   ]
+  },
+  {
+   "id": "08",
+   "part": "01",
+   "para": 7,
+   "insert": 0.0,
+   "voice_start": 128.87,
+   "voice_end": 163.878,
+   "film_start": 128.87,
+   "film_end": 163.878,
+   "dur": 35.008,
+   "first": "и дальше немецких границ. Один",
+   "repliki": [
+    17,
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "id": "09",
+   "part": "01",
+   "para": 8,
+   "insert": 0.0,
+   "voice_start": 163.88,
+   "voice_end": 196.441,
+   "film_start": 163.88,
+   "film_end": 196.441,
+   "dur": 32.561,
+   "first": "В стране уцелело пятьсот семьд",
+   "repliki": [
+    21,
+    22,
+    23,
+    24
+   ]
+  },
+  {
+   "id": "10",
+   "part": "01",
+   "para": 9,
+   "insert": 0.0,
+   "voice_start": 196.44,
+   "voice_end": 226.879,
+   "film_start": 196.44,
+   "film_end": 226.879,
+   "dur": 30.439,
+   "first": "что эти убежища когда нибудь о",
+   "repliki": [
+    25,
+    26,
+    27,
+    28
+   ]
+  },
+  {
+   "id": "11",
+   "part": "01",
+   "para": 10,
+   "insert": 0.0,
+   "voice_start": 226.88,
+   "voice_end": 258.55,
+   "film_start": 226.88,
+   "film_end": 258.55,
+   "dur": 31.67,
+   "first": "с планами, сроками и логистико",
+   "repliki": [
+    29,
+    30,
+    31,
+    32
+   ]
+  },
+  {
+   "id": "12",
+   "part": "01",
+   "para": 11,
+   "insert": 0.0,
+   "voice_start": 258.55,
+   "voice_end": 292.757,
+   "film_start": 258.55,
+   "film_end": 292.757,
+   "dur": 34.207,
+   "first": "кто отвечает за его состояние ",
+   "repliki": [
+    33,
+    34,
+    35,
+    36
+   ]
+  },
+  {
+   "id": "13",
+   "part": "01",
+   "para": 12,
+   "insert": 0.0,
+   "voice_start": 292.76,
+   "voice_end": 325.317,
+   "film_start": 292.76,
+   "film_end": 325.317,
+   "dur": 32.557,
+   "first": "На конференции министров внутр",
+   "repliki": [
+    37,
+    38,
+    39,
+    40
+   ]
+  },
+  {
+   "id": "14",
+   "part": "01",
+   "para": 13,
+   "insert": 0.0,
+   "voice_start": 325.32,
+   "voice_end": 357.606,
+   "film_start": 325.32,
+   "film_end": 357.606,
+   "dur": 32.286,
+   "first": "подпишитесь. Мы разбираем это ",
+   "repliki": [
+    41,
+    42,
+    43,
+    44
+   ]
+  },
+  {
+   "id": "15",
+   "part": "01",
+   "para": 14,
+   "insert": 0.0,
+   "voice_start": 357.61,
+   "voice_end": 386.667,
+   "film_start": 357.61,
+   "film_end": 386.667,
+   "dur": 29.057,
+   "first": "Министр обороны Борис Писториу",
+   "repliki": [
+    45,
+    46,
+    47,
+    48
+   ]
+  },
+  {
+   "id": "16",
+   "part": "01",
+   "para": 15,
+   "insert": 0.0,
+   "voice_start": 386.66,
+   "voice_end": 420.331,
+   "film_start": 386.66,
+   "film_end": 420.331,
+   "dur": 33.671,
+   "first": "технике и боеготовности. Интер",
+   "repliki": [
+    49,
+    50,
+    51,
+    52
+   ]
+  },
+  {
+   "id": "17",
+   "part": "01",
+   "para": 16,
+   "insert": 0.0,
+   "voice_start": 420.33,
+   "voice_end": 451.41,
+   "film_start": 420.33,
+   "film_end": 451.41,
+   "dur": 31.08,
+   "first": "земель поддержали в Бундесрате",
+   "repliki": [
+    53,
+    54,
+    55,
+    56
+   ]
+  },
+  {
+   "id": "18",
+   "part": "01",
+   "para": 17,
+   "insert": 0.0,
+   "voice_start": 451.41,
+   "voice_end": 481.861,
+   "film_start": 451.41,
+   "film_end": 481.861,
+   "dur": 30.451,
+   "first": "установить, есть ли вообще осн",
+   "repliki": [
+    57,
+    58,
+    59,
+    60
+   ]
+  },
+  {
+   "id": "19",
+   "part": "01",
+   "para": 18,
+   "insert": 0.0,
+   "voice_start": 481.86,
+   "voice_end": 515.259,
+   "film_start": 481.86,
+   "film_end": 515.259,
+   "dur": 33.399,
+   "first": "\"Альтернатива для Германии\" вп",
+   "repliki": [
+    61,
+    62,
+    63,
+    64
+   ]
+  },
+  {
+   "id": "20",
+   "part": "01",
+   "para": 19,
+   "insert": 0.0,
+   "voice_start": 515.26,
+   "voice_end": 548.087,
+   "film_start": 515.26,
+   "film_end": 548.087,
+   "dur": 32.827,
+   "first": "тем изобретательнее федеральны",
+   "repliki": [
+    65,
+    66,
+    67,
+    68
+   ]
+  },
+  {
+   "id": "21",
+   "part": "01",
+   "para": 20,
+   "insert": 0.0,
+   "voice_start": 548.09,
+   "voice_end": 581.121,
+   "film_start": 548.09,
+   "film_end": 581.121,
+   "dur": 33.031,
+   "first": "выйдет полноценная юридическая",
+   "repliki": [
+    69,
+    70,
+    71,
+    72
+   ]
+  },
+  {
+   "id": "22",
+   "part": "01",
+   "para": 21,
+   "insert": 0.0,
+   "voice_start": 581.12,
+   "voice_end": 614.524,
+   "film_start": 581.12,
+   "film_end": 614.524,
+   "dur": 33.404,
+   "first": "чью собственную радикальность ",
+   "repliki": [
+    73,
+    74,
+    75,
+    76
+   ]
+  },
+  {
+   "id": "23",
+   "part": "01",
+   "para": 22,
+   "insert": 0.0,
+   "voice_start": 614.53,
+   "voice_end": 644.963,
+   "film_start": 614.53,
+   "film_end": 644.963,
+   "dur": 30.433,
+   "first": "превратился в гильотину, котор",
+   "repliki": [
+    77,
+    78,
+    79,
+    80
+   ]
+  },
+  {
+   "id": "24",
+   "part": "01",
+   "para": 23,
+   "insert": 0.0,
+   "voice_start": 644.96,
+   "voice_end": 675.04,
+   "film_start": 644.96,
+   "film_end": 675.04,
+   "dur": 30.08,
+   "first": "выглядит как обычная зачистка ",
+   "repliki": [
+    81,
+    82,
+    83,
+    84
+   ]
+  },
+  {
+   "id": "25",
+   "part": "01",
+   "para": 24,
+   "insert": 0.0,
+   "voice_start": 675.04,
+   "voice_end": 704.84,
+   "film_start": 675.04,
+   "film_end": 704.84,
+   "dur": 29.8,
+   "first": "происходящем вообще узнают обы",
+   "repliki": [
+    85,
+    86,
+    87,
+    88
+   ]
+  },
+  {
+   "id": "26",
+   "part": "01",
+   "para": 25,
+   "insert": 0.0,
+   "voice_start": 704.84,
+   "voice_end": 729.901,
+   "film_start": 704.84,
+   "film_end": 729.901,
+   "dur": 25.061,
+   "first": "останутся ровно там же, где бы",
+   "repliki": [
+    89,
+    90,
+    91
+   ]
+  }
+ ]
+}
