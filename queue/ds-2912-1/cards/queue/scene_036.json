@@ -1,0 +1,16 @@
+{
+ "scene": 36,
+ "view": "pustaya_ramka",
+ "card_view": "pustaya_ramka",
+ "dur": 7.2,
+ "anim": 7.2,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Перечень",
+  "seconds": 7.2,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_036.jpg"
+ }
+}
