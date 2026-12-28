@@ -1,0 +1,16 @@
+{
+ "scene": 52,
+ "view": "paper_hand",
+ "card_view": "paper_hand",
+ "dur": 8.56,
+ "anim": 2.8,
+ "tail_zoom": 0.04,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "И вот на этом фоне в Германии разворачивается вторая история, куда более шумная",
+  "accent": "Германии",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_052.jpg"
+ }
+}
