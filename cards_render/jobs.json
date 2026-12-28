@@ -1,0 +1,312 @@
+[
+ {
+  "scene": 4,
+  "view": "charts.cartogram",
+  "card_view": "map",
+  "dur": 7.69,
+  "anim": 7.69,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "data": [
+    "Германия"
+   ],
+   "accent": [
+    "Германия"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_004.jpg"
+  }
+ },
+ {
+  "scene": 9,
+  "view": "badge",
+  "card_view": "badge",
+  "dur": 8.96,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 8.96,
+   "accent": "ВОЕННОСЛУЖАЩИХ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_009.jpg"
+  }
+ },
+ {
+  "scene": 21,
+  "view": "citata_na_blanke",
+  "card_view": "citata_na_blanke",
+  "dur": 7.52,
+  "anim": 7.52,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "В стране уцелело 579 общественных убежищ. Вместимость всех вместе около 478 тысяч человек",
+   "seconds": 7.52,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_021.jpg"
+  }
+ },
+ {
+  "scene": 24,
+  "view": "zal_pol",
+  "card_view": "zal_pol",
+  "dur": 7.6,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 7.6,
+   "sheets": [],
+   "text": "Военных больше, чем укрытий",
+   "na_polu": "Вдвое",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_024.jpg"
+  }
+ },
+ {
+  "scene": 34,
+  "view": "dva_ekrana",
+  "card_view": "dva_ekrana",
+  "dur": 8.88,
+  "anim": 8.88,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Метро нужно тем, кто пытается выбраться",
+   "rows": [
+    "L|Перевозит людей",
+    "L|В том числе пытающихся выбраться",
+    "R|Выход из района",
+    "R|Поездка на метро"
+   ],
+   "seconds": 8.88,
+   "top": {
+    "text": "",
+    "source": ""
+   },
+   "bottom": {
+    "text": "",
+    "source": ""
+   },
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_034.jpg"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "paper_typed",
+  "card_view": "paper_typed",
+  "dur": 7.65,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Раз уж речь зашла о сроках, посмотрим, какой срок отмерили себе военные",
+   "accent": "посмотрим",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_044.jpg"
+  }
+ },
+ {
+  "scene": 47,
+  "view": "kalendar",
+  "card_view": "kalendar",
+  "dur": 7.36,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 7.36,
+   "accent": "2029",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_047.jpg"
+  }
+ },
+ {
+  "scene": 50,
+  "view": "vesy",
+  "card_view": "vesy",
+  "dur": 8.13,
+  "anim": 8.13,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "kick": "Кому оплачивать?",
+   "title": "Одни и те же налогоплательщики",
+   "rows": [
+    "АРМИЯ|Рост армии",
+    "АРМИЯ|Обязательства перед союзниками",
+    "ЗАЩИТА|Собственная защита"
+   ],
+   "seconds": 8.13,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_050.jpg"
+  }
+ },
+ {
+  "scene": 52,
+  "view": "paper_hand",
+  "card_view": "paper_hand",
+  "dur": 8.56,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "И вот на этом фоне в Германии разворачивается вторая история, куда более шумная",
+   "accent": "Германии",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_052.jpg"
+  }
+ },
+ {
+  "scene": 53,
+  "view": "marker_serif",
+  "card_view": "marker_serif",
+  "dur": 8.12,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "земель поддержали в Бундесрате создание совместной рабочей группы федерального правительства и земель",
+   "accent": "Бундесрате",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_053.jpg"
+  }
+ },
+ {
+  "scene": 56,
+  "view": "kalendar_dedlayn",
+  "card_view": "kalendar_dedlayn",
+  "dur": 8.08,
+  "anim": 8.08,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "ноября 2027",
+   "value": "1",
+   "seconds": 8.08,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_056.jpg"
+  }
+ },
+ {
+  "scene": 59,
+  "view": "bylo_stalo",
+  "card_view": "bylo_stalo",
+  "dur": 7.73,
+  "anim": 7.73,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "seconds": 7.73,
+   "top": {
+    "text": "Сначала приговор",
+    "source": ""
+   },
+   "bottom": {
+    "text": "Потом состав преступления",
+    "source": ""
+   },
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_059.jpg"
+  }
+ },
+ {
+  "scene": 69,
+  "view": "protiv",
+  "card_view": "protiv",
+  "dur": 8.32,
+  "anim": 8.32,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "title": "Две позиции",
+   "seconds": 8.32,
+   "top": {
+    "text": "Юридическая процедура",
+    "source": ""
+   },
+   "bottom": {
+    "text": "Способ обойти соперника",
+    "source": ""
+   },
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_069.jpg"
+  }
+ },
+ {
+  "scene": 83,
+  "view": "beydzh",
+  "card_view": "beydzh",
+  "dur": 8.4,
+  "anim": 8.4,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "До финиша проверки АдГ и до срока готовности бундесвера Германии предстоит принять множество",
+   "seconds": 8.4,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_083.jpg"
+  }
+ },
+ {
+  "scene": 85,
+  "view": "sceny.relsy",
+  "mode": "cli",
+  "script": "sceny_cli.py",
+  "dur": 8.48,
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "cfg": {
+   "view": "relsy",
+   "seconds": 8.48,
+   "fps": 30,
+   "t0": 0.0,
+   "kwargs": {
+    "text": "происходящем вообще узнают обычные немцы",
+    "channel": "ДИПЛОМАТИЯ СИЛЫ",
+    "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+    "dur": 8.48,
+    "sobytiya": [
+     "происходящем вообще узнают",
+     "Сколько стоит военный",
+     "Кто персонально отвечает за"
+    ],
+    "рол_номер": 1,
+    "fon": "fon_085.jpg"
+   }
+  },
+  "kwargs": {
+   "text": "происходящем вообще узнают обычные немцы",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 8.48,
+   "sobytiya": [
+    "происходящем вообще узнают",
+    "Сколько стоит военный",
+    "Кто персонально отвечает за"
+   ],
+   "рол_номер": 1,
+   "fon": "fon_085.jpg"
+  }
+ }
+]
