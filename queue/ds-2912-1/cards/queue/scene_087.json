@@ -1,0 +1,23 @@
+{
+ "scene": 87,
+ "view": "dva_slova_razlom",
+ "card_view": "dva_slova_razlom",
+ "dur": 6.56,
+ "anim": 6.56,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Вернуть правящей коалиции доверие избирателя не сумеет никакой экспертный совет",
+  "seconds": 6.56,
+  "top": {
+   "text": "",
+   "source": ""
+  },
+  "bottom": {
+   "text": "",
+   "source": ""
+  },
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}

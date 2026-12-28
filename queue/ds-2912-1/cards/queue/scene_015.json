@@ -1,0 +1,16 @@
+{
+ "scene": 15,
+ "view": "kartoteka",
+ "card_view": "kartoteka",
+ "dur": 7.44,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 7.44,
+  "accent": "График переброски войск ещё не составлен",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+ }
+}
