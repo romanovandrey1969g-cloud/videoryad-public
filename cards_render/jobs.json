@@ -1,0 +1,325 @@
+[
+ {
+  "scene": 5,
+  "view": "dosye_shtamp",
+  "card_view": "dosye_shtamp",
+  "dur": 8.11,
+  "anim": 8.11,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Раскрыты планы подготовки Германии",
+   "stamp": "РЕЖИМ",
+   "rows": [
+    "Издание: Ди Вельт",
+    "Дата: 25 декабря 2024"
+   ],
+   "seconds": 8.11,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_005.jpg"
+  }
+ },
+ {
+  "scene": 19,
+  "view": "kontrast_shrift",
+  "card_view": "kontrast_shrift",
+  "dur": 9.36,
+  "anim": 9.36,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Военные колонны имеют приоритет",
+   "seconds": 9.36,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_019.jpg"
+  }
+ },
+ {
+  "scene": 23,
+  "view": "dva_ekrana",
+  "card_view": "dva_ekrana",
+  "dur": 8.08,
+  "anim": 8.08,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Несоответствие",
+   "rows": [
+    "L|1000 убежищ в стране",
+    "R|10 млн жителей Берлина"
+   ],
+   "seconds": 8.08,
+   "top": {
+    "text": "Защита по плану",
+    "source": ""
+   },
+   "bottom": {
+    "text": "Защита на практике",
+    "source": ""
+   },
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_023.jpg"
+  }
+ },
+ {
+  "scene": 25,
+  "view": "silhouette",
+  "card_view": "silhouette",
+  "dur": 8.32,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 8.32,
+   "accent": "800 тыс. человек",
+   "title": "Военный транспорт",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_025.jpg"
+  }
+ },
+ {
+  "scene": 27,
+  "view": "paper_hand",
+  "card_view": "paper_hand",
+  "dur": 6.9,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Новые бункеры не строим. Записываем подземные станции метро и подвалы жилых домов как убежища. Быстро и дёшево",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_027.jpg"
+  }
+ },
+ {
+  "scene": 33,
+  "view": "duel",
+  "card_view": "duel",
+  "dur": 8.56,
+  "anim": 3.2,
+  "tail_zoom": 0.035,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "top": {
+    "who": "",
+    "text": "Уже внутри убежища",
+    "accent": null,
+    "source": ""
+   },
+   "bottom": {
+    "who": "",
+    "text": "Снаружи, хотят попасть",
+    "accent": null,
+    "source": ""
+   },
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_033.jpg"
+  }
+ },
+ {
+  "scene": 39,
+  "view": "bylo_stalo",
+  "card_view": "bylo_stalo",
+  "dur": 8.24,
+  "anim": 8.24,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Парадокс забота",
+   "seconds": 8.24,
+   "top": {
+    "text": "Власти хотели информировать",
+    "source": ""
+   },
+   "bottom": {
+    "text": "Власти решили скрывать угрозу",
+    "source": ""
+   },
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ"
+  }
+ },
+ {
+  "scene": 41,
+  "view": "paper_typed",
+  "card_view": "paper_typed",
+  "dur": 7.52,
+  "anim": 2.8,
+  "tail_zoom": 0.04,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Порядок действий: 1. Включить сирену. 2. Идти в ближайшее убежище. 3. Оставаться там до отбоя. 4. Верить инструкции",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_041.jpg"
+  }
+ },
+ {
+  "scene": 44,
+  "view": "otschet_do_sobytiya",
+  "card_view": "otschet_do_sobytiya",
+  "dur": 7.65,
+  "anim": 7.65,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Когда война начнётся?",
+   "seconds": 7.65,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_044.jpg"
+  }
+ },
+ {
+  "scene": 51,
+  "view": "schetchik_deneg",
+  "card_view": "schetchik_deneg",
+  "dur": 7.68,
+  "anim": 7.68,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Платят за испуг рядовые",
+   "value": "миллионы",
+   "seconds": 7.68,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_051.jpg"
+  }
+ },
+ {
+  "scene": 53,
+  "view": "kartoteka",
+  "card_view": "kartoteka",
+  "dur": 8.12,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 8.12,
+   "accent": "Рабочая группа",
+   "kick": "Участники совещания",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_053.jpg"
+  }
+ },
+ {
+  "scene": 55,
+  "view": "nine_cells",
+  "card_view": "nine_cells",
+  "dur": 8.0,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 8.0,
+   "sobytiya": [
+    "Поддержали",
+    "Воздержались",
+    "Против"
+   ],
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_055.jpg"
+  }
+ },
+ {
+  "scene": 59,
+  "view": "quote",
+  "card_view": "quote",
+  "dur": 7.73,
+  "anim": 2.6,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Мы требуем информацию и не будем идти на уступки правительству",
+   "kick": "БЕРЛИН",
+   "title": "АЛЬТЕРНАТИВА ОТКАЗЫВАЕТСЯ ОТ КОМПРОМИССОВ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_059.jpg"
+  }
+ },
+ {
+  "scene": 66,
+  "view": "slovar_karta",
+  "card_view": "slovar_karta",
+  "dur": 7.76,
+  "anim": 7.76,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Демократия",
+   "role": "политический термин",
+   "rows": [
+    "ЕВРОПЕЙСКОЕ|общее правило и права",
+    "РОССИЙСКОЕ|исключение оппозиции"
+   ],
+   "seconds": 7.76,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_066.jpg"
+  }
+ },
+ {
+  "scene": 67,
+  "view": "karta_brifing",
+  "card_view": "karta_brifing",
+  "dur": 8.49,
+  "anim": 8.49,
+  "tail_zoom": 0.045,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Земли и права конституции",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_067.jpg"
+  }
+ },
+ {
+  "scene": 68,
+  "view": "siluety_i_vopros",
+  "card_view": "siluety_i_vopros",
+  "dur": 8.39,
+  "anim": 8.39,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Кто решает",
+   "rows": [
+    "Коалиция",
+    "Земли",
+    "Оппозиция"
+   ],
+   "seconds": 8.39,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_068.jpg"
+  }
+ },
+ {
+  "scene": 76,
+  "view": "pull",
+  "card_view": "pull",
+  "dur": 9.13,
+  "anim": 2.6,
+  "tail_zoom": 0.05,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Дела у коалиции идут неважно. Рейтинг партии растёт. Перед властью встала реальная проблема",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_076.jpg"
+  }
+ }
+]
