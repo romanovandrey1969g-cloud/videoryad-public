@@ -1,0 +1,18 @@
+[
+ {
+  "scene": 26,
+  "view": "nota_podpis",
+  "card_view": "nota_podpis",
+  "dur": 7.45,
+  "anim": 7.45,
+  "tail_zoom": 0.0,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "kwargs": {
+   "text": "Деваться последним — не план, а отсутствие плана. Выход нашёлся",
+   "seconds": 7.45,
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "fon": "fon_026.jpg"
+  }
+ }
+]
