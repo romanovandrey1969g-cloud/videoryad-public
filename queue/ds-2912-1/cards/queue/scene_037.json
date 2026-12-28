@@ -1,0 +1,31 @@
+{
+ "scene": 37,
+ "view": "sceny.kreslo",
+ "mode": "cli",
+ "script": "sceny_cli.py",
+ "dur": 8.32,
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "cfg": {
+  "view": "kreslo",
+  "seconds": 8.32,
+  "fps": 30,
+  "t0": 0.0,
+  "kwargs": {
+   "text": "Министры обсуждали на конференции",
+   "channel": "ДИПЛОМАТИЯ СИЛЫ",
+   "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+   "dur": 8.32,
+   "role": "Конференция",
+   "fon": "cards/photo/fon_037.jpg"
+  }
+ },
+ "kwargs": {
+  "text": "Министры обсуждали на конференции",
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 8.32,
+  "role": "Конференция",
+  "fon": "cards/photo/fon_037.jpg"
+ }
+}

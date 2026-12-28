@@ -1,0 +1,16 @@
+{
+ "scene": 38,
+ "view": "kavychki_krupno",
+ "card_view": "kavychki_krupno",
+ "dur": 7.84,
+ "anim": 7.84,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "и весь этот поток движется в сторону восточного",
+  "seconds": 7.84,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_038.jpg"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "scene": 58,
+ "view": "obeshchali_sdelali",
+ "card_view": "obeshchali_sdelali",
+ "dur": 7.68,
+ "anim": 7.68,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "rows": [
+   "Основания обнаружены|нет",
+   "Их предстоит искать|да",
+   "Желающие избавиться от партии уже есть|да"
+  ],
+  "seconds": 7.68,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_058.jpg"
+ }
+}

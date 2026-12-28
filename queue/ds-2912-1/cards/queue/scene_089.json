@@ -1,0 +1,16 @@
+{
+ "scene": 89,
+ "view": "zagolovok_izdaniya",
+ "card_view": "zagolovok_izdaniya",
+ "dur": 7.51,
+ "anim": 7.51,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "чем вмещают все оставшиеся убежища страны,",
+  "seconds": 7.51,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_089.jpg"
+ }
+}

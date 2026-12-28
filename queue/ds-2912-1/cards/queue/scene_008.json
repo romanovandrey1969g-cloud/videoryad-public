@@ -1,0 +1,20 @@
+{
+ "scene": 8,
+ "view": "barrel_cena",
+ "card_view": "barrel_cena",
+ "dur": 9.26,
+ "anim": 9.26,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Восемьсот тысяч и двести тысяч техники",
+  "rows": [
+   "тысяч|военных"
+  ],
+  "value": "800",
+  "seconds": 9.26,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_008.jpg"
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "anchor": "top",
+ "2": {
+  "text": {
+   "words": "ЧЕМОДАН",
+   "color": "white",
+   "pos": "tc",
+   "font": "default",
+   "sound": "whoosh",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": false
+  }
+ },
+ "17": {
+  "text": {
+   "words": "1200 ТЕХНИКИ",
+   "color": "yellow",
+   "pos": "tl",
+   "font": "default",
+   "sound": "whoosh",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": false
+  }
+ },
+ "72": {
+  "text": {
+   "words": "ДОВЕРИЕ",
+   "color": "white",
+   "pos": "tc",
+   "font": "default",
+   "sound": "whoosh",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": false
+  }
+ },
+ "61": {
+  "text": {
+   "words": "БАН",
+   "color": "red",
+   "pos": "tc",
+   "font": "default",
+   "sound": "pop",
+   "at": 0.5,
+   "scale": 1.0,
+   "approved": false
+  }
+ }
+}

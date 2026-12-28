@@ -1,0 +1,17 @@
+{
+ "scene": 57,
+ "view": "coin_layer",
+ "card_view": "coin_layer",
+ "dur": 6.64,
+ "anim": 2.6,
+ "tail_zoom": 0.045,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "channel": "ДИПЛОМАТИЯ СИЛЫ",
+  "dur": 6.64,
+  "accent": "Основания ещё только предстоит обнаружить",
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_057.jpg"
+ }
+}
