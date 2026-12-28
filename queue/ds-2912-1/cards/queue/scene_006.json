@@ -1,0 +1,16 @@
+{
+ "scene": 6,
+ "view": "slovo_vzryv",
+ "card_view": "slovo_vzryv",
+ "dur": 8.4,
+ "anim": 8.4,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Главное — не пугать",
+  "seconds": 8.4,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_006.jpg"
+ }
+}

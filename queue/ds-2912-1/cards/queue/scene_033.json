@@ -1,0 +1,26 @@
+{
+ "scene": 33,
+ "view": "duel",
+ "card_view": "duel",
+ "dur": 8.56,
+ "anim": 3.2,
+ "tail_zoom": 0.035,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "top": {
+   "who": "",
+   "text": "Уже внутри убежища",
+   "accent": null,
+   "source": ""
+  },
+  "bottom": {
+   "who": "",
+   "text": "Снаружи, хотят попасть",
+   "accent": null,
+   "source": ""
+  },
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_033.jpg"
+ }
+}

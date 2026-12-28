@@ -1,0 +1,21 @@
+{
+ "scene": 28,
+ "view": "brigada_sostav",
+ "card_view": "brigada_sostav",
+ "dur": 7.77,
+ "anim": 7.77,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Инфраструктура гражданская",
+  "rows": [
+   "Берлин|",
+   "на границу|",
+   "войска"
+  ],
+  "seconds": 7.77,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_028.jpg"
+ }
+}

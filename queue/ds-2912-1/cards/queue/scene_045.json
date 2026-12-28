@@ -1,0 +1,19 @@
+{
+ "scene": 45,
+ "view": "brigada_sostav",
+ "card_view": "brigada_sostav",
+ "dur": 7.6,
+ "anim": 7.6,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Задача",
+  "rows": [
+   "Писориус|"
+  ],
+  "seconds": 7.6,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_045.jpg"
+ }
+}

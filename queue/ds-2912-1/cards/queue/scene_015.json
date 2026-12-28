@@ -1,0 +1,19 @@
+{
+ "scene": 15,
+ "view": "birzha_svechi",
+ "card_view": "birzha_svechi",
+ "dur": 7.44,
+ "anim": 7.44,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Расписать эвакуацию",
+  "rows": [
+   "Маршруты"
+  ],
+  "seconds": 7.44,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_015.jpg"
+ }
+}

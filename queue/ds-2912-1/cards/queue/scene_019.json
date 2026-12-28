@@ -1,0 +1,16 @@
+{
+ "scene": 19,
+ "view": "kontrast_shrift",
+ "card_view": "kontrast_shrift",
+ "dur": 9.36,
+ "anim": 9.36,
+ "tail_zoom": 0.0,
+ "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+ "channel": "ДИПЛОМАТИЯ СИЛЫ",
+ "kwargs": {
+  "text": "Военные колонны имеют приоритет",
+  "seconds": 9.36,
+  "watermark": "ДИПЛОМАТИЯ СИЛЫ",
+  "fon": "cards/photo/fon_019.jpg"
+ }
+}
